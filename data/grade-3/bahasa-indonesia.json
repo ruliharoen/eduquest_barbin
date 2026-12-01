@@ -1,0 +1,537 @@
+{
+  "gradeId": "grade-3",
+  "subjectId": "bahasa-indonesia",
+  "subjectName": "Bahasa Indonesia",
+  "topics": [
+    {
+      "id": "g3-bi-informative-text",
+      "subjectId": "bahasa-indonesia",
+      "order": 1,
+      "icon": "📰",
+      "title": "Memahami Teks Informatif",
+      "englishTitle": "Informative Texts",
+      "description": "Menemukan informasi penting dan fakta nyata dari bacaan tentang alam atau kehidupan sehari-hari.",
+      "estimatedMinutes": 9,
+      "learningObjectives": [
+        "Membedakan fakta nyata dalam teks informatif dengan cerita khayalan.",
+        "Menemukan gagasan utama dari bacaan pendek."
+      ],
+      "introduction": "Bagaimana cara menemukan informasi penting dari sebuah bacaan fakta? Yuk belajar membaca cerdas!",
+      "learningContent": [
+        {
+          "title": "Apa Itu Teks Informatif?",
+          "text": "Teks informatif adalah bacaan yang berisi fakta atau pengetahuan nyata untuk memberi informasi kepada pembaca, misalnya tentang cara hidup lebah madu atau manfaat air bersih.",
+          "visual": {
+            "type": "scene-card",
+            "emoji": "🐝🍯",
+            "title": "Lebah Penghasil Madu",
+            "subtitle": "Lebah pekerja terbang dari bunga ke bunga untuk mengumpulkan nektar lalu mengubahnya menjadi madu di sarang."
+          },
+          "vocabulary": [
+            { "id": "Fakta", "en": "Fact" },
+            { "id": "Informasi", "en": "Information" }
+          ],
+          "tip": "Fakta adalah hal yang benar-benar terjadi dan dapat dibuktikan!"
+        },
+        {
+          "title": "Menemukan Informasi Penting",
+          "text": "Gunakan kata tanya 5W+1H (Apa, Siapa, Di mana, Kapan, Mengapa, Bagaimana) saat membaca teks informatif agar mudah menemukan inti bacaannya!",
+          "visual": {
+            "type": "comparison-cards",
+            "cards": [
+              { "emoji": "❓", "label": "Apa yang dibahas?" },
+              { "emoji": "💡", "label": "Mengapa terjadi?" },
+              { "emoji": "⚙️", "label": "Bagaimana prosesnya?" }
+            ],
+            "caption": "Gagasan utama biasanya menjelaskan hal paling penting yang dibicarakan paragraf."
+          },
+          "vocabulary": [
+            { "id": "Gagasan Utama", "en": "Main Idea" },
+            { "id": "Bacaan", "en": "Passage" }
+          ],
+          "tip": "Baca kalimat pertama dan terakhir paragraf untuk membantu menemukan gagasan utamanya!"
+        }
+      ],
+      "interactiveActivity": {
+        "type": "classify-bins",
+        "title": "Pilah Kalimat Fakta vs Khayalan!",
+        "instructions": "Tentukan apakah kalimat berikut termasuk Fakta Nyata atau Cerita Khayalan!",
+        "bins": [
+          { "id": "fakta", "label": "Fakta Nyata", "emoji": "📰" },
+          { "id": "khayalan", "label": "Cerita Khayalan", "emoji": "🧚" }
+        ],
+        "items": [
+          { "emoji": "🐝", "label": "Lebah mengumpulkan nektar dari bunga", "binId": "fakta", "feedback": "Benar! Itu kenyataan alam yang bisa diamati." },
+          { "emoji": "🦊", "label": "Kancil bersekolah memakai tas ransel", "binId": "khayalan", "feedback": "Tepat! Itu cerita dongeng atau khayalan." },
+          { "emoji": "🌧️", "label": "Hujan turun dari awan yang jenuh uap air", "binId": "fakta", "feedback": "Hebat! Itu penjelasan ilmiah yang nyata." },
+          { "emoji": "🪄", "label": "Sapu terbang membawa penyihir ke bulan", "binId": "khayalan", "feedback": "Betul! Sapu terbang adalah cerita imajinasi." }
+        ],
+        "successMessage": "Pintar! Kamu dapat membedakan fakta informatif dan cerita khayalan!"
+      },
+      "practiceQuestions": [
+        {
+          "id": "g3-bi-1-p1",
+          "type": "multiple-choice",
+          "prompt": "Bacaan yang bertujuan menyampaikan pengetahuan atau fakta nyata disebut teks...",
+          "options": [
+            { "id": "a", "label": "Dongeng" },
+            { "id": "b", "label": "Informatif" },
+            { "id": "c", "label": "Puisi" },
+            { "id": "d", "label": "Lelucon" }
+          ],
+          "correctAnswer": "b",
+          "explanation": "Teks informatif berisi fakta dan pengetahuan nyata bagi pembaca."
+        },
+        {
+          "id": "g3-bi-1-p2",
+          "type": "multiple-choice",
+          "prompt": "Berdasarkan bacaan lebah tadi, bahan yang dikumpulkan lebah dari bunga untuk membuat madu adalah...",
+          "options": [
+            { "id": "a", "label": "Pasir" },
+            { "id": "b", "label": "Nektar" },
+            { "id": "c", "label": "Kertas" },
+            { "id": "d", "label": "Daun kering" }
+          ],
+          "correctAnswer": "b",
+          "explanation": "Lebah mengisap nektar manis dari bunga lalu mengolahnya menjadi madu."
+        },
+        {
+          "id": "g3-bi-1-p3",
+          "type": "true-false",
+          "prompt": "Benar atau Salah: Teks informatif ditulis berdasarkan kejadian atau pengetahuan yang dapat dibuktikan.",
+          "options": [
+            { "id": "true", "label": "Benar", "emoji": "✅" },
+            { "id": "false", "label": "Salah", "emoji": "❌" }
+          ],
+          "correctAnswer": "true",
+          "explanation": "Benar! Teks informatif mengutamakan fakta yang benar dan akurat."
+        },
+        {
+          "id": "g3-bi-1-p4",
+          "type": "image-based",
+          "prompt": "Bacalah info singkat: 'Pohon bakau tumbuh di tepi pantai dan akarnya menahan ombak agar tanah tidak terkikis.' Apa topik utama info tersebut?",
+          "visual": {
+            "type": "scene-card",
+            "emoji": "🌴🌊",
+            "title": "Hutan Bakau di Pantai"
+          },
+          "options": [
+            { "id": "a", "label": "Manfaat pohon bakau di tepi pantai" },
+            { "id": "b", "label": "Cara membuat perahu kayu" },
+            { "id": "c", "label": "Resep ikan bakar" },
+            { "id": "d", "label": "Permainan pasir pantai" }
+          ],
+          "correctAnswer": "a",
+          "explanation": "Kalimat tersebut membahas tempat tumbuh dan manfaat akar pohon bakau menahan ombak."
+        },
+        {
+          "id": "g3-bi-1-p5",
+          "type": "multiple-choice",
+          "prompt": "Kata tanya yang tepat untuk menanyakan ALASAN atau sebab suatu kejadian dalam bacaan adalah...",
+          "options": [
+            { "id": "a", "label": "Siapa" },
+            { "id": "b", "label": "Mengapa" },
+            { "id": "c", "label": "Kapan" },
+            { "id": "d", "label": "Berapa" }
+          ],
+          "correctAnswer": "b",
+          "explanation": "'Mengapa' digunakan untuk menanyakan alasan atau sebab suatu peristiwa."
+        }
+      ],
+      "challengeQuestions": [
+        {
+          "id": "g3-bi-1-c1",
+          "type": "multiple-choice",
+          "prompt": "Bacalah paragraf: 'Sampah plastik sulit terurai di tanah hingga ratusan tahun. Oleh karena itu, membawa tas belanja kain sangat membantu mengurangi sampah plastik.' Kesimpulan yang tepat adalah...",
+          "options": [
+            { "id": "a", "label": "Plastik cepat hancur dalam satu hari" },
+            { "id": "b", "label": "Menggunakan tas kain membantu menjaga lingkungan dari tumpukan plastik" },
+            { "id": "c", "label": "Kita harus membuang tas kain ke sungai" },
+            { "id": "d", "label": "Tanah membutuhkan banyak plastik" }
+          ],
+          "correctAnswer": "b",
+          "explanation": "Paragraf menjelaskan dampak plastik dan solusi memakai tas kain yang ramah lingkungan."
+        },
+        {
+          "id": "g3-bi-1-c2",
+          "type": "multiple-choice",
+          "prompt": "Manakah kalimat yang merupakan FAKTA?",
+          "options": [
+            { "id": "a", "label": "Matahari terbit di sebelah timur setiap pagi." },
+            { "id": "b", "label": "Bunga mawar itu berbicara kepadaku semalam." },
+            { "id": "c", "label": "Menurutku, warna biru adalah warna terbaik sedunia." },
+            { "id": "d", "label": "Awan terasa semanis gula kapas." }
+          ],
+          "correctAnswer": "a",
+          "explanation": "Matahari terbit di timur adalah fakta alam yang pasti dan dapat dibuktikan."
+        },
+        {
+          "id": "g3-bi-1-c3",
+          "type": "true-false",
+          "prompt": "Benar atau Salah: Saat membuat ringkasan teks informatif, kita cukup mengambil inti pentingnya tanpa mengubah fakta aslinya.",
+          "options": [
+            { "id": "true", "label": "Benar", "emoji": "✅" },
+            { "id": "false", "label": "Salah", "emoji": "❌" }
+          ],
+          "correctAnswer": "true",
+          "explanation": "Benar! Ringkasan harus tetap setia pada isi fakta bacaan."
+        }
+      ],
+      "rewards": {
+        "xp": 65,
+        "badgeId": "g3-bi-explorer-1",
+        "badgeName": "Pembaca Kritis"
+      }
+    },
+    {
+      "id": "g3-bi-dictionary-vocab",
+      "subjectId": "bahasa-indonesia",
+      "order": 2,
+      "icon": "📖",
+      "title": "Kosakata Baru, Sinonim, dan Antonim",
+      "englishTitle": "Vocabulary, Synonyms & Antonyms",
+      "description": "Memperkaya kosakata Bahasa Indonesia dengan mengenal arti kata, persamaan kata, dan lawan kata.",
+      "estimatedMinutes": 9,
+      "learningObjectives": [
+        "Mengenal sinonim (persamaan kata) dan antonim (lawan kata).",
+        "Menentukan arti kata baru dari konteks kalimat."
+      ],
+      "introduction": "Tahukah kamu bahwa kata 'senang' punya arti sama dengan 'gembira'? Yuk jelajahi dunia kata!",
+      "learningContent": [
+        {
+          "title": "Sinonim: Kata dengan Arti Sama atau Mirip",
+          "text": "Sinonim adalah dua kata berbeda yang memiliki makna sama atau sangat mirip, misalnya: pintar = pandai, melihat = memandang, lezat = enak.",
+          "visual": {
+            "type": "comparison-cards",
+            "cards": [
+              { "emoji": "😊", "label": "Senang = Gembira", "english": "Synonym" },
+              { "emoji": "🧠", "label": "Pintar = Cerdas", "english": "Synonym" },
+              { "emoji": "🍲", "label": "Lezat = Nikmat", "english": "Synonym" }
+            ],
+            "caption": "Sinonim membuat tulisan kita lebih kaya dan tidak membosankan!"
+          },
+          "vocabulary": [
+            { "id": "Sinonim", "en": "Synonym" },
+            { "id": "Kosakata", "en": "Vocabulary" }
+          ],
+          "tip": "Ingat huruf depan: S-inonim = S-ama artinya!"
+        },
+        {
+          "title": "Antonim: Kata dengan Arti Berlawanan",
+          "text": "Antonim adalah pasangan kata yang maknanya berlawanan, seperti besar >< kecil, cepat >< lambat, dan terang >< gelap.",
+          "visual": {
+            "type": "comparison-cards",
+            "cards": [
+              { "emoji": "🐘🐁", "label": "Besar >< Kecil", "english": "Antonym" },
+              { "emoji": "☀️🌙", "label": "Siang >< Malam", "english": "Antonym" },
+              { "emoji": "🔥🧊", "label": "Panas >< Dingin", "english": "Antonym" }
+            ],
+            "caption": "Antonim membantu kita membandingkan dua hal yang berbeda."
+          },
+          "vocabulary": [
+            { "id": "Antonim", "en": "Antonym" },
+            { "id": "Lawan Kata", "en": "Opposite" }
+          ],
+          "tip": "Jika lupa arti kata baru, baca seluruh kalimat di sekitarnya atau cek KBBI!"
+        }
+      ],
+      "interactiveActivity": {
+        "type": "match-pairs",
+        "title": "Cocokkan Lawan Kata (Antonim)!",
+        "instructions": "Ketuk kata di kiri, lalu pasangkan dengan lawan katanya di kanan!",
+        "pairs": [
+          { "left": "Rajin", "leftEmoji": "📚", "right": "Malas", "rightEmoji": "🛋️" },
+          { "left": "Tinggi", "leftEmoji": "🦒", "right": "Rendah", "rightEmoji": "🐢" },
+          { "left": "Bersih", "leftEmoji": "✨", "right": "Kotor", "rightEmoji": "🪨" },
+          { "left": "Mahal", "leftEmoji": "💎", "right": "Murah", "rightEmoji": "🪙" }
+        ],
+        "successMessage": "Hebat! Kamu mengenal banyak pasangan lawan kata!"
+      },
+      "practiceQuestions": [
+        {
+          "id": "g3-bi-2-p1",
+          "type": "multiple-choice",
+          "prompt": "Sinonim (persamaan kata) dari kata 'ramah' adalah...",
+          "options": [
+            { "id": "a", "label": "Kasar" },
+            { "id": "b", "label": "Sopan dan baik hati" },
+            { "id": "c", "label": "Pemarah" },
+            { "id": "d", "label": "Pendiam" }
+          ],
+          "correctAnswer": "b",
+          "explanation": "Orang yang ramah bersikap sopan, hangat, dan baik hati kepada orang lain."
+        },
+        {
+          "id": "g3-bi-2-p2",
+          "type": "multiple-choice",
+          "prompt": "Antonim (lawan kata) dari 'berani' adalah...",
+          "options": [
+            { "id": "a", "label": "Gagah" },
+            { "id": "b", "label": "Penakut" },
+            { "id": "c", "label": "Tangguh" },
+            { "id": "d", "label": "Semangat" }
+          ],
+          "correctAnswer": "b",
+          "explanation": "Lawan dari sikap berani adalah penakut."
+        },
+        {
+          "id": "g3-bi-2-p3",
+          "type": "true-false",
+          "prompt": "Benar atau Salah: Kata 'hemat' dan 'boros' merupakan pasangan antonim.",
+          "options": [
+            { "id": "true", "label": "Benar", "emoji": "✅" },
+            { "id": "false", "label": "Salah", "emoji": "❌" }
+          ],
+          "correctAnswer": "true",
+          "explanation": "Benar! Hemat berarti cermat memakai uang/barang, sedangkan boros berarti berlebihan."
+        },
+        {
+          "id": "g3-bi-2-p4",
+          "type": "multiple-choice",
+          "prompt": "Dalam kalimat 'Tanaman di halaman terlihat layu karena kemarau panjang', arti kata 'layu' adalah...",
+          "options": [
+            { "id": "a", "label": "Segar dan berbunga" },
+            { "id": "b", "label": "Tidak segar dan mulai mengering" },
+            { "id": "c", "label": "Tumbuh sangat tinggi" },
+            { "id": "d", "label": "Berubah menjadi batu" }
+          ],
+          "correctAnswer": "b",
+          "explanation": "Tanaman yang kurang air saat kemarau menjadi tidak segar dan daunnya terkulai (layu)."
+        },
+        {
+          "id": "g3-bi-2-p5",
+          "type": "multiple-choice",
+          "prompt": "Pasangan kata yang merupakan SINONIM adalah...",
+          "options": [
+            { "id": "a", "label": "Cepat = Kencang" },
+            { "id": "b", "label": "Panjang = Pendek" },
+            { "id": "c", "label": "Buka = Tutup" },
+            { "id": "d", "label": "Jauh = Dekat" }
+          ],
+          "correctAnswer": "a",
+          "explanation": "Cepat dan kencang memiliki makna yang sama, sedangkan pilihan lainnya adalah lawan kata."
+        }
+      ],
+      "challengeQuestions": [
+        {
+          "id": "g3-bi-2-c1",
+          "type": "multiple-choice",
+          "prompt": "Bacalah kalimat ini: 'Meskipun rumahnya sederhana, suasananya selalu asri dan nyaman.' Kata yang artinya 'indah dan sedap dipandang' adalah...",
+          "options": [
+            { "id": "a", "label": "Sederhana" },
+            { "id": "b", "label": "Asri" },
+            { "id": "c", "label": "Rumah" },
+            { "id": "d", "label": "Meskipun" }
+          ],
+          "correctAnswer": "b",
+          "explanation": "Dalam KBBI, 'asri' berarti indah dan sedap dipandang mata."
+        },
+        {
+          "id": "g3-bi-2-c2",
+          "type": "multiple-choice",
+          "prompt": "Kamus resmi yang menjadi rujukan untuk mencari arti kata baku Bahasa Indonesia adalah...",
+          "options": [
+            { "id": "a", "label": "Buku catatan harian" },
+            { "id": "b", "label": "KBBI (Kamus Besar Bahasa Indonesia)" },
+            { "id": "c", "label": "Buku resep masakan" },
+            { "id": "d", "label": "Atlas dunia" }
+          ],
+          "correctAnswer": "b",
+          "explanation": "KBBI adalah kamus resmi untuk memeriksa ejaan baku dan arti kata Bahasa Indonesia."
+        },
+        {
+          "id": "g3-bi-2-c3",
+          "type": "true-false",
+          "prompt": "Benar atau Salah: Kata 'aktif' mempunyai lawan kata 'pasif'.",
+          "options": [
+            { "id": "true", "label": "Benar", "emoji": "✅" },
+            { "id": "false", "label": "Salah", "emoji": "❌" }
+          ],
+          "correctAnswer": "true",
+          "explanation": "Benar! Aktif (giat bergerak/berperan) berlawanan dengan pasif (diam/tidak ikut berperan)."
+        }
+      ],
+      "rewards": {
+        "xp": 65,
+        "badgeId": "g3-bi-explorer-2",
+        "badgeName": "Kolektor Kata"
+      }
+    },
+    {
+      "id": "g3-bi-effective-paragraphs",
+      "subjectId": "bahasa-indonesia",
+      "order": 3,
+      "icon": "✍️",
+      "title": "Menyusun Paragraf Sederhana",
+      "englishTitle": "Writing Simple Paragraphs",
+      "description": "Merangkai beberapa kalimat yang saling berhubungan dan menggunakan kata hubung yang tepat.",
+      "estimatedMinutes": 9,
+      "learningObjectives": [
+        "Memahami syarat paragraf yang padu (satu topik yang sama).",
+        "Menggunakan kata hubung 'dan', 'tetapi', 'karena' dalam kalimat."
+      ],
+      "introduction": "Satu kalimat saja belum cukup untuk bercerita panjang—ayo gabungkan menjadi paragraf yang enak dibaca!",
+      "learningContent": [
+        {
+          "title": "Kata Hubung: Dan, Tetapi, Karena",
+          "text": "Kata hubung menyambungkan dua ide. Pakai 'dan' untuk menambah hal sejalan, 'tetapi' untuk hal berlawanan, dan 'karena' untuk menjelaskan alasan!",
+          "visual": {
+            "type": "comparison-cards",
+            "cards": [
+              { "emoji": "➕", "label": "dan (Menambah)", "english": "and" },
+              { "emoji": "⚖️", "label": "tetapi (Berlawanan)", "english": "but" },
+              { "emoji": "💡", "label": "karena (Sebab/Alasan)", "english": "because" }
+            ],
+            "caption": "Contoh: Aku suka membaca dan menulis. / Hujan deras, tetapi kami tetap semangat!"
+          },
+          "vocabulary": [
+            { "id": "Kata Hubung", "en": "Conjunction" },
+            { "id": "Paragraf", "en": "Paragraph" }
+          ],
+          "tip": "Pastikan semua kalimat dalam satu paragraf membicarakan satu topik yang sama!"
+        },
+        {
+          "title": "Ciri Paragraf yang Runtut",
+          "text": "Paragraf yang baik memiliki satu kalimat utama sebagai ide pokok dan beberapa kalimat penjelas yang mendukungnya.",
+          "visual": {
+            "type": "scene-card",
+            "emoji": "🌳📝",
+            "title": "Topik: Kebun Sekolahku",
+            "subtitle": "Kebun sekolah kami sangat indah. Di sana ada bunga mawar dan melati. Setiap pagi siswa piket menyiraminya."
+          },
+          "vocabulary": [
+            { "id": "Kalimat Utama", "en": "Topic Sentence" },
+            { "id": "Penjelas", "en": "Supporting Detail" }
+          ],
+          "tip": "Jangan memasukkan kalimat yang keluar dari topik paragraf!"
+        }
+      ],
+      "interactiveActivity": {
+        "type": "sequence-builder",
+        "title": "Urutkan Kalimat Menjadi Paragraf Runtut!",
+        "instructions": "Susun 3 kalimat berikut dari awal sampai akhir menjadi cerita yang logis!",
+        "tiles": [
+          "Setelah bersih, kelas pun terasa nyaman.",
+          "Pagi ini giliran regu Budi piket kelas.",
+          "Mereka menyapu lantai dan merapikan meja."
+        ],
+        "targetSequence": [
+          "Pagi ini giliran regu Budi piket kelas.",
+          "Mereka menyapu lantai dan merapikan meja.",
+          "Setelah bersih, kelas pun terasa nyaman."
+        ],
+        "joinWith": " ",
+        "successMessage": "Keren! Paragrafmu tersusun sangat runtut dari awal hingga akhir!"
+      },
+      "practiceQuestions": [
+        {
+          "id": "g3-bi-3-p1",
+          "type": "multiple-choice",
+          "prompt": "Kata hubung yang tepat untuk kalimat: 'Andi ingin bermain layangan, ... anginnya tidak bertiup.' adalah...",
+          "options": [
+            { "id": "a", "label": "dan" },
+            { "id": "b", "label": "tetapi" },
+            { "id": "c", "label": "karena" },
+            { "id": "d", "label": "atau" }
+          ],
+          "correctAnswer": "b",
+          "explanation": "Ada pertentangan antara keinginan bermain dan angin yang tidak ada, jadi dipakai 'tetapi'."
+        },
+        {
+          "id": "g3-bi-3-p2",
+          "type": "multiple-choice",
+          "prompt": "Lengkapi kalimat: 'Lani memakai jaket tebal ... udara di pegunungan sangat dingin.'",
+          "options": [
+            { "id": "a", "label": "karena" },
+            { "id": "b", "label": "tetapi" },
+            { "id": "c", "label": "lalu" },
+            { "id": "d", "label": "sedangkan" }
+          ],
+          "correctAnswer": "a",
+          "explanation": "Bagian kedua menjelaskan alasan memakai jaket, sehingga kata hubung yang tepat adalah 'karena'."
+        },
+        {
+          "id": "g3-bi-3-p3",
+          "type": "true-false",
+          "prompt": "Benar atau Salah: Satu paragraf sebaiknya membahas banyak topik yang sama sekali tidak berhubungan.",
+          "options": [
+            { "id": "true", "label": "Benar", "emoji": "✅" },
+            { "id": "false", "label": "Salah", "emoji": "❌" }
+          ],
+          "correctAnswer": "false",
+          "explanation": "Salah! Satu paragraf seharusnya fokus pada satu gagasan utama atau satu topik yang padu."
+        },
+        {
+          "id": "g3-bi-3-p4",
+          "type": "multiple-choice",
+          "prompt": "Kata hubung 'atau' paling tepat digunakan untuk menyatakan...",
+          "options": [
+            { "id": "a", "label": "Pilihan (misal: teh atau susu)" },
+            { "id": "b", "label": "Alasan" },
+            { "id": "c", "label": "Waktu kejadian" },
+            { "id": "d", "label": "Tempat tinggal" }
+          ],
+          "correctAnswer": "a",
+          "explanation": "'Atau' dipakai untuk memilih salah satu dari dua hal atau lebih."
+        },
+        {
+          "id": "g3-bi-3-p5",
+          "type": "multiple-choice",
+          "prompt": "Kalimat manakah yang TIDAK cocok dimasukkan ke paragraf bertema 'Merawat Hewan Peliharaan'?",
+          "options": [
+            { "id": "a", "label": "Kucingku diberi makan dua kali sehari." },
+            { "id": "b", "label": "Kandangnya dibersihkan setiap minggu." },
+            { "id": "c", "label": "Harga tiket bus antarkota naik bulan ini." },
+            { "id": "d", "label": "Aku selalu menyediakan air minum bersih." }
+          ],
+          "correctAnswer": "c",
+          "explanation": "Harga tiket bus tidak ada hubungannya dengan topik merawat hewan peliharaan."
+        }
+      ],
+      "challengeQuestions": [
+        {
+          "id": "g3-bi-3-c1",
+          "type": "multiple-choice",
+          "prompt": "Gabungkan dua kalimat ini dengan kata hubung paling tepat: 'Sari rajin berlatih menari.' + 'Sari terpilih tampil di pentas seni.'",
+          "options": [
+            { "id": "a", "label": "Sari terpilih tampil di pentas seni karena rajin berlatih menari." },
+            { "id": "b", "label": "Sari rajin berlatih menari tetapi terpilih tampil." },
+            { "id": "c", "label": "Sari rajin berlatih menari atau tampil." },
+            { "id": "d", "label": "Sari tampil meskipun rajin berlatih." }
+          ],
+          "correctAnswer": "a",
+          "explanation": "Rajin berlatih adalah sebab mengapa Sari terpilih tampil, sehingga tepat disambung dengan 'karena'."
+        },
+        {
+          "id": "g3-bi-3-c2",
+          "type": "multiple-choice",
+          "prompt": "Pada penulisan paragraf yang rapi di buku, baris pertama paragraf biasanya ditulis...",
+          "options": [
+            { "id": "a", "label": "Menjorok sedikit ke dalam (indentasi)" },
+            { "id": "b", "label": "Semua hurufnya besar semua" },
+            { "id": "c", "label": "Tanpa spasi antar kata" },
+            { "id": "d", "label": "Dimulai dengan tanda titik" }
+          ],
+          "correctAnswer": "a",
+          "explanation": "Menjorokkan baris pertama ke dalam memudahkan pembaca melihat awal paragraf baru."
+        },
+        {
+          "id": "g3-bi-3-c3",
+          "type": "true-false",
+          "prompt": "Benar atau Salah: Kata 'dan' dapat menggabungkan dua kata benda yang setara, seperti 'buku dan pensil'.",
+          "options": [
+            { "id": "true", "label": "Benar", "emoji": "✅" },
+            { "id": "false", "label": "Salah", "emoji": "❌" }
+          ],
+          "correctAnswer": "true",
+          "explanation": "Benar! 'Dan' adalah kata hubung penambahan."
+        }
+      ],
+      "rewards": {
+        "xp": 65,
+        "badgeId": "g3-bi-explorer-3",
+        "badgeName": "Penulis Paragraf"
+      }
+    }
+  ]
+}

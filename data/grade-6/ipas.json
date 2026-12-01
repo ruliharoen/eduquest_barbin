@@ -1,0 +1,540 @@
+{
+  "gradeId": "grade-6",
+  "subjectId": "ipas",
+  "subjectName": "IPAS",
+  "topics": [
+    {
+      "id": "g6-ipas-electricity-circuits",
+      "subjectId": "ipas",
+      "order": 1,
+      "icon": "💡",
+      "title": "Rangkaian Listrik dan Hemat Energi",
+      "englishTitle": "Electric Circuits",
+      "description": "Memahami komponen rangkaian listrik, perbedaan rangkaian seri dan paralel, serta keselamatan listrik.",
+      "estimatedMinutes": 11,
+      "learningObjectives": [
+        "Menyebutkan fungsi baterai, sakelar, dan kabel pada rangkaian listrik.",
+        "Membedakan sifat rangkaian listrik seri dan paralel."
+      ],
+      "introduction": "Mengapa jika satu lampu di kamar dimatikan, lampu di ruang tamu tetap menyala? Yuk pelajari rangkaian seri dan paralel!",
+      "learningContent": [
+        {
+          "title": "Komponen Rangkaian Listrik Tertutup",
+          "text": "Arus listrik hanya mengalir dalam rangkaian tertutup! Sumber listrik (baterai) memasok energi, kabel menghantarkan arus, lampu mengubahnya menjadi cahaya, dan sakelar berfungsi menyambung atau memutus arus.",
+          "visual": {
+            "type": "comparison-cards",
+            "cards": [
+              { "emoji": "🔋", "label": "Baterai (Sumber Energi)", "english": "Battery" },
+              { "emoji": "🔌", "label": "Kabel (Penghantar)", "english": "Wire" },
+              { "emoji": "🔘", "label": "Sakelar (Penyambung/Pemutus)", "english": "Switch" }
+            ],
+            "caption": "Jika sakelar dibuka (off), rangkaian terputus sehingga lampu padam."
+          },
+          "vocabulary": [
+            { "id": "Rangkaian Seri", "en": "Series Circuit" },
+            { "id": "Rangkaian Paralel", "en": "Parallel Circuit" }
+          ],
+          "tip": "Bahan yang menghantarkan listrik disebut konduktor (tembaga/besi); bahan penghambat disebut isolator (plastik/karet)!"
+        },
+        {
+          "title": "Rangkaian Seri vs Paralel",
+          "text": "Pada rangkaian SERI, lampu disusun berurutan dalam satu jalur: jika 1 lampu putus/dimatikan, semua lampu ikut padam! Pada rangkaian PARALEL (seperti instalasi rumah), tiap lampu punya cabang sendiri: jika 1 mati, yang lain tetap menyala terang!",
+          "visual": {
+            "type": "comparison-cards",
+            "cards": [
+              { "emoji": "➖", "label": "Seri: 1 jalur (1 mati = semua mati)" },
+              { "emoji": "🔀", "label": "Paralel: Bercabang (1 mati = lain tetap nyala)" }
+            ],
+            "caption": "Lampu lalu lintas dan lampu di rumah dipasang secara paralel!"
+          },
+          "vocabulary": [
+            { "id": "Konduktor", "en": "Conductor" },
+            { "id": "Sakelar", "en": "Switch" }
+          ],
+          "tip": "Jangan menyentuh stopkontak dengan tangan basah karena air mengandung mineral yang dapat menghantarkan listrik!"
+        }
+      ],
+      "interactiveActivity": {
+        "type": "classify-bins",
+        "title": "Pilah Konduktor vs Isolator Listrik!",
+        "instructions": "Kelompokkan benda berikut apakah Konduktor (menghantarkan listrik) atau Isolator (menghambat listrik)!",
+        "bins": [
+          { "id": "konduktor", "label": "Konduktor Listrik", "emoji": "⚡" },
+          { "id": "isolator", "label": "Isolator Listrik", "emoji": "🛡️" }
+        ],
+        "items": [
+          { "emoji": "🪙", "label": "Kawat Tembaga", "binId": "konduktor", "feedback": "Benar! Tembaga adalah logam konduktor sangat baik untuk isi kabel." },
+          { "emoji": "🧤", "label": "Sarung Karet", "binId": "isolator", "feedback": "Tepat! Karet adalah isolator yang melindungi tangan dari setrum." },
+          { "emoji": "🥄", "label": "Sendok Besi", "binId": "konduktor", "feedback": "Hebat! Logam besi menghantarkan arus listrik." },
+          { "emoji": "🪵", "label": "Kayu Kering", "binId": "isolator", "feedback": "Betul! Kayu kering dan plastik adalah isolator listrik." }
+        ],
+        "successMessage": "Keren! Kamu paham bahan konduktor dan isolator listrik!"
+      },
+      "practiceQuestions": [
+        {
+          "id": "g6-ipas-1-p1",
+          "type": "multiple-choice",
+          "prompt": "Komponen listrik yang berfungsi memutus dan menyambungkan arus listrik pada rangkaian adalah...",
+          "options": [
+            { "id": "a", "label": "Baterai" },
+            { "id": "b", "label": "Sakelar" },
+            { "id": "c", "label": "Bohlam" },
+            { "id": "d", "label": "Plastik pelindung" }
+          ],
+          "correctAnswer": "b",
+          "explanation": "Sakelar digunakan untuk menyambung (ON) dan memutus (OFF) aliran listrik."
+        },
+        {
+          "id": "g6-ipas-1-p2",
+          "type": "multiple-choice",
+          "prompt": "Jika dua lampu disusun secara SERI dan salah satu bohlam dicabut atau putus, yang terjadi pada lampu lainnya adalah...",
+          "options": [
+            { "id": "a", "label": "Tetap menyala lebih terang" },
+            { "id": "b", "label": "Ikut padam karena aliran listrik terputus" },
+            { "id": "c", "label": "Berubah warna" },
+            { "id": "d", "label": "Meledak seketika" }
+          ],
+          "correctAnswer": "b",
+          "explanation": "Pada rangkaian seri hanya ada satu jalur arus; jika putus di satu titik, seluruh rangkaian terbuka dan padam."
+        },
+        {
+          "id": "g6-ipas-1-p3",
+          "type": "true-false",
+          "prompt": "Benar atau Salah: Instalasi lampu di rumah-rumah umumnya dipasang secara paralel agar tiap ruangan bisa dinyalakan atau dimatikan secara terpisah.",
+          "options": [
+            { "id": "true", "label": "Benar", "emoji": "✅" },
+            { "id": "false", "label": "Salah", "emoji": "❌" }
+          ],
+          "correctAnswer": "true",
+          "explanation": "Benar! Rangkaian paralel memiliki cabang terpisah sehingga tiap lampu mandiri."
+        },
+        {
+          "id": "g6-ipas-1-p4",
+          "type": "multiple-choice",
+          "prompt": "Mengapa bagian luar kabel listrik dibungkus dengan bahan plastik atau karet?",
+          "options": [
+            { "id": "a", "label": "Sebagai isolator agar pengguna aman tidak tersengat listrik" },
+            { "id": "b", "label": "Agar listrik lebih cepat bocor keluar" },
+            { "id": "c", "label": "Supaya kabel lebih berat" },
+            { "id": "d", "label": "Agar baterai cepat habis" }
+          ],
+          "correctAnswer": "a",
+          "explanation": "Plastik dan karet adalah isolator yang menahan arus listrik tetap berada di dalam kawat tembaga."
+        },
+        {
+          "id": "g6-ipas-1-p5",
+          "type": "multiple-choice",
+          "prompt": "Sumber energi terbarukan yang ramah lingkungan untuk pembangkit listrik antara lain...",
+          "options": [
+            { "id": "a", "label": "Cahaya matahari (PLTS), air (PLTA), dan angin (PLTB)" },
+            { "id": "b", "label": "Membakar sampah plastik di halaman" },
+            { "id": "c", "label": "Batu bara saja selamanya" },
+            { "id": "d", "label": "Baterai bekas yang dibuang ke sungai" }
+          ],
+          "correctAnswer": "a",
+          "explanation": "Matahari, aliran air, dan angin adalah energi terbarukan yang bersih dan tidak cepat habis."
+        }
+      ],
+      "challengeQuestions": [
+        {
+          "id": "g6-ipas-1-c1",
+          "type": "multiple-choice",
+          "prompt": "Pada dua rangkaian dengan 2 baterai yang sama: Rangkaian A memakai 2 lampu secara seri, sedangkan Rangkaian B memakai 2 lampu secara paralel. Lampu manakah yang menyala lebih terang?",
+          "options": [
+            { "id": "a", "label": "Rangkaian B (paralel), karena setiap cabang mendapat tegangan penuh baterai" },
+            { "id": "b", "label": "Rangkaian A (seri), karena arusnya terbagi dua" },
+            { "id": "c", "label": "Keduanya sama sekali tidak menyala" },
+            { "id": "d", "label": "Hanya lampu dekat kutub negatif yang menyala" }
+          ],
+          "correctAnswer": "a",
+          "explanation": "Pada rangkaian paralel, masing-masing cabang mendapat tegangan penuh, sedangkan pada seri tegangan terbagi dua."
+        },
+        {
+          "id": "g6-ipas-1-c2",
+          "type": "multiple-choice",
+          "prompt": "Mengapa penggunaan lampu LED lebih dianjurkan daripada lampu pijar biasa?",
+          "options": [
+            { "id": "a", "label": "Lampu LED jauh lebih hemat energi listrik dan lebih awet" },
+            { "id": "b", "label": "Lampu LED sangat boros listrik" },
+            { "id": "c", "label": "Lampu LED tidak membutuhkan listrik" },
+            { "id": "d", "label": "Lampu LED menghasilkan panas berlebih" }
+          ],
+          "correctAnswer": "a",
+          "explanation": "Lampu LED menghasilkan cahaya terang dengan daya listrik jauh lebih kecil dan tidak membuang banyak panas."
+        },
+        {
+          "id": "g6-ipas-1-c3",
+          "type": "true-false",
+          "prompt": "Benar atau Salah: Lampu lalu lintas (merah, kuning, hijau) menggunakan prinsip rangkaian paralel agar setiap warna dapat menyala bergantian tanpa memadamkan yang lain.",
+          "options": [
+            { "id": "true", "label": "Benar", "emoji": "✅" },
+            { "id": "false", "label": "Salah", "emoji": "❌" }
+          ],
+          "correctAnswer": "true",
+          "explanation": "Benar! Setiap lampu warna memiliki jalur sakelar sendiri dalam rangkaian paralel."
+        }
+      ],
+      "rewards": {
+        "xp": 85,
+        "badgeId": "g6-ipas-explorer-1",
+        "badgeName": "Insinyur Listrik"
+      }
+    },
+    {
+      "id": "g6-ipas-eclipses",
+      "subjectId": "ipas",
+      "order": 2,
+      "icon": "🌒",
+      "title": "Gerhana Matahari dan Gerhana Bulan",
+      "englishTitle": "Solar & Lunar Eclipses",
+      "description": "Memahami posisi Matahari, Bumi, dan Bulan saat terjadi gerhana serta perbedaan umbra dan penumbra.",
+      "estimatedMinutes": 10,
+      "learningObjectives": [
+        "Membedakan posisi Matahari-Bulan-Bumi pada gerhana matahari dan gerhana bulan.",
+        "Mengenal bagian bayangan umbra (gelap inti) dan penumbra (bayangan kabur)."
+      ],
+      "introduction": "Mengapa di siang hari langit mendadak gelap beberapa menit atau bulan berubah menjadi kemerahan? Ayo pelajari gerhana!",
+      "learningContent": [
+        {
+          "title": "Gerhana Matahari vs Gerhana Bulan",
+          "text": "Gerhana Matahari terjadi pada siang hari saat BULAN berada tepat di antara Matahari dan Bumi (Matahari – Bulan – Bumi). Gerhana Bulan terjadi pada malam hari saat BUMI berada di antara Matahari dan Bulan (Matahari – Bumi – Bulan)!",
+          "visual": {
+            "type": "comparison-cards",
+            "cards": [
+              { "emoji": "☀️🌑🌍", "label": "Gerhana Matahari (Bulan di Tengah)" },
+              { "emoji": "☀️🌍🌕", "label": "Gerhana Bulan (Bumi di Tengah)" }
+            ],
+            "caption": "Keduanya hanya terjadi ketika Matahari, Bumi, dan Bulan berada dalam satu garis lurus!"
+          },
+          "vocabulary": [
+            { "id": "Gerhana Matahari", "en": "Solar Eclipse" },
+            { "id": "Gerhana Bulan", "en": "Lunar Eclipse" }
+          ],
+          "tip": "Jangan pernah menatap Gerhana Matahari secara langsung dengan mata telanjang—gunakan kacamata filter khusus!"
+        },
+        {
+          "title": "Mengenal Umbra dan Penumbra",
+          "text": "Ketika cahaya matahari terhalang benda langit, terbentuk dua bayangan: Umbra adalah bayangan inti yang sangat gelap (menghasilkan gerhana total), sedangkan Penumbra adalah bayangan kabur di sekitarnya (gerhana sebagian)!",
+          "visual": {
+            "type": "scene-card",
+            "emoji": "🌑🌫️",
+            "title": "Umbra (Gelap Inti) vs Penumbra (Kabur)",
+            "subtitle": "Gerhana Matahari hanya terlihat di sebagian wilayah Bumi karena ukuran bayangan Bulan kecil."
+          },
+          "vocabulary": [
+            { "id": "Umbra", "en": "Umbra" },
+            { "id": "Penumbra", "en": "Penumbra" }
+          ],
+          "tip": "Gerhana Bulan terjadi saat fase Bulan Purnama, sedangkan Gerhana Matahari saat fase Bulan Baru!"
+        }
+      ],
+      "interactiveActivity": {
+        "type": "match-pairs",
+        "title": "Cocokkan Fakta Gerhana!",
+        "instructions": "Ketuk istilah gerhana di kiri, lalu pasangkan dengan ciri tepatnya di kanan!",
+        "pairs": [
+          { "left": "Gerhana Matahari", "leftEmoji": "🌑", "right": "Urutan: Matahari – Bulan – Bumi", "rightEmoji": "☀️" },
+          { "left": "Gerhana Bulan", "leftEmoji": "🌕", "right": "Urutan: Matahari – Bumi – Bulan", "rightEmoji": "🌍" },
+          { "left": "Umbra", "leftEmoji": "⬛", "right": "Bayangan inti paling gelap", "rightEmoji": "🌘" },
+          { "left": "Penumbra", "leftEmoji": "🌫️", "right": "Bayangan kabur di luar inti", "rightEmoji": "🌗" }
+        ],
+        "successMessage": "Hebat! Kamu membedakan gerhana matahari dan gerhana bulan dengan sangat jelas!"
+      },
+      "practiceQuestions": [
+        {
+          "id": "g6-ipas-2-p1",
+          "type": "multiple-choice",
+          "prompt": "Urutan posisi benda langit saat terjadi GERHANA MATAHARI adalah...",
+          "options": [
+            { "id": "a", "label": "Matahari – Bumi – Bulan" },
+            { "id": "b", "label": "Matahari – Bulan – Bumi" },
+            { "id": "c", "label": "Bumi – Matahari – Bulan" },
+            { "id": "d", "label": "Bulan – Matahari – Bumi" }
+          ],
+          "correctAnswer": "b",
+          "explanation": "Bulan berada di tengah-tengah sehingga menghalangi cahaya matahari menuju Bumi."
+        },
+        {
+          "id": "g6-ipas-2-p2",
+          "type": "multiple-choice",
+          "prompt": "Gerhana Bulan terjadi ketika...",
+          "options": [
+            { "id": "a", "label": "Bulan masuk ke dalam bayangan Bumi karena Bumi berada di antara Matahari dan Bulan" },
+            { "id": "b", "label": "Matahari berada di antara Bumi dan Bulan" },
+            { "id": "c", "label": "Bulan jatuh menabrak Bumi" },
+            { "id": "d", "label": "Bumi berhenti berputar" }
+          ],
+          "correctAnswer": "a",
+          "explanation": "Pada Gerhana Bulan, Bumi menghalangi cahaya matahari yang menuju ke permukaan Bulan."
+        },
+        {
+          "id": "g6-ipas-2-p3",
+          "type": "true-false",
+          "prompt": "Benar atau Salah: Bagian bayangan inti yang paling gelap dan menghasilkan gerhana total disebut umbra.",
+          "options": [
+            { "id": "true", "label": "Benar", "emoji": "✅" },
+            { "id": "false", "label": "Salah", "emoji": "❌" }
+          ],
+          "correctAnswer": "true",
+          "explanation": "Benar! Umbra adalah kerucut bayangan inti yang gelap pekat."
+        },
+        {
+          "id": "g6-ipas-2-p4",
+          "type": "image-based",
+          "prompt": "Mengapa kita DILARANG menatap Gerhana Matahari secara langsung tanpa kacamata filter khusus?",
+          "visual": {
+            "type": "scene-card",
+            "emoji": "🕶️☀️",
+            "title": "Keamanan Mengamati Gerhana"
+          },
+          "options": [
+            { "id": "a", "label": "Sinar matahari yang kuat dapat merusak retina mata secara permanen" },
+            { "id": "b", "label": "Membuat bulan menjadi lebih kecil" },
+            { "id": "c", "label": "Agar awan tidak turun hujan" },
+            { "id": "d", "label": "Karena bulan mengeluarkan api" }
+          ],
+          "correctAnswer": "a",
+          "explanation": "Radiasi cahaya matahari tetap berbahaya bagi mata meskipun sebagian piringannya tertutup Bulan."
+        },
+        {
+          "id": "g6-ipas-2-p5",
+          "type": "multiple-choice",
+          "prompt": "Fase bulan saat terjadinya Gerhana Bulan adalah fase...",
+          "options": [
+            { "id": "a", "label": "Bulan sabit awal" },
+            { "id": "b", "label": "Bulan purnama" },
+            { "id": "c", "label": "Bulan mati (bulan baru)" },
+            { "id": "d", "label": "Bulan kuartir" }
+          ],
+          "correctAnswer": "b",
+          "explanation": "Bulan berada di sisi berlawanan dengan Matahari saat fase Bulan Purnama."
+        }
+      ],
+      "challengeQuestions": [
+        {
+          "id": "g6-ipas-2-c1",
+          "type": "multiple-choice",
+          "prompt": "Mengapa Gerhana Bulan dapat berlangsung hingga beberapa jam dan disaksikan setengah permukaan Bumi, sedangkan Gerhana Matahari Total hanya beberapa menit di wilayah sempit?",
+          "options": [
+            { "id": "a", "label": "Karena ukuran Bumi jauh lebih besar daripada Bulan sehingga bayangan Bumi jauh lebih lebar" },
+            { "id": "b", "label": "Karena Bulan lebih besar daripada Matahari" },
+            { "id": "c", "label": "Karena Gerhana Matahari hanya terjadi di bulan Desember" },
+            { "id": "d", "label": "Karena Bumi tidak memiliki bayangan" }
+          ],
+          "correctAnswer": "a",
+          "explanation": "Diameter Bumi sekitar 4 kali lebih besar dari Bulan, sehingga bayangan umbra Bumi dapat menutupi seluruh Bulan cukup lama."
+        },
+        {
+          "id": "g6-ipas-2-c2",
+          "type": "multiple-choice",
+          "prompt": "Ketika posisi Bulan berada di titik terjauh dari Bumi saat Gerhana Matahari, ukuran tampak Bulan sedikit lebih kecil dari Matahari dan menyisakan cincin cahaya terang. Peristiwa ini disebut...",
+          "options": [
+            { "id": "a", "label": "Gerhana Matahari Cincin" },
+            { "id": "b", "label": "Gerhana Bulan Total" },
+            { "id": "c", "label": "Hujan Meteor" },
+            { "id": "d", "label": "Pasang Surut Air Laut" }
+          ],
+          "correctAnswer": "a",
+          "explanation": "Karena bagian tepi matahari masih tampak melingkari piringan hitam bulan, disebut Gerhana Matahari Cincin."
+        },
+        {
+          "id": "g6-ipas-2-c3",
+          "type": "true-false",
+          "prompt": "Benar atau Salah: Gerhana tidak terjadi setiap bulan purnama karena bidang orbit Bulan miring sedikit terhadap bidang orbit Bumi.",
+          "options": [
+            { "id": "true", "label": "Benar", "emoji": "✅" },
+            { "id": "false", "label": "Salah", "emoji": "❌" }
+          ],
+          "correctAnswer": "true",
+          "explanation": "Benar! Kemiringan orbit sekitar 5° membuat ketiganya hanya segaris lurus pada waktu-waktu tertentu saja."
+        }
+      ],
+      "rewards": {
+        "xp": 85,
+        "badgeId": "g6-ipas-explorer-2",
+        "badgeName": "Pengamat Gerhana"
+      }
+    },
+    {
+      "id": "g6-ipas-earth-conservation",
+      "subjectId": "ipas",
+      "order": 3,
+      "icon": "🌍",
+      "title": "Pelestarian Bumi dan Perubahan Iklim",
+      "englishTitle": "Earth Conservation",
+      "description": "Memahami dampak sampah, pemanasan global, serta aksi nyata 3R (Reduce, Reuse, Recycle) untuk menjaga bumi.",
+      "estimatedMinutes": 10,
+      "learningObjectives": [
+        "Menjelaskan prinsip 3R (Reduce, Reuse, Recycle) dalam mengelola sampah.",
+        "Mengidentifikasi penyebab pemanasan global dan langkah pencegahannya."
+      ],
+      "introduction": "Bumi adalah satu-satunya rumah kita! Yuk cari tahu bagaimana aksi kecil kita setiap hari dapat menyelamatkan bumi!",
+      "learningContent": [
+        {
+          "title": "Prinsip 3R: Reduce, Reuse, Recycle",
+          "text": "Reduce berarti mengurangi pemakaian barang sekali pakai. Reuse berarti memakai ulang barang yang masih layak (seperti botol minum isi ulang). Recycle berarti mendaur ulang sampah menjadi barang baru yang berguna!",
+          "visual": {
+            "type": "comparison-cards",
+            "cards": [
+              { "emoji": "🛍️", "label": "Reduce (Kurangi)", "english": "Reduce" },
+              { "emoji": "🫙", "label": "Reuse (Gunakan Ulang)", "english": "Reuse" },
+              { "emoji": "♻️", "label": "Recycle (Daur Ulang)", "english": "Recycle" }
+            ],
+            "caption": "Memilah sampah organik dan anorganik memudahkan proses daur ulang!"
+          },
+          "vocabulary": [
+            { "id": "Daur Ulang", "en": "Recycle" },
+            { "id": "Pemanasan Global", "en": "Global Warming" }
+          ],
+          "tip": "Membawa botol minum sendiri (tumbler) ke sekolah adalah aksi Reduce sekaligus Reuse!"
+        },
+        {
+          "title": "Mengatasi Pemanasan Global",
+          "text": "Gas emisi berlebih dari asap kendaraan, pabrik, dan pembakaran hutan memerangkap panas di atmosfer bumi (pemanasan global). Solusinya: menanam pohon (reboisasi), menghemat listrik, dan berjalan kaki atau bersepeda untuk jarak dekat!",
+          "visual": {
+            "type": "scene-card",
+            "emoji": "🌳🚲☀️",
+            "title": "Tanam Pohon, Hemat Listrik, Kurangi Emisi",
+            "subtitle": "Setiap tindakan ramah lingkungan membantu menjaga suhu bumi tetap stabil!"
+          },
+          "vocabulary": [
+            { "id": "Reboisasi", "en": "Reforestation" },
+            { "id": "Ramah Lingkungan", "en": "Eco-friendly" }
+          ],
+          "tip": "Sampah organik sisa buah/daun dapat dijadikan kompos penyubur tanaman!"
+        }
+      ],
+      "interactiveActivity": {
+        "type": "classify-bins",
+        "title": "Cocokkan Aksi dengan Prinsip 3R!",
+        "instructions": "Masukkan setiap aksi ramah lingkungan berikut ke kategori Reduce, Reuse, atau Recycle!",
+        "bins": [
+          { "id": "reduce", "label": "Reduce (Kurangi)", "emoji": "📉" },
+          { "id": "reuse", "label": "Reuse (Pakai Ulang)", "emoji": "🔄" },
+          { "id": "recycle", "label": "Recycle (Daur Ulang)", "emoji": "♻️" }
+        ],
+        "items": [
+          { "emoji": "🛍️", "label": "Menolak kantong plastik kecil karena sudah bawa tas kain", "binId": "reduce", "feedback": "Benar! Mengurangi konsumsi plastik sekali pakai adalah Reduce." },
+          { "emoji": "🫙", "label": "Memakai toples selai kaca bekas untuk tempat pensil", "binId": "reuse", "feedback": "Tepat! Menggunakan kembali wadah yang masih bagus adalah Reuse." },
+          { "emoji": "📰", "label": "Mengolah koran bekas menjadi bubur kertas prakarya", "binId": "recycle", "feedback": "Hebat! Mengubah limbah menjadi produk baru adalah Recycle." },
+          { "emoji": "🥤", "label": "Mengisi ulang botol minum tumbler daripada beli air kemasan", "binId": "reuse", "feedback": "Bagus! Menggunakan ulang botol sendiri termasuk Reuse (dan mengurangi plastik)!" }
+        ],
+        "successMessage": "Keren! Kamu siap menjadi pahlawan lingkungan dengan aksi 3R!"
+      },
+      "practiceQuestions": [
+        {
+          "id": "g6-ipas-3-p1",
+          "type": "multiple-choice",
+          "prompt": "Kegiatan menanam kembali hutan atau lahan gundul agar bumi kembali hijau dan sejuk disebut...",
+          "options": [
+            { "id": "a", "label": "Abrasi" },
+            { "id": "b", "label": "Reboisasi" },
+            { "id": "c", "label": "Erosi" },
+            { "id": "d", "label": "Polusi" }
+          ],
+          "correctAnswer": "b",
+          "explanation": "Reboisasi adalah penanaman kembali pohon di lahan yang gundul untuk menjaga kesuburan tanah dan menyerap karbon dioksida."
+        },
+        {
+          "id": "g6-ipas-3-p2",
+          "type": "multiple-choice",
+          "prompt": "Contoh penerapan prinsip RECYCLE (daur ulang) adalah...",
+          "options": [
+            { "id": "a", "label": "Membuat pot bunga atau kerajinan baru dari botol plastik bekas yang diolah" },
+            { "id": "b", "label": "Membakar sampah di belakang rumah" },
+            { "id": "c", "label": "Membeli barang elektronik baru setiap bulan" },
+            { "id": "d", "label": "Membuang sisa makanan ke selokan" }
+          ],
+          "correctAnswer": "a",
+          "explanation": "Recycle mengolah barang bekas menjadi benda baru yang bernilai guna."
+        },
+        {
+          "id": "g6-ipas-3-p3",
+          "type": "true-false",
+          "prompt": "Benar atau Salah: Gas rumah kaca yang berlebihan di atmosfer dapat menyebabkan suhu rata-rata bumi meningkat (pemanasan global).",
+          "options": [
+            { "id": "true", "label": "Benar", "emoji": "✅" },
+            { "id": "false", "label": "Salah", "emoji": "❌" }
+          ],
+          "correctAnswer": "true",
+          "explanation": "Benar! Gas seperti CO₂ berlebih memerangkap panas matahari di atmosfer bumi."
+        },
+        {
+          "id": "g6-ipas-3-p4",
+          "type": "image-based",
+          "prompt": "Apa manfaat utama memilah sampah organik (sisa sayur/daun) dari sampah plastik di sekolah?",
+          "visual": {
+            "type": "scene-card",
+            "emoji": "🍌🗑️♻️",
+            "title": "Pemilahan Sampah"
+          },
+          "options": [
+            { "id": "a", "label": "Sampah organik dapat dijadikan kompos, sementara plastik bersih mudah didaur ulang" },
+            { "id": "b", "label": "Agar tempat sampah menjadi penuh lebih cepat" },
+            { "id": "c", "label": "Supaya plastik bisa dimakan hewan" },
+            { "id": "d", "label": "Tidak ada manfaatnya sama sekali" }
+          ],
+          "correctAnswer": "a",
+          "explanation": "Pemilahan sejak awal mencegah sampah tercampur bau sehingga bisa diolah menjadi kompos dan bahan daur ulang."
+        },
+        {
+          "id": "g6-ipas-3-p5",
+          "type": "multiple-choice",
+          "prompt": "Jika jarak ke sekolah hanya 500 meter, pilihan transportasi paling ramah lingkungan adalah...",
+          "options": [
+            { "id": "a", "label": "Berjalan kaki atau bersepeda" },
+            { "id": "b", "label": "Naik mobil pribadi sendirian sambil menyalakan AC penuh" },
+            { "id": "c", "label": "Menyalakan sepeda motor tanpa dimatikan saat parkir" },
+            { "id": "d", "label": "Naik pesawat terbang" }
+          ],
+          "correctAnswer": "a",
+          "explanation": "Berjalan kaki dan bersepeda tidak menghasilkan polusi udara dan membuat tubuh sehat."
+        }
+      ],
+      "challengeQuestions": [
+        {
+          "id": "g6-ipas-3-c1",
+          "type": "multiple-choice",
+          "prompt": "Salah satu dampak berbahaya pemanasan global bagi daerah pesisir dan pulau-pulau kecil adalah...",
+          "options": [
+            { "id": "a", "label": "Mencairnya es di kutub yang menaikkan permukaan air laut" },
+            { "id": "b", "label": "Air laut membeku seluruhnya di khatulistiwa" },
+            { "id": "c", "label": "Bumi berhenti berotasi" },
+            { "id": "d", "label": "Pohon tumbuh terlalu tinggi" }
+          ],
+          "correctAnswer": "a",
+          "explanation": "Peningkatan suhu bumi mencairkan gletser dan es kutub, sehingga permukaan air laut naik dan mengancam wilayah pantai."
+        },
+        {
+          "id": "g6-ipas-3-c2",
+          "type": "multiple-choice",
+          "prompt": "Mengapa membakar sampah plastik di pekarangan rumah sebaiknya TIDAK dilakukan?",
+          "options": [
+            { "id": "a", "label": "Asap pembakaran plastik mengandung zat beracun yang berbahaya bagi paru-paru dan udara" },
+            { "id": "b", "label": "Karena plastik langsung berubah menjadi air bersih" },
+            { "id": "c", "label": "Karena membakar plastik membuat tanaman cepat berbuah" },
+            { "id": "d", "label": "Karena abu plastik terlalu wangi" }
+          ],
+          "correctAnswer": "a",
+          "explanation": "Pembakaran plastik melepaskan zat kimia berbahaya yang mencemari udara dan mengganggu pernapasan."
+        },
+        {
+          "id": "g6-ipas-3-c3",
+          "type": "true-false",
+          "prompt": "Benar atau Salah: Mematikan lampu dan peralatan elektronik yang tidak digunakan juga membantu mengurangi emisi dari pembangkit listrik berbahan bakar fosil.",
+          "options": [
+            { "id": "true", "label": "Benar", "emoji": "✅" },
+            { "id": "false", "label": "Salah", "emoji": "❌" }
+          ],
+          "correctAnswer": "true",
+          "explanation": "Benar! Menghemat listrik berarti mengurangi kebutuhan pembakaran batu bara/gas di pembangkit listrik."
+        }
+      ],
+      "rewards": {
+        "xp": 85,
+        "badgeId": "g6-ipas-explorer-3",
+        "badgeName": "Penjaga Bumi"
+      }
+    }
+  ]
+}

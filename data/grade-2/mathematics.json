@@ -1,0 +1,551 @@
+{
+  "gradeId": "grade-2",
+  "subjectId": "mathematics",
+  "subjectName": "Matematika",
+  "topics": [
+    {
+      "id": "g2-math-hundreds",
+      "subjectId": "mathematics",
+      "order": 1,
+      "icon": "💯",
+      "title": "Bilangan Ratusan dan Nilai Tempat",
+      "englishTitle": "Hundreds & Place Value",
+      "description": "Mengenal bilangan sampai 999 serta membedakan ratusan, puluhan, dan satuan.",
+      "estimatedMinutes": 9,
+      "learningObjectives": [
+        "Membaca dan menulis lambang bilangan tiga angka sampai 999.",
+        "Menentukan nilai tempat ratusan, puluhan, dan satuan."
+      ],
+      "introduction": "Setelah mahir sampai puluhan, sekarang ayo bertualang bersama Kiko ke bilangan ratusan!",
+      "learningContent": [
+        {
+          "title": "Mengenal Ratusan, Puluhan, dan Satuan",
+          "text": "Bilangan tiga angka seperti 245 memiliki 3 nilai tempat: angka 2 di depan adalah ratusan (200), angka 4 di tengah adalah puluhan (40), dan angka 5 di belakang adalah satuan (5).",
+          "visual": {
+            "type": "comparison-cards",
+            "cards": [
+              { "emoji": "🟦", "label": "2 Ratusan = 200", "english": "Hundreds" },
+              { "emoji": "🟩", "label": "4 Puluhan = 40", "english": "Tens" },
+              { "emoji": "🟧", "label": "5 Satuan = 5", "english": "Ones" }
+            ],
+            "caption": "200 + 40 + 5 = 245 (dua ratus empat puluh lima)"
+          },
+          "vocabulary": [
+            { "id": "Ratusan", "en": "Hundreds" },
+            { "id": "Bilangan", "en": "Number" }
+          ],
+          "tip": "Mulai membaca dari angka paling kiri (ratusan), lalu puluhan, lalu satuan!"
+        },
+        {
+          "title": "Membandingkan Dua Bilangan Ratusan",
+          "text": "Untuk membandingkan dua bilangan ratusan, lihat dulu angka ratusannya! Jika ratusannya sama, bandingkan puluhannya.",
+          "visual": {
+            "type": "scene-card",
+            "emoji": "⚖️",
+            "title": "352 lebih besar dari 328",
+            "subtitle": "Ratusannya sama-sama 3, tetapi puluhan 5 lebih besar dari puluhan 2!"
+          },
+          "vocabulary": [
+            { "id": "Lebih besar", "en": "Greater than" },
+            { "id": "Lebih kecil", "en": "Less than" }
+          ],
+          "tip": "Bandingkan nilai tempat dari kiri ke kanan: ratusan → puluhan → satuan."
+        }
+      ],
+      "interactiveActivity": {
+        "type": "match-pairs",
+        "title": "Cocokkan Bilangan dan Uraiannya!",
+        "instructions": "Ketuk bilangan di kiri lalu pasangkan dengan nilai tempat yang tepat di kanan!",
+        "pairs": [
+          { "left": "135", "leftEmoji": "🔢", "right": "100 + 30 + 5", "rightEmoji": "🧩" },
+          { "left": "208", "leftEmoji": "🔢", "right": "200 + 0 + 8", "rightEmoji": "✨" },
+          { "left": "450", "leftEmoji": "🔢", "right": "400 + 50 + 0", "rightEmoji": "🌟" },
+          { "left": "319", "leftEmoji": "🔢", "right": "300 + 10 + 9", "rightEmoji": "🏆" }
+        ],
+        "successMessage": "Hebat! Kamu sudah menguasai nilai tempat ratusan, puluhan, dan satuan!"
+      },
+      "practiceQuestions": [
+        {
+          "id": "g2-math-1-p1",
+          "type": "multiple-choice",
+          "prompt": "Pada bilangan 374, angka 7 menempati nilai tempat...",
+          "englishHint": "What is the place value of 7?",
+          "options": [
+            { "id": "a", "label": "Ratusan" },
+            { "id": "b", "label": "Puluhan" },
+            { "id": "c", "label": "Satuan" },
+            { "id": "d", "label": "Ribuan" }
+          ],
+          "correctAnswer": "b",
+          "explanation": "Pada bilangan 374, angka 3 adalah ratusan (300), angka 7 adalah puluhan (70), dan angka 4 adalah satuan."
+        },
+        {
+          "id": "g2-math-1-p2",
+          "type": "multiple-choice",
+          "prompt": "Lambang bilangan dari 'lima ratus dua puluh sembilan' adalah...",
+          "options": [
+            { "id": "a", "label": "592" },
+            { "id": "b", "label": "529" },
+            { "id": "c", "label": "259" },
+            { "id": "d", "label": "509" }
+          ],
+          "correctAnswer": "b",
+          "explanation": "Lima ratus (500) + dua puluh (20) + sembilan (9) ditulis menjadi 529."
+        },
+        {
+          "id": "g2-math-1-p3",
+          "type": "true-false",
+          "prompt": "Benar atau Salah: Bilangan 406 dibaca empat ratus enam.",
+          "options": [
+            { "id": "true", "label": "Benar", "emoji": "✅" },
+            { "id": "false", "label": "Salah", "emoji": "❌" }
+          ],
+          "correctAnswer": "true",
+          "explanation": "Benar! Karena angka puluhannya 0, kita langsung membaca 4 ratusan dan 6 satuan menjadi 'empat ratus enam'."
+        },
+        {
+          "id": "g2-math-1-p4",
+          "type": "image-based",
+          "prompt": "Bandingkan dua skor kuis berikut. Skor manakah yang paling besar?",
+          "visual": {
+            "type": "comparison-cards",
+            "cards": [
+              { "emoji": "🦊", "label": "284" },
+              { "emoji": "🐼", "label": "248" },
+              { "emoji": "🦁", "label": "199" }
+            ]
+          },
+          "options": [
+            { "id": "a", "label": "284" },
+            { "id": "b", "label": "248" },
+            { "id": "c", "label": "199" },
+            { "id": "d", "label": "Semua sama" }
+          ],
+          "correctAnswer": "a",
+          "explanation": "284 memiliki 2 ratusan dan 8 puluhan, sehingga lebih besar daripada 248 (4 puluhan) dan 199 (1 ratusan)."
+        },
+        {
+          "id": "g2-math-1-p5",
+          "type": "multiple-choice",
+          "prompt": "Bilangan yang tepat di antara 299 dan 301 adalah...",
+          "options": [
+            { "id": "a", "label": "298" },
+            { "id": "b", "label": "300" },
+            { "id": "c", "label": "310" },
+            { "id": "d", "label": "200" }
+          ],
+          "correctAnswer": "b",
+          "explanation": "Setelah 299 bertambah 1 menjadi 300, lalu 301."
+        }
+      ],
+      "challengeQuestions": [
+        {
+          "id": "g2-math-1-c1",
+          "type": "multiple-choice",
+          "prompt": "Aku adalah bilangan ratusan. Angka ratusanku 6, angka satuanku 3, dan angka puluhanku 0. Siapakah aku?",
+          "options": [
+            { "id": "a", "label": "630" },
+            { "id": "b", "label": "603" },
+            { "id": "c", "label": "306" },
+            { "id": "d", "label": "360" }
+          ],
+          "correctAnswer": "b",
+          "explanation": "6 ratusan (600) + 0 puluhan (0) + 3 satuan (3) = 603."
+        },
+        {
+          "id": "g2-math-1-c2",
+          "type": "multiple-choice",
+          "prompt": "Urutan bilangan berikut dari yang TERKECIL ke TERBESAR yang benar adalah...",
+          "options": [
+            { "id": "a", "label": "412, 398, 425" },
+            { "id": "b", "label": "398, 412, 425" },
+            { "id": "c", "label": "425, 412, 398" },
+            { "id": "d", "label": "398, 425, 412" }
+          ],
+          "correctAnswer": "b",
+          "explanation": "398 paling kecil karena ratusannya 3, lalu 412, dan yang paling besar 425."
+        },
+        {
+          "id": "g2-math-1-c3",
+          "type": "true-false",
+          "prompt": "Benar atau Salah: Nilai angka 5 pada bilangan 512 adalah 500.",
+          "options": [
+            { "id": "true", "label": "Benar", "emoji": "✅" },
+            { "id": "false", "label": "Salah", "emoji": "❌" }
+          ],
+          "correctAnswer": "true",
+          "explanation": "Benar! Angka 5 berada di posisi ratusan sehingga nilainya adalah 500."
+        }
+      ],
+      "rewards": {
+        "xp": 60,
+        "badgeId": "g2-math-explorer-1",
+        "badgeName": "Master Ratusan"
+      }
+    },
+    {
+      "id": "g2-math-mult-div-basic",
+      "subjectId": "mathematics",
+      "order": 2,
+      "icon": "✖️",
+      "title": "Perkalian dan Pembagian Dasar",
+      "englishTitle": "Basic Multiplication & Division",
+      "description": "Memahami perkalian sebagai penjumlahan berulang dan pembagian sebagai pengelompokan adil.",
+      "estimatedMinutes": 10,
+      "learningObjectives": [
+        "Menghitung perkalian sederhana sebagai penjumlahan berulang.",
+        "Menyelesaikan pembagian dasar dengan membagi sama rata."
+      ],
+      "introduction": "Kalau ada 3 piring dan setiap piring berisi 4 kue, berapa jumlah semua kuenya? Yuk pelajari perkalian!",
+      "learningContent": [
+        {
+          "title": "Perkalian Adalah Penjumlahan Berulang",
+          "text": "Jika ada 3 kelompok yang masing-masing berisi 4 bintang, kita bisa menulisnya 3 × 4, yang artinya 4 + 4 + 4 = 12.",
+          "visual": {
+            "type": "comparison-cards",
+            "cards": [
+              { "emoji": "⭐⭐⭐⭐", "label": "Kelompok 1 (4)" },
+              { "emoji": "⭐⭐⭐⭐", "label": "Kelompok 2 (4)" },
+              { "emoji": "⭐⭐⭐⭐", "label": "Kelompok 3 (4)" }
+            ],
+            "caption": "3 × 4 = 4 + 4 + 4 = 12 bintang!"
+          },
+          "vocabulary": [
+            { "id": "Perkalian", "en": "Multiplication" },
+            { "id": "Kelompok", "en": "Groups" }
+          ],
+          "tip": "Angka depan menunjukkan banyak kelompok, angka belakang menunjukkan isi tiap kelompok."
+        },
+        {
+          "title": "Pembagian Adalah Membagi Sama Rata",
+          "text": "Jika 10 permen dibagikan kepada 2 teman sama banyak (10 ÷ 2), maka setiap teman mendapat 5 permen!",
+          "visual": {
+            "type": "comparison-cards",
+            "cards": [
+              { "emoji": "🍬🍬🍬🍬🍬", "label": "Teman 1 (5)" },
+              { "emoji": "🍬🍬🍬🍬🍬", "label": "Teman 2 (5)" }
+            ],
+            "caption": "10 ÷ 2 = 5 permen untuk setiap anak."
+          },
+          "vocabulary": [
+            { "id": "Pembagian", "en": "Division" },
+            { "id": "Sama rata", "en": "Equally" }
+          ],
+          "tip": "Pembagian adalah kebalikan dari perkalian: karena 2 × 5 = 10, maka 10 ÷ 2 = 5!"
+        }
+      ],
+      "interactiveActivity": {
+        "type": "match-pairs",
+        "title": "Cocokkan Perkalian & Pembagian!",
+        "instructions": "Ketuk operasi hitung di kiri lalu pasangkan dengan hasilnya di kanan!",
+        "pairs": [
+          { "left": "3 × 5", "leftEmoji": "✖️", "right": "15", "rightEmoji": "⭐" },
+          { "left": "4 × 2", "leftEmoji": "✖️", "right": "8", "rightEmoji": "🎈" },
+          { "left": "12 ÷ 3", "leftEmoji": "➗", "right": "4", "rightEmoji": "🍪" },
+          { "left": "20 ÷ 4", "leftEmoji": "➗", "right": "5", "rightEmoji": "🏆" }
+        ],
+        "successMessage": "Keren! Kamu jago perkalian dan pembagian dasar!"
+      },
+      "practiceQuestions": [
+        {
+          "id": "g2-math-2-p1",
+          "type": "multiple-choice",
+          "prompt": "Bentuk perkalian yang tepat dari 5 + 5 + 5 + 5 adalah...",
+          "englishHint": "Repeated addition as multiplication!",
+          "options": [
+            { "id": "a", "label": "4 × 5" },
+            { "id": "b", "label": "5 × 5" },
+            { "id": "c", "label": "4 + 5" },
+            { "id": "d", "label": "3 × 5" }
+          ],
+          "correctAnswer": "a",
+          "explanation": "Angka 5 dijumlahkan sebanyak 4 kali, sehingga bentuk perkaliannya adalah 4 × 5 = 20."
+        },
+        {
+          "id": "g2-math-2-p2",
+          "type": "image-based",
+          "prompt": "Ada 4 kantong apel, setiap kantong berisi 3 apel. Berapa jumlah apel seluruhnya?",
+          "visual": {
+            "type": "comparison-cards",
+            "cards": [
+              { "emoji": "🍎🍎🍎", "label": "Kantong 1" },
+              { "emoji": "🍎🍎🍎", "label": "Kantong 2" },
+              { "emoji": "🍎🍎🍎", "label": "Kantong 3" },
+              { "emoji": "🍎🍎🍎", "label": "Kantong 4" }
+            ]
+          },
+          "options": [
+            { "id": "a", "label": "7 apel" },
+            { "id": "b", "label": "10 apel" },
+            { "id": "c", "label": "12 apel" },
+            { "id": "d", "label": "15 apel" }
+          ],
+          "correctAnswer": "c",
+          "explanation": "4 × 3 = 3 + 3 + 3 + 3 = 12 apel."
+        },
+        {
+          "id": "g2-math-2-p3",
+          "type": "true-false",
+          "prompt": "Benar atau Salah: Bilangan berapa pun yang dikalikan dengan 1 hasilnya adalah bilangan itu sendiri.",
+          "options": [
+            { "id": "true", "label": "Benar", "emoji": "✅" },
+            { "id": "false", "label": "Salah", "emoji": "❌" }
+          ],
+          "correctAnswer": "true",
+          "explanation": "Benar! Misalnya 7 × 1 = 7 dan 9 × 1 = 9."
+        },
+        {
+          "id": "g2-math-2-p4",
+          "type": "multiple-choice",
+          "prompt": "Ibu memiliki 18 kue dan ingin membaginya sama rata ke dalam 3 piring. Berapa kue di setiap piring?",
+          "options": [
+            { "id": "a", "label": "5 kue" },
+            { "id": "b", "label": "6 kue" },
+            { "id": "c", "label": "9 kue" },
+            { "id": "d", "label": "15 kue" }
+          ],
+          "correctAnswer": "b",
+          "explanation": "18 ÷ 3 = 6, karena 3 × 6 = 18."
+        },
+        {
+          "id": "g2-math-2-p5",
+          "type": "multiple-choice",
+          "prompt": "Hasil dari 6 × 0 adalah...",
+          "options": [
+            { "id": "a", "label": "0" },
+            { "id": "b", "label": "1" },
+            { "id": "c", "label": "6" },
+            { "id": "d", "label": "60" }
+          ],
+          "correctAnswer": "a",
+          "explanation": "6 kelompok yang masing-masing berisi 0 benda tetap berjumlah 0."
+        }
+      ],
+      "challengeQuestions": [
+        {
+          "id": "g2-math-2-c1",
+          "type": "multiple-choice",
+          "prompt": "Di halaman ada 5 ekor bebek dan 2 ekor kucing. Berapakah jumlah kaki seluruh hewan tersebut?",
+          "options": [
+            { "id": "a", "label": "14 kaki" },
+            { "id": "b", "label": "18 kaki" },
+            { "id": "c", "label": "20 kaki" },
+            { "id": "d", "label": "28 kaki" }
+          ],
+          "correctAnswer": "b",
+          "explanation": "Bebek berkaki 2 (5 × 2 = 10 kaki) dan kucing berkaki 4 (2 × 4 = 8 kaki). Total = 10 + 8 = 18 kaki."
+        },
+        {
+          "id": "g2-math-2-c2",
+          "type": "multiple-choice",
+          "prompt": "Jika 24 ÷ 4 = 6, maka kalimat perkalian yang sesuai adalah...",
+          "options": [
+            { "id": "a", "label": "4 × 6 = 24" },
+            { "id": "b", "label": "24 × 4 = 6" },
+            { "id": "c", "label": "6 × 6 = 24" },
+            { "id": "d", "label": "4 + 6 = 24" }
+          ],
+          "correctAnswer": "a",
+          "explanation": "Pembagian dan perkalian saling berhubungan: 24 ÷ 4 = 6 sama artinya dengan 4 × 6 = 24."
+        },
+        {
+          "id": "g2-math-2-c3",
+          "type": "true-false",
+          "prompt": "Benar atau Salah: 3 × 6 hasilnya lebih kecil daripada 4 × 5.",
+          "options": [
+            { "id": "true", "label": "Benar", "emoji": "✅" },
+            { "id": "false", "label": "Salah", "emoji": "❌" }
+          ],
+          "correctAnswer": "true",
+          "explanation": "Benar! 3 × 6 = 18, sedangkan 4 × 5 = 20, dan 18 lebih kecil dari 20."
+        }
+      ],
+      "rewards": {
+        "xp": 65,
+        "badgeId": "g2-math-explorer-2",
+        "badgeName": "Ahli Perkalian"
+      }
+    },
+    {
+      "id": "g2-math-length-weight-time",
+      "subjectId": "mathematics",
+      "order": 3,
+      "icon": "⏰",
+      "title": "Mengukur Panjang, Berat, dan Waktu",
+      "englishTitle": "Length, Weight & Time",
+      "description": "Mengenal alat ukur baku (penggaris, timbangan, jam) serta membaca waktu pada jam dinding.",
+      "estimatedMinutes": 9,
+      "learningObjectives": [
+        "Memilih alat ukur yang tepat untuk panjang, berat, dan waktu.",
+        "Membaca jam tepat dan setengah jam pada jam analog."
+      ],
+      "introduction": "Pukul berapa kamu berangkat sekolah? Alat apa untuk mengukur panjang pensil? Ayo kita pelajari!",
+      "learningContent": [
+        {
+          "title": "Alat Ukur Panjang dan Berat",
+          "text": "Penggaris atau meteran digunakan untuk mengukur panjang (satuan cm atau m). Timbangan digunakan untuk mengukur berat (satuan gram atau kg).",
+          "visual": {
+            "type": "comparison-cards",
+            "cards": [
+              { "emoji": "📏", "label": "Penggaris (cm)", "english": "Ruler" },
+              { "emoji": "⚖️", "label": "Timbangan (kg)", "english": "Scale" },
+              { "emoji": "🕰️", "label": "Jam (Waktu)", "english": "Clock" }
+            ],
+            "caption": "Gunakan alat ukur yang sesuai dengan benda yang diukur!"
+          },
+          "vocabulary": [
+            { "id": "Panjang", "en": "Length" },
+            { "id": "Berat", "en": "Weight" }
+          ],
+          "tip": "1 meter (1 m) sama panjang dengan 100 sentimeter (100 cm)!"
+        },
+        {
+          "title": "Membaca Jarum Jam",
+          "text": "Pada jam analog, jarum pendek menunjuk angka jam dan jarum panjang menunjuk menit. Jika jarum panjang di angka 12, berarti tepat. Jika di angka 6, berarti lewat 30 menit (setengah).",
+          "visual": {
+            "type": "scene-card",
+            "emoji": "🕖",
+            "title": "Pukul 07.00 Pagi",
+            "subtitle": "Jarum pendek di angka 7 dan jarum panjang di angka 12."
+          },
+          "vocabulary": [
+            { "id": "Jam", "en": "Hour" },
+            { "id": "Menit", "en": "Minute" }
+          ],
+          "tip": "Lihat jarum pendek dulu untuk tahu jamnya, lalu lihat jarum panjang!"
+        }
+      ],
+      "interactiveActivity": {
+        "type": "classify-bins",
+        "title": "Pilih Alat Ukur yang Tepat!",
+        "instructions": "Tentukan apakah benda atau kegiatan berikut diukur dengan Penggaris, Timbangan, atau Jam!",
+        "bins": [
+          { "id": "panjang", "label": "Penggaris / Meteran", "emoji": "📏" },
+          { "id": "berat", "label": "Timbangan", "emoji": "⚖️" },
+          { "id": "waktu", "label": "Jam / Stopwatch", "emoji": "⏰" }
+        ],
+        "items": [
+          { "emoji": "✏️", "label": "Panjang pensil", "binId": "panjang", "feedback": "Tepat! Panjang pensil diukur dengan penggaris (cm)." },
+          { "emoji": "🍉", "label": "Berat buah semangka", "binId": "berat", "feedback": "Benar! Berat buah diukur dengan timbangan (kg)." },
+          { "emoji": "😴", "label": "Lama waktu tidur malam", "binId": "waktu", "feedback": "Bagus! Lama kegiatan diukur menggunakan jam." },
+          { "emoji": "🚪", "label": "Tinggi pintu kamar", "binId": "panjang", "feedback": "Hebat! Tinggi pintu diukur menggunakan meteran." }
+        ],
+        "successMessage": "Pintar! Kamu tahu alat ukur yang tepat untuk panjang, berat, dan waktu!"
+      },
+      "practiceQuestions": [
+        {
+          "id": "g2-math-3-p1",
+          "type": "multiple-choice",
+          "prompt": "Alat yang tepat untuk mengukur berat beras 2 kilogram di warung adalah...",
+          "options": [
+            { "id": "a", "label": "Penggaris" },
+            { "id": "b", "label": "Timbangan" },
+            { "id": "c", "label": "Jam tangan" },
+            { "id": "d", "label": "Termometer" }
+          ],
+          "correctAnswer": "b",
+          "explanation": "Berat suatu benda dalam satuan kilogram diukur menggunakan timbangan."
+        },
+        {
+          "id": "g2-math-3-p2",
+          "type": "multiple-choice",
+          "prompt": "Jarum pendek jam menunjuk angka 9 dan jarum panjang menunjuk angka 12. Pukul berapakah sekarang?",
+          "options": [
+            { "id": "a", "label": "Pukul 12.09" },
+            { "id": "b", "label": "Pukul 09.00" },
+            { "id": "c", "label": "Pukul 09.30" },
+            { "id": "d", "label": "Pukul 06.00" }
+          ],
+          "correctAnswer": "b",
+          "explanation": "Jika jarum pendek di angka 9 dan jarum panjang tepat di angka 12, berarti pukul 09.00."
+        },
+        {
+          "id": "g2-math-3-p3",
+          "type": "true-false",
+          "prompt": "Benar atau Salah: 1 meter sama panjang dengan 100 sentimeter.",
+          "options": [
+            { "id": "true", "label": "Benar", "emoji": "✅" },
+            { "id": "false", "label": "Salah", "emoji": "❌" }
+          ],
+          "correctAnswer": "true",
+          "explanation": "Benar! 1 m = 100 cm."
+        },
+        {
+          "id": "g2-math-3-p4",
+          "type": "image-based",
+          "prompt": "Pita merah panjangnya 15 cm dan pita biru panjangnya 20 cm. Berapa panjang kedua pita jika disambung?",
+          "visual": {
+            "type": "scene-card",
+            "emoji": "🎀📏",
+            "title": "15 cm + 20 cm"
+          },
+          "options": [
+            { "id": "a", "label": "25 cm" },
+            { "id": "b", "label": "30 cm" },
+            { "id": "c", "label": "35 cm" },
+            { "id": "d", "label": "5 cm" }
+          ],
+          "correctAnswer": "c",
+          "explanation": "15 cm + 20 cm = 35 cm."
+        },
+        {
+          "id": "g2-math-3-p5",
+          "type": "multiple-choice",
+          "prompt": "Dalam 1 hari penuh, ada berapa jam?",
+          "options": [
+            { "id": "a", "label": "12 jam" },
+            { "id": "b", "label": "24 jam" },
+            { "id": "c", "label": "60 jam" },
+            { "id": "d", "label": "7 jam" }
+          ],
+          "correctAnswer": "b",
+          "explanation": "Satu hari penuh (siang dan malam) terdiri dari 24 jam."
+        }
+      ],
+      "challengeQuestions": [
+        {
+          "id": "g2-math-3-c1",
+          "type": "multiple-choice",
+          "prompt": "Lani mulai membaca buku pukul 08.00 dan selesai pukul 10.00. Berapa jam lama Lani membaca?",
+          "options": [
+            { "id": "a", "label": "1 jam" },
+            { "id": "b", "label": "2 jam" },
+            { "id": "c", "label": "3 jam" },
+            { "id": "d", "label": "8 jam" }
+          ],
+          "correctAnswer": "b",
+          "explanation": "Dari pukul 08.00 ke 10.00 selisihnya adalah 10 − 8 = 2 jam."
+        },
+        {
+          "id": "g2-math-3-c2",
+          "type": "multiple-choice",
+          "prompt": "Satu kantong jeruk beratnya 2 kg. Jika Ibu membeli 3 kantong jeruk yang sama, berapa total berat jeruk Ibu?",
+          "options": [
+            { "id": "a", "label": "5 kg" },
+            { "id": "b", "label": "6 kg" },
+            { "id": "c", "label": "4 kg" },
+            { "id": "d", "label": "8 kg" }
+          ],
+          "correctAnswer": "b",
+          "explanation": "3 kantong × 2 kg = 6 kg."
+        },
+        {
+          "id": "g2-math-3-c3",
+          "type": "true-false",
+          "prompt": "Benar atau Salah: Papan tulis di kelas lebih mudah diukur menggunakan meteran daripada penggaris kecil 15 cm.",
+          "options": [
+            { "id": "true", "label": "Benar", "emoji": "✅" },
+            { "id": "false", "label": "Salah", "emoji": "❌" }
+          ],
+          "correctAnswer": "true",
+          "explanation": "Benar! Karena papan tulis cukup panjang, meteran jauh lebih praktis daripada penggaris kecil."
+        }
+      ],
+      "rewards": {
+        "xp": 65,
+        "badgeId": "g2-math-explorer-3",
+        "badgeName": "Pengukur Cerdas"
+      }
+    }
+  ]
+}

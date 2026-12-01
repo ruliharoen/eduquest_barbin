@@ -1,0 +1,539 @@
+{
+  "gradeId": "grade-2",
+  "subjectId": "bahasa-indonesia",
+  "subjectName": "Bahasa Indonesia",
+  "topics": [
+    {
+      "id": "g2-bi-feelings-punctuation",
+      "subjectId": "bahasa-indonesia",
+      "order": 1,
+      "icon": "😊",
+      "title": "Mengenal Perasaan dan Tanda Baca",
+      "englishTitle": "Feelings & Punctuation",
+      "description": "Mengungkapkan perasaan dengan sopan serta memakai tanda titik (.), tanya (?), dan seru (!).",
+      "estimatedMinutes": 8,
+      "learningObjectives": [
+        "Mengenali kosakata perasaan seperti senang, sedih, kaget, dan bangga.",
+        "Menggunakan tanda titik, tanda tanya, dan tanda seru dengan tepat."
+      ],
+      "introduction": "Bagaimana perasaanmu hari ini? Yuk belajar menuliskannya dengan tanda baca yang benar!",
+      "learningContent": [
+        {
+          "title": "Beragam Perasaan Hati Kita",
+          "text": "Setiap orang bisa merasakan bermacam perasaan: senang saat bermain, sedih saat mainan rusak, takut saat gelap, atau bangga saat berhasil mencoba hal baru.",
+          "visual": {
+            "type": "comparison-cards",
+            "cards": [
+              { "emoji": "😄", "label": "Senang", "english": "Happy" },
+              { "emoji": "😢", "label": "Sedih", "english": "Sad" },
+              { "emoji": "😮", "label": "Kaget", "english": "Surprised" },
+              { "emoji": "😌", "label": "Tenang", "english": "Calm" }
+            ],
+            "caption": "Mengenal perasaan membantu kita bercerita dengan jujur dan sopan."
+          },
+          "vocabulary": [
+            { "id": "Perasaan", "en": "Feelings" },
+            { "id": "Bangga", "en": "Proud" }
+          ],
+          "tip": "Jika teman sedang sedih, hiburlah dengan kata-kata yang lembut!"
+        },
+        {
+          "title": "Tiga Tanda Baca Penting",
+          "text": "Tanda titik (.) mengakhiri kalimat biasa. Tanda tanya (?) mengakhiri kalimat pertanyaan. Tanda seru (!) dipakai untuk kalimat perintah atau rasa kagum!",
+          "visual": {
+            "type": "comparison-cards",
+            "cards": [
+              { "emoji": "⚪", "label": "Titik (.) Berita", "english": "Period" },
+              { "emoji": "❓", "label": "Tanya (?) Bertanya", "english": "Question Mark" },
+              { "emoji": "❗", "label": "Seru (!) Kagum/Perintah", "english": "Exclamation Mark" }
+            ],
+            "caption": "Contoh: Wah, indah sekali! / Siapa namamu? / Aku suka membaca."
+          },
+          "vocabulary": [
+            { "id": "Tanda Baca", "en": "Punctuation" },
+            { "id": "Kalimat Tanya", "en": "Question" }
+          ],
+          "tip": "Ingat: di awal kalimat selalu gunakan huruf kapital (huruf besar)!"
+        }
+      ],
+      "interactiveActivity": {
+        "type": "classify-bins",
+        "title": "Pasangkan Kalimat dengan Tanda Bacanya!",
+        "instructions": "Masukkan setiap kalimat ke kotak Titik (.), Tanya (?), atau Seru (!) yang sesuai!",
+        "bins": [
+          { "id": "titik", "label": "Tanda Titik (.)", "emoji": "⚪" },
+          { "id": "tanya", "label": "Tanda Tanya (?)", "emoji": "❓" },
+          { "id": "seru", "label": "Tanda Seru (!)", "emoji": "❗" }
+        ],
+        "items": [
+          { "emoji": "📚", "label": "Saya membaca buku di perpustakaan", "binId": "titik", "feedback": "Benar! Itu kalimat berita, jadi diakhiri tanda titik (.)." },
+          { "emoji": "🙋", "label": "Di mana kamu meletakkan pensilku", "binId": "tanya", "feedback": "Tepat! Kalimat ini bertanya, jadi memakai tanda tanya (?)." },
+          { "emoji": "🧹", "label": "Tolong rapikan bukumu sekarang", "binId": "seru", "feedback": "Hebat! Kalimat perintah/ajakan memakai tanda seru (!)." },
+          { "emoji": "🌈", "label": "Wah, warna pelanginya cerah sekali", "binId": "seru", "feedback": "Bagus! Ungkapan kagum diakhiri tanda seru (!)." }
+        ],
+        "successMessage": "Luar biasa! Kamu sudah paham kapan memakai tanda titik, tanya, dan seru!"
+      },
+      "practiceQuestions": [
+        {
+          "id": "g2-bi-1-p1",
+          "type": "multiple-choice",
+          "prompt": "Tanda baca yang tepat untuk mengakhiri kalimat: 'Siapa yang menang lomba menggambar...' adalah...",
+          "options": [
+            { "id": "a", "label": "Tanda titik (.)" },
+            { "id": "b", "label": "Tanda tanya (?)" },
+            { "id": "c", "label": "Tanda seru (!)" },
+            { "id": "d", "label": "Tanda koma (,)" }
+          ],
+          "correctAnswer": "b",
+          "explanation": "Karena memakai kata tanya 'Siapa', kalimat ini harus diakhiri tanda tanya (?)."
+        },
+        {
+          "id": "g2-bi-1-p2",
+          "type": "image-based",
+          "prompt": "Rani mendapat nilai bagus setelah rajin belajar. Perasaan apakah yang dirasakan Rani?",
+          "visual": {
+            "type": "scene-card",
+            "emoji": "👧🏅😊",
+            "title": "Rani tersenyum lebar"
+          },
+          "options": [
+            { "id": "a", "label": "Senang dan bangga" },
+            { "id": "b", "label": "Takut dan cemas" },
+            { "id": "c", "label": "Marah" },
+            { "id": "d", "label": "Mengantuk" }
+          ],
+          "correctAnswer": "a",
+          "explanation": "Meraih hasil baik setelah berusaha membuat hati kita senang dan bangga."
+        },
+        {
+          "id": "g2-bi-1-p3",
+          "type": "true-false",
+          "prompt": "Benar atau Salah: Huruf pertama pada awal sebuah kalimat harus ditulis dengan huruf kapital.",
+          "options": [
+            { "id": "true", "label": "Benar", "emoji": "✅" },
+            { "id": "false", "label": "Salah", "emoji": "❌" }
+          ],
+          "correctAnswer": "true",
+          "explanation": "Benar! Awal kalimat dan nama orang selalu diawali huruf kapital."
+        },
+        {
+          "id": "g2-bi-1-p4",
+          "type": "multiple-choice",
+          "prompt": "Penulisan kalimat yang paling benar sesuai ejaan adalah...",
+          "options": [
+            { "id": "a", "label": "budi pergi ke sekolah?" },
+            { "id": "b", "label": "Budi pergi ke sekolah." },
+            { "id": "c", "label": "budi Pergi ke Sekolah!" },
+            { "id": "d", "label": "Budi pergi ke sekolah" }
+          ],
+          "correctAnswer": "b",
+          "explanation": "'Budi pergi ke sekolah.' diawali huruf kapital 'B' dan diakhiri tanda titik (.)."
+        },
+        {
+          "id": "g2-bi-1-p5",
+          "type": "multiple-choice",
+          "prompt": "Kalimat manakah yang menunjukkan rasa KAGUM?",
+          "options": [
+            { "id": "a", "label": "Kapan kita berangkat?" },
+            { "id": "b", "label": "Wah, indah sekali pemandangan gunung ini!" },
+            { "id": "c", "label": "Adik tidur siang di kamar." },
+            { "id": "d", "label": "Apakah itu tas milikmu?" }
+          ],
+          "correctAnswer": "b",
+          "explanation": "Kata 'Wah' dan tanda seru (!) menunjukkan rasa kagum."
+        }
+      ],
+      "challengeQuestions": [
+        {
+          "id": "g2-bi-1-c1",
+          "type": "multiple-choice",
+          "prompt": "Ketika temanmu merasa sedih karena pensilnya hilang, kalimat paling baik yang bisa kamu ucapkan adalah...",
+          "options": [
+            { "id": "a", "label": "Salahmu sendiri tidak hati-hati!" },
+            { "id": "b", "label": "Jangan sedih ya, ayo kita cari sama-sama atau pakai pensilku dulu." },
+            { "id": "c", "label": "Biarkan saja, aku mau bermain sendiri." },
+            { "id": "d", "label": "Lucu sekali kamu menangis." }
+          ],
+          "correctAnswer": "b",
+          "explanation": "Menghibur teman dengan kata lembut dan menawarkan bantuan menunjukkan sikap empati."
+        },
+        {
+          "id": "g2-bi-1-c2",
+          "type": "multiple-choice",
+          "prompt": "Kata yang harus memakai huruf kapital meskipun berada di tengah kalimat adalah...",
+          "options": [
+            { "id": "a", "label": "Nama orang seperti Siti" },
+            { "id": "b", "label": "Nama benda seperti meja" },
+            { "id": "c", "label": "Kata kerja seperti makan" },
+            { "id": "d", "label": "Kata sifat seperti merah" }
+          ],
+          "correctAnswer": "a",
+          "explanation": "Nama orang selalu ditulis dengan huruf kapital di huruf pertamanya."
+        },
+        {
+          "id": "g2-bi-1-c3",
+          "type": "true-false",
+          "prompt": "Benar atau Salah: Kalimat 'Ayo kita jaga kebersihan kelas!' cocok diakhiri dengan tanda seru (!).",
+          "options": [
+            { "id": "true", "label": "Benar", "emoji": "✅" },
+            { "id": "false", "label": "Salah", "emoji": "❌" }
+          ],
+          "correctAnswer": "true",
+          "explanation": "Benar! Kata 'Ayo' adalah kalimat ajakan yang tepat diakhiri tanda seru."
+        }
+      ],
+      "rewards": {
+        "xp": 55,
+        "badgeId": "g2-bi-explorer-1",
+        "badgeName": "Penulis Rapi"
+      }
+    },
+    {
+      "id": "g2-bi-fables",
+      "subjectId": "bahasa-indonesia",
+      "order": 2,
+      "icon": "🦊",
+      "title": "Membaca Cerita Fabel",
+      "englishTitle": "Reading Fables",
+      "description": "Memahami cerita hewan yang dapat berbicara (fabel) serta menemukan sifat tokoh dan amanatnya.",
+      "estimatedMinutes": 10,
+      "learningObjectives": [
+        "Mengenal ciri-ciri cerita fabel.",
+        "Menemukan sifat tokoh dan amanat (pesan moral) dari fabel."
+      ],
+      "introduction": "Pernahkah kamu membaca kisah Kancil atau Semut dan Belalang? Yuk temukan pesan baiknya!",
+      "learningContent": [
+        {
+          "title": "Apa Itu Cerita Fabel?",
+          "text": "Fabel adalah cerita dongeng yang tokohnya adalah hewan-hewan yang bisa berbicara, berpikir, dan berperilaku seperti manusia.",
+          "visual": {
+            "type": "scene-card",
+            "emoji": "🐜🦗",
+            "title": "Kisah Semut dan Belalang",
+            "subtitle": "Saat musim panas, Semut rajin mengumpulkan makanan, sedangkan Belalang asyik bernyanyi saja."
+          },
+          "vocabulary": [
+            { "id": "Fabel", "en": "Fable" },
+            { "id": "Amanat", "en": "Moral Message" }
+          ],
+          "tip": "Perhatikan perilaku hewan di dalam fabel untuk mengetahui mana sifat baik yang patut ditiru!"
+        },
+        {
+          "title": "Menemukan Amanat Cerita",
+          "text": "Di akhir kisah Semut dan Belalang, saat hujan datang, Semut punya persediaan makanan dan mau berbagi kepada Belalang yang kelaparan. Kita belajar untuk rajin menabung dan suka menolong!",
+          "visual": {
+            "type": "comparison-cards",
+            "cards": [
+              { "emoji": "🐜", "label": "Semut: Rajin & Baik Hati" },
+              { "emoji": "🦗", "label": "Belalang: Belajar dari Kesalahan" }
+            ],
+            "caption": "Setiap fabel selalu menyimpan nasihat baik untuk pembacanya."
+          },
+          "vocabulary": [
+            { "id": "Tokoh", "en": "Character" },
+            { "id": "Sifat", "en": "Trait" }
+          ],
+          "tip": "Amanat adalah pelajaran baik yang bisa kamu praktikkan setelah selesai membaca!"
+        }
+      ],
+      "interactiveActivity": {
+        "type": "match-pairs",
+        "title": "Cocokkan Tokoh Fabel & Sifatnya!",
+        "instructions": "Pasangkan tokoh cerita di kiri dengan sifat atau pelajarannya di kanan!",
+        "pairs": [
+          { "left": "Semut pekerja keras", "leftEmoji": "🐜", "right": "Rajin menabung makanan", "rightEmoji": "🌾" },
+          { "left": "Kura-kura pantang menyerah", "leftEmoji": "🐢", "right": "Tekun hingga garis akhir", "rightEmoji": "🏁" },
+          { "left": "Kelinci yang terlalu yakin", "leftEmoji": "🐇", "right": "Lengah saat lomba lari", "rightEmoji": "😴" },
+          { "left": "Merpati penolong", "leftEmoji": "🕊️", "right": "Membantu semut di sungai", "rightEmoji": "🍃" }
+        ],
+        "successMessage": "Keren! Kamu memahami karakter tokoh-tokoh dalam cerita fabel!"
+      },
+      "practiceQuestions": [
+        {
+          "id": "g2-bi-2-p1",
+          "type": "multiple-choice",
+          "prompt": "Cerita dongeng yang tokoh-tokohnya berupa hewan yang bisa berbicara disebut...",
+          "options": [
+            { "id": "a", "label": "Berita" },
+            { "id": "b", "label": "Fabel" },
+            { "id": "c", "label": "Pantun" },
+            { "id": "d", "label": "Resep" }
+          ],
+          "correctAnswer": "b",
+          "explanation": "Fabel adalah cerita khayalan dengan tokoh hewan yang berperilaku seperti manusia."
+        },
+        {
+          "id": "g2-bi-2-p2",
+          "type": "multiple-choice",
+          "prompt": "Dalam kisah Semut dan Belalang, sifat baik apakah yang dimiliki Semut?",
+          "options": [
+            { "id": "a", "label": "Pemalas" },
+            { "id": "b", "label": "Rajin bekerja dan suka berbagi" },
+            { "id": "c", "label": "Sombong" },
+            { "id": "d", "label": "Suka mengejek" }
+          ],
+          "correctAnswer": "b",
+          "explanation": "Semut rajin bekerja mengumpulkan makanan dan tetap mau menolong Belalang saat kesusahan."
+        },
+        {
+          "id": "g2-bi-2-p3",
+          "type": "true-false",
+          "prompt": "Benar atau Salah: Amanat adalah pesan moral atau pelajaran baik yang disampaikan melalui cerita.",
+          "options": [
+            { "id": "true", "label": "Benar", "emoji": "✅" },
+            { "id": "false", "label": "Salah", "emoji": "❌" }
+          ],
+          "correctAnswer": "true",
+          "explanation": "Benar! Amanat adalah nilai kebaikan yang bisa dipetik pembaca dari sebuah cerita."
+        },
+        {
+          "id": "g2-bi-2-p4",
+          "type": "image-based",
+          "prompt": "Dalam kisah Kura-kura dan Kelinci, mengapa Kura-kura bisa menang lomba lari?",
+          "visual": {
+            "type": "scene-card",
+            "emoji": "🐢🏁🐇",
+            "title": "Lomba Lari di Hutan"
+          },
+          "options": [
+            { "id": "a", "label": "Karena Kura-kura tekun berjalan tanpa menyerah" },
+            { "id": "b", "label": "Karena Kura-kura memakai mobil" },
+            { "id": "c", "label": "Karena Kelinci tidak punya kaki" },
+            { "id": "d", "label": "Karena garis finisnya dipindahkan" }
+          ],
+          "correctAnswer": "a",
+          "explanation": "Walau jalannya pelan, Kura-kura terus melangkah dengan tekun, sedangkan Kelinci lengah dan tertidur."
+        },
+        {
+          "id": "g2-bi-2-p5",
+          "type": "multiple-choice",
+          "prompt": "Pesan baik dari kisah Kelinci yang sombong adalah...",
+          "options": [
+            { "id": "a", "label": "Jangan meremehkan orang lain dan jangan sombong" },
+            { "id": "b", "label": "Tidur di tengah jalan saat berlomba" },
+            { "id": "c", "label": "Berhenti belajar jika sudah merasa pintar" },
+            { "id": "d", "label": "Mengejek teman yang lebih lambat" }
+          ],
+          "correctAnswer": "a",
+          "explanation": "Kesombongan membuat Kelinci lengah. Kita harus tetap rendah hati dan menghargai orang lain."
+        }
+      ],
+      "challengeQuestions": [
+        {
+          "id": "g2-bi-2-c1",
+          "type": "multiple-choice",
+          "prompt": "Bacalah penggalan fabel ini: 'Tikus kecil menggigit jaring pemburu hingga putus agar Singa bisa bebas.' Mengapa Tikus mau menolong Singa?",
+          "options": [
+            { "id": "a", "label": "Untuk membalas kebaikan karena Singa pernah melepaskannya" },
+            { "id": "b", "label": "Karena Tikus suka merusak semua tali" },
+            { "id": "c", "label": "Agar Tikus mendapat uang" },
+            { "id": "d", "label": "Karena Tikus ingin tidur di jaring" }
+          ],
+          "correctAnswer": "a",
+          "explanation": "Dalam fabel Singa dan Tikus, kebaikan yang pernah diberikan Singa dibalas oleh Tikus saat Singa membutuhkan bantuan."
+        },
+        {
+          "id": "g2-bi-2-c2",
+          "type": "multiple-choice",
+          "prompt": "Manakah contoh judul cerita yang BUKAN termasuk fabel?",
+          "options": [
+            { "id": "a", "label": "Kancil dan Buaya" },
+            { "id": "b", "label": "Gagak yang Cerdik" },
+            { "id": "c", "label": "Cara Menanam Jagung di Kebun" },
+            { "id": "d", "label": "Persahabatan Rusa dan Tupai" }
+          ],
+          "correctAnswer": "c",
+          "explanation": "'Cara Menanam Jagung di Kebun' adalah teks petunjuk atau bacaan informasi, bukan dongeng hewan."
+        },
+        {
+          "id": "g2-bi-2-c3",
+          "type": "true-false",
+          "prompt": "Benar atau Salah: Tokoh yang kecil dan lemah dalam fabel pun tetap bisa berbuat kebaikan yang besar.",
+          "options": [
+            { "id": "true", "label": "Benar", "emoji": "✅" },
+            { "id": "false", "label": "Salah", "emoji": "❌" }
+          ],
+          "correctAnswer": "true",
+          "explanation": "Benar! Seperti Tikus menolong Singa atau Semut membantu temannya, siapa pun bisa berbuat baik."
+        }
+      ],
+      "rewards": {
+        "xp": 60,
+        "badgeId": "g2-bi-explorer-2",
+        "badgeName": "Sahabat Fabel"
+      }
+    },
+    {
+      "id": "g2-bi-active-sentences",
+      "subjectId": "bahasa-indonesia",
+      "order": 3,
+      "icon": "📝",
+      "title": "Kalimat Aktif dan Kata Tanya",
+      "englishTitle": "Sentences & Question Words",
+      "description": "Menyusun kalimat dengan pola Subjek-Predikat-Objek (SPO) serta menggunakan kata tanya yang tepat.",
+      "estimatedMinutes": 9,
+      "learningObjectives": [
+        "Mengenali pola sederhana pelaku (Subjek), kegiatan (Predikat), dan sasaran (Objek).",
+        "Memilih kata tanya apa, siapa, di mana, dan kapan dengan benar."
+      ],
+      "introduction": "Ayo rangkai kata-kata menjadi kalimat lengkap dan ajukan pertanyaan yang jelas!",
+      "learningContent": [
+        {
+          "title": "Mengenal Pola Kalimat SPO",
+          "text": "Kalimat lengkap biasanya berisi siapa pelakunya (Subjek), apa yang dikerjakan (Predikat), dan benda yang dikenai pekerjaan (Objek).",
+          "visual": {
+            "type": "comparison-cards",
+            "cards": [
+              { "emoji": "👦", "label": "Dito (Subjek)", "english": "Subject" },
+              { "emoji": "🎨", "label": "menggambar (Predikat)", "english": "Verb" },
+              { "emoji": "🏔️", "label": "gunung (Objek)", "english": "Object" }
+            ],
+            "caption": "Dito menggambar gunung. (Subjek + Predikat + Objek)"
+          },
+          "vocabulary": [
+            { "id": "Subjek", "en": "Subject" },
+            { "id": "Kata Kerja", "en": "Verb" }
+          ],
+          "tip": "Tanyakan: Siapa yang melakukan? (S), Apa kegiatannya? (P), Apa bendanya? (O)."
+        },
+        {
+          "title": "Menggunakan Kata Tanya",
+          "text": "Setiap kata tanya punya fungsi khusus: 'Siapa' untuk orang, 'Apa' untuk benda/hal, 'Di mana' untuk tempat, dan 'Kapan' untuk waktu.",
+          "visual": {
+            "type": "comparison-cards",
+            "cards": [
+              { "emoji": "👤", "label": "Siapa (Orang)", "english": "Who" },
+              { "emoji": "📦", "label": "Apa (Benda)", "english": "What" },
+              { "emoji": "📍", "label": "Di mana (Tempat)", "english": "Where" },
+              { "emoji": "🕒", "label": "Kapan (Waktu)", "english": "When" }
+            ],
+            "caption": "Pilih kata tanya sesuai informasi yang ingin kamu ketahui!"
+          },
+          "vocabulary": [
+            { "id": "Siapa", "en": "Who" },
+            { "id": "Di mana", "en": "Where" }
+          ],
+          "tip": "Jangan lupa akhiri kalimat tanya dengan tanda tanya (?)!"
+        }
+      ],
+      "interactiveActivity": {
+        "type": "sequence-builder",
+        "title": "Susun Kalimat SPO yang Benar!",
+        "instructions": "Ketuk kartu kata secara berurutan menjadi kalimat lengkap: \"Nadia menyiram tanaman\"",
+        "tiles": ["tanaman", "menyiram", "Nadia"],
+        "targetSequence": ["Nadia", "menyiram", "tanaman"],
+        "joinWith": " ",
+        "successMessage": "Tepat sekali! Nadia (Subjek) - menyiram (Predikat) - tanaman (Objek)."
+      },
+      "practiceQuestions": [
+        {
+          "id": "g2-bi-3-p1",
+          "type": "multiple-choice",
+          "prompt": "Kata tanya yang tepat untuk menanyakan TEMPAT adalah...",
+          "options": [
+            { "id": "a", "label": "Siapa" },
+            { "id": "b", "label": "Kapan" },
+            { "id": "c", "label": "Di mana" },
+            { "id": "d", "label": "Berapa" }
+          ],
+          "correctAnswer": "c",
+          "explanation": "'Di mana' digunakan untuk menanyakan tempat atau lokasi."
+        },
+        {
+          "id": "g2-bi-3-p2",
+          "type": "multiple-choice",
+          "prompt": "Pada kalimat 'Ibu memasak sayur.', kata yang berperan sebagai PELAKU (Subjek) adalah...",
+          "options": [
+            { "id": "a", "label": "Ibu" },
+            { "id": "b", "label": "memasak" },
+            { "id": "c", "label": "sayur" },
+            { "id": "d", "label": "memasak sayur" }
+          ],
+          "correctAnswer": "a",
+          "explanation": "Ibu adalah orang yang melakukan kegiatan memasak, sehingga Ibu adalah Subjek."
+        },
+        {
+          "id": "g2-bi-3-p3",
+          "type": "true-false",
+          "prompt": "Benar atau Salah: Kata tanya 'Kapan' digunakan untuk menanyakan waktu kejadian.",
+          "options": [
+            { "id": "true", "label": "Benar", "emoji": "✅" },
+            { "id": "false", "label": "Salah", "emoji": "❌" }
+          ],
+          "correctAnswer": "true",
+          "explanation": "Benar! Contohnya: 'Kapan kita pergi ke kebun binatang?' dijawab dengan waktu (misalnya hari Minggu)."
+        },
+        {
+          "id": "g2-bi-3-p4",
+          "type": "multiple-choice",
+          "prompt": "Lengkapi pertanyaan berikut: '... nama guru olahragamu?'",
+          "options": [
+            { "id": "a", "label": "Kapan" },
+            { "id": "b", "label": "Siapa" },
+            { "id": "c", "label": "Di mana" },
+            { "id": "d", "label": "Mengapa" }
+          ],
+          "correctAnswer": "b",
+          "explanation": "Karena menanyakan orang (guru olahraga), kata tanya yang tepat adalah 'Siapa'."
+        },
+        {
+          "id": "g2-bi-3-p5",
+          "type": "multiple-choice",
+          "prompt": "Susunan kalimat SPO yang tepat dari kata 'membaca - kakek - koran' adalah...",
+          "options": [
+            { "id": "a", "label": "Koran membaca kakek." },
+            { "id": "b", "label": "Kakek membaca koran." },
+            { "id": "c", "label": "Membaca kakek koran." },
+            { "id": "d", "label": "Kakek koran membaca." }
+          ],
+          "correctAnswer": "b",
+          "explanation": "Kakek (Subjek) + membaca (Predikat) + koran (Objek) adalah susunan yang benar."
+        }
+      ],
+      "challengeQuestions": [
+        {
+          "id": "g2-bi-3-c1",
+          "type": "multiple-choice",
+          "prompt": "Jika jawabannya adalah 'Di lapangan sekolah.', maka pertanyaan yang paling tepat adalah...",
+          "options": [
+            { "id": "a", "label": "Siapa yang bermain bola?" },
+            { "id": "b", "label": "Di mana anak-anak bermain bola?" },
+            { "id": "c", "label": "Kapan mereka bermain bola?" },
+            { "id": "d", "label": "Apa warna bola itu?" }
+          ],
+          "correctAnswer": "b",
+          "explanation": "Jawabannya menyebutkan tempat ('Di lapangan sekolah'), jadi pertanyaannya harus memakai kata tanya 'Di mana'."
+        },
+        {
+          "id": "g2-bi-3-c2",
+          "type": "multiple-choice",
+          "prompt": "Pada kalimat 'Rama menendang bola dengan kencang', manakah kata yang menunjukkan KEGIATAN (Predikat)?",
+          "options": [
+            { "id": "a", "label": "Rama" },
+            { "id": "b", "label": "menendang" },
+            { "id": "c", "label": "bola" },
+            { "id": "d", "label": "kencang" }
+          ],
+          "correctAnswer": "b",
+          "explanation": "'Menendang' adalah kata kerja yang menjelaskan aktivitas yang dilakukan Rama."
+        },
+        {
+          "id": "g2-bi-3-c3",
+          "type": "true-false",
+          "prompt": "Benar atau Salah: Kata tanya 'Berapa' digunakan untuk menanyakan jumlah atau banyaknya benda.",
+          "options": [
+            { "id": "true", "label": "Benar", "emoji": "✅" },
+            { "id": "false", "label": "Salah", "emoji": "❌" }
+          ],
+          "correctAnswer": "true",
+          "explanation": "Benar! Contohnya: 'Berapa jumlah buku di tasmu?'."
+        }
+      ],
+      "rewards": {
+        "xp": 60,
+        "badgeId": "g2-bi-explorer-3",
+        "badgeName": "Perangkai Kalimat"
+      }
+    }
+  ]
+}

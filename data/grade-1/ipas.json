@@ -1,0 +1,558 @@
+{
+  "gradeId": "grade-1",
+  "subjectId": "ipas",
+  "subjectName": "IPAS",
+  "topics": [
+    {
+      "id": "g1-ipas-body-parts",
+      "subjectId": "ipas",
+      "order": 1,
+      "icon": "🧍",
+      "title": "Bagian Tubuh Manusia dan Fungsinya",
+      "englishTitle": "Human Body Parts",
+      "description": "Mengenal pancaindra dan anggota tubuh serta cara merawatnya agar tetap sehat.",
+      "estimatedMinutes": 8,
+      "learningObjectives": [
+        "Mengidentifikasi bagian tubuh dan fungsi pancaindra.",
+        "Menjelaskan kebiasaan baik untuk menjaga kebersihan tubuh."
+      ],
+      "introduction": "Mata untuk melihat, telinga untuk mendengar! Yuk kenali bagian tubuh kita yang hebat.",
+      "learningContent": [
+        {
+          "title": "Mengenal Lima Pancaindra Kita",
+          "text": "Tubuh kita memiliki lima indra istimewa untuk mengenal dunia di sekitar kita: mata, telinga, hidung, lidah, dan kulit.",
+          "visual": {
+            "type": "comparison-cards",
+            "cards": [
+              { "emoji": "👀", "label": "Mata (Melihat)", "english": "Eyes" },
+              { "emoji": "👂", "label": "Telinga (Mendengar)", "english": "Ears" },
+              { "emoji": "👃", "label": "Hidung (Mencium)", "english": "Nose" },
+              { "emoji": "👅", "label": "Lidah (Mengecap)", "english": "Tongue" },
+              { "emoji": "✋", "label": "Kulit (Meraba)", "english": "Skin" }
+            ],
+            "caption": "Setiap pancaindra punya tugas penting yang berbeda-beda!"
+          },
+          "vocabulary": [
+            { "id": "Pancaindra", "en": "Five Senses" },
+            { "id": "Tubuh", "en": "Body" }
+          ],
+          "tip": "Jaga jarak saat membaca buku atau menatap layar agar mata tetap sehat!"
+        },
+        {
+          "title": "Merawat Kebersihan Tubuh Setiap Hari",
+          "text": "Tangan untuk memegang dan kaki untuk berjalan. Agar tubuh selalu kuat dan terhindar dari kuman, kita harus rajin mandi, menggosok gigi, dan mencuci tangan.",
+          "visual": {
+            "type": "comparison-cards",
+            "cards": [
+              { "emoji": "🧼", "label": "Cuci Tangan", "english": "Wash Hands" },
+              { "emoji": "🪥", "label": "Gosok Gigi", "english": "Brush Teeth" },
+              { "emoji": "🚿", "label": "Mandi Teratur", "english": "Take a Bath" },
+              { "emoji": "🥗", "label": "Makan Bergizi", "english": "Healthy Food" }
+            ],
+            "caption": "Kebersihan membuat kita segar, sehat, dan siap belajar!"
+          },
+          "vocabulary": [
+            { "id": "Sehat", "en": "Healthy" },
+            { "id": "Bersih", "en": "Clean" }
+          ],
+          "tip": "Cuci tangan dengan sabun sebelum makan dan setelah bermain di luar!"
+        }
+      ],
+      "interactiveActivity": {
+        "type": "match-pairs",
+        "title": "Pasangkan Indra dengan Kegunaannya!",
+        "instructions": "Ketuk bagian tubuh di kiri, lalu cocokkan dengan fungsinya di kanan!",
+        "pairs": [
+          { "left": "Mata", "leftEmoji": "👀", "right": "Melihat warna pelangi", "rightEmoji": "🌈" },
+          { "left": "Telinga", "leftEmoji": "👂", "right": "Mendengar suara musik", "rightEmoji": "🎵" },
+          { "left": "Hidung", "leftEmoji": "👃", "right": "Mencium wangi bunga", "rightEmoji": "🌸" },
+          { "left": "Lidah", "leftEmoji": "👅", "right": "Merasakan manis buah", "rightEmoji": "🍉" }
+        ],
+        "successMessage": "Pintar! Kamu mengenal fungsi setiap pancaindra dengan sangat baik!"
+      },
+      "practiceQuestions": [
+        {
+          "id": "g1-ipas-1-p1",
+          "type": "image-based",
+          "prompt": "Bagian tubuh manakah yang kita gunakan untuk MENDENGAR suara bel sekolah?",
+          "englishHint": "Which part is for hearing?",
+          "options": [
+            { "id": "a", "label": "Mata", "emoji": "👀" },
+            { "id": "b", "label": "Telinga", "emoji": "👂" },
+            { "id": "c", "label": "Hidung", "emoji": "👃" },
+            { "id": "d", "label": "Kaki", "emoji": "🦶" }
+          ],
+          "correctAnswer": "b",
+          "explanation": "Telinga adalah indra pendengaran yang membantu kita mendengar bunyi dan suara."
+        },
+        {
+          "id": "g1-ipas-1-p2",
+          "type": "multiple-choice",
+          "prompt": "Saat mencicipi buah jeruk yang manis dan asam, indra apakah yang bekerja?",
+          "options": [
+            { "id": "a", "label": "Lidah" },
+            { "id": "b", "label": "Telinga" },
+            { "id": "c", "label": "Rambut" },
+            { "id": "d", "label": "Siku" }
+          ],
+          "correctAnswer": "a",
+          "explanation": "Lidah berfungsi sebagai indra pengecap untuk merasakan manis, asin, asam, dan pahit."
+        },
+        {
+          "id": "g1-ipas-1-p3",
+          "type": "true-false",
+          "prompt": "Benar atau Salah: Menggosok gigi sebaiknya dilakukan secara teratur sesudah makan dan sebelum tidur.",
+          "options": [
+            { "id": "true", "label": "Benar", "emoji": "✅" },
+            { "id": "false", "label": "Salah", "emoji": "❌" }
+          ],
+          "correctAnswer": "true",
+          "explanation": "Benar! Menggosok gigi membuat gigi bersih, kuat, dan bebas dari sakit gigi."
+        },
+        {
+          "id": "g1-ipas-1-p4",
+          "type": "multiple-choice",
+          "prompt": "Ketika menyentuh boneka yang lembut atau es batu yang dingin, bagian tubuh yang merasakannya adalah...",
+          "options": [
+            { "id": "a", "label": "Hidung" },
+            { "id": "b", "label": "Kulit" },
+            { "id": "c", "label": "Gigi" },
+            { "id": "d", "label": "Mata" }
+          ],
+          "correctAnswer": "b",
+          "explanation": "Kulit adalah indra peraba yang dapat merasakan halus, kasar, panas, maupun dingin."
+        },
+        {
+          "id": "g1-ipas-1-p5",
+          "type": "multiple-choice",
+          "prompt": "Anggota tubuh utama yang membantu kita berjalan, berlari, dan melompat adalah...",
+          "options": [
+            { "id": "a", "label": "Kaki" },
+            { "id": "b", "label": "Telinga" },
+            { "id": "c", "label": "Dagu" },
+            { "id": "d", "label": "Hidung" }
+          ],
+          "correctAnswer": "a",
+          "explanation": "Kaki menopang tubuh kita agar dapat berjalan, berlari, dan melompat."
+        }
+      ],
+      "challengeQuestions": [
+        {
+          "id": "g1-ipas-1-c1",
+          "type": "multiple-choice",
+          "prompt": "Ibu sedang memanggang kue di dapur. Meski belum melihatnya, Edo sudah tahu ada kue lezat dari baunya. Indra apakah yang digunakan Edo?",
+          "options": [
+            { "id": "a", "label": "Mata untuk melihat" },
+            { "id": "b", "label": "Hidung untuk mencium bau" },
+            { "id": "c", "label": "Telinga untuk mendengar" },
+            { "id": "d", "label": "Kaki untuk melangkah" }
+          ],
+          "correctAnswer": "b",
+          "explanation": "Edo mengenali aroma kue dari baunya menggunakan hidung sebagai indra penciuman."
+        },
+        {
+          "id": "g1-ipas-1-c2",
+          "type": "multiple-choice",
+          "prompt": "Mengapa kita perlu mencuci tangan dengan sabun setelah bermain tanah sebelum mengambil makanan?",
+          "options": [
+            { "id": "a", "label": "Agar tangan berbau sabun saja" },
+            { "id": "b", "label": "Supaya kuman di tangan hilang dan perut tidak sakit" },
+            { "id": "c", "label": "Agar kuku cepat panjang" },
+            { "id": "d", "label": "Supaya kulit berubah warna" }
+          ],
+          "correctAnswer": "b",
+          "explanation": "Sabun dan air mengalir membersihkan kuman yang menempel saat bermain agar kuman tidak masuk ke tubuh saat makan."
+        },
+        {
+          "id": "g1-ipas-1-c3",
+          "type": "true-false",
+          "prompt": "Benar atau Salah: Membaca buku di tempat yang sangat gelap baik untuk menjaga kesehatan mata.",
+          "options": [
+            { "id": "true", "label": "Benar", "emoji": "✅" },
+            { "id": "false", "label": "Salah", "emoji": "❌" }
+          ],
+          "correctAnswer": "false",
+          "explanation": "Salah! Membaca di tempat gelap membuat mata bekerja terlalu keras dan cepat lelah. Bacalah di tempat yang terang!"
+        }
+      ],
+      "rewards": {
+        "xp": 50,
+        "badgeId": "ipas-explorer-1",
+        "badgeName": "Penjaga Tubuh Sehat"
+      }
+    },
+    {
+      "id": "g1-ipas-animals-plants",
+      "subjectId": "ipas",
+      "order": 2,
+      "icon": "🦋",
+      "title": "Hewan dan Tumbuhan",
+      "englishTitle": "Animals & Plants",
+      "description": "Mengenal ciri hewan, bagian tumbuhan, serta cara makhluk hidup tumbuh.",
+      "estimatedMinutes": 10,
+      "learningObjectives": [
+        "Mengenal bagian utama tumbuhan seperti akar, batang, dan daun.",
+        "Membedakan tempat hidup dan makanan beberapa hewan di sekitar."
+      ],
+      "introduction": "Mengapa tanaman butuh air dan matahari? Bagaimana kupu-kupu bergerak? Ayo amati bersama!",
+      "learningContent": [
+        {
+          "title": "Bagian-Bagian Utama Tumbuhan",
+          "text": "Tumbuhan memiliki bagian penting: akar di dalam tanah untuk menyerap air, batang untuk menopang tubuh tumbuhan, dan daun yang biasanya hijau untuk membuat makanan dengan bantuan sinar matahari!",
+          "visual": {
+            "type": "comparison-cards",
+            "cards": [
+              { "emoji": "🌱", "label": "Akar", "english": "Root" },
+              { "emoji": "🪵", "label": "Batang", "english": "Stem" },
+              { "emoji": "🍃", "label": "Daun", "english": "Leaf" },
+              { "emoji": "🌺", "label": "Bunga & Buah", "english": "Flower & Fruit" }
+            ],
+            "caption": "Setiap bagian tumbuhan bekerja sama agar tanaman tumbuh subur!"
+          },
+          "vocabulary": [
+            { "id": "Tumbuhan", "en": "Plant" },
+            { "id": "Daun", "en": "Leaf" }
+          ],
+          "tip": "Sirami tanaman secukupnya dan letakkan di tempat yang terkena cahaya matahari!"
+        },
+        {
+          "title": "Tempat Hidup dan Cara Hewan Bergerak",
+          "text": "Hewan tinggal di tempat yang berbeda-beda! Ada yang hidup di darat, ada yang hidup di air, dan ada yang bisa terbang di udara.",
+          "visual": {
+            "type": "comparison-cards",
+            "cards": [
+              { "emoji": "🐈", "label": "Kucing (Darat)", "english": "Cat" },
+              { "emoji": "🐟", "label": "Ikan (Air)", "english": "Fish" },
+              { "emoji": "🐦", "label": "Burung (Terbang)", "english": "Bird" },
+              { "emoji": "🐸", "label": "Katak (Darat & Air)", "english": "Frog" }
+            ],
+            "caption": "Ikan berenang memakai sirip, sedangkan burung terbang memakai sayap!"
+          },
+          "vocabulary": [
+            { "id": "Hewan", "en": "Animal" },
+            { "id": "Sayap", "en": "Wings" }
+          ],
+          "tip": "Amati hewan di sekitar rumahmu: bagaimana cara mereka berjalan, melompat, atau berenang?"
+        }
+      ],
+      "interactiveActivity": {
+        "type": "classify-bins",
+        "title": "Pilah Tempat Hidup Hewan!",
+        "instructions": "Masukkan setiap hewan ke tempat hidup utamanya: di Darat atau di Air!",
+        "bins": [
+          { "id": "darat", "label": "Hidup di Darat", "emoji": "🌳" },
+          { "id": "air", "label": "Hidup di Air", "emoji": "🌊" }
+        ],
+        "items": [
+          { "emoji": "🐟", "label": "Ikan Mas", "binId": "air", "feedback": "Benar! Ikan mas bernapas dan berenang di dalam air." },
+          { "emoji": "🐐", "label": "Kambing", "binId": "darat", "feedback": "Tepat! Kambing berjalan di darat dan makan rumput." },
+          { "emoji": "🐙", "label": "Gurita", "binId": "air", "feedback": "Hebat! Gurita hidup di dalam laut." },
+          { "emoji": "🐇", "label": "Kelinci", "binId": "darat", "feedback": "Benar! Kelinci melompat di darat." }
+        ],
+        "successMessage": "Hebat! Kamu tahu tempat hidup hewan-hewan di darat dan di air!"
+      },
+      "practiceQuestions": [
+        {
+          "id": "g1-ipas-2-p1",
+          "type": "multiple-choice",
+          "prompt": "Bagian tumbuhan yang berada di dalam tanah dan berfungsi menyerap air adalah...",
+          "englishHint": "Which part absorbs water?",
+          "options": [
+            { "id": "a", "label": "Bunga" },
+            { "id": "b", "label": "Akar" },
+            { "id": "c", "label": "Buah" },
+            { "id": "d", "label": "Daun" }
+          ],
+          "correctAnswer": "b",
+          "explanation": "Akar tumbuh di dalam tanah untuk menyerap air dan menguatkan berdirinya tumbuhan."
+        },
+        {
+          "id": "g1-ipas-2-p2",
+          "type": "image-based",
+          "prompt": "Hewan pada gambar ini bergerak dengan cara...",
+          "visual": {
+            "type": "scene-card",
+            "emoji": "🦋",
+            "title": "Kupu-kupu",
+            "subtitle": "Memiliki sepasang sayap berwarna indah"
+          },
+          "options": [
+            { "id": "a", "label": "Berenang di laut" },
+            { "id": "b", "label": "Terbang memakai sayap" },
+            { "id": "c", "label": "Merayap tanpa kaki" },
+            { "id": "d", "label": "Menggali terowongan" }
+          ],
+          "correctAnswer": "b",
+          "explanation": "Kupu-kupu menggunakan sayapnya untuk terbang dari satu bunga ke bunga lain."
+        },
+        {
+          "id": "g1-ipas-2-p3",
+          "type": "true-false",
+          "prompt": "Benar atau Salah: Tumbuhan membutuhkan air dan sinar matahari untuk tumbuh subur.",
+          "options": [
+            { "id": "true", "label": "Benar", "emoji": "✅" },
+            { "id": "false", "label": "Salah", "emoji": "❌" }
+          ],
+          "correctAnswer": "true",
+          "explanation": "Benar! Air dan sinar matahari sangat diperlukan tumbuhan untuk membuat makanannya sendiri."
+        },
+        {
+          "id": "g1-ipas-2-p4",
+          "type": "multiple-choice",
+          "prompt": "Manakah hewan yang makanannya berupa tumbuhan (daun atau wortel)?",
+          "options": [
+            { "id": "a", "label": "Kelinci" },
+            { "id": "b", "label": "Harimau" },
+            { "id": "c", "label": "Elang" },
+            { "id": "d", "label": "Hiu" }
+          ],
+          "correctAnswer": "a",
+          "explanation": "Kelinci memakan sayur dan tumbuhan seperti wortel serta rumput."
+        },
+        {
+          "id": "g1-ipas-2-p5",
+          "type": "multiple-choice",
+          "prompt": "Alat gerak yang membantu ikan berenang di dalam air adalah...",
+          "options": [
+            { "id": "a", "label": "Paruh" },
+            { "id": "b", "label": "Sirip dan ekor" },
+            { "id": "c", "label": "Tanduk" },
+            { "id": "d", "label": "Sayap" }
+          ],
+          "correctAnswer": "b",
+          "explanation": "Ikan menggerakkan sirip dan ekornya untuk berenang dan berbelok di dalam air."
+        }
+      ],
+      "challengeQuestions": [
+        {
+          "id": "g1-ipas-2-c1",
+          "type": "multiple-choice",
+          "prompt": "Siti menaruh tanaman dalam pot di lemari gelap tanpa disiram selama seminggu. Apa yang kemungkinan terjadi pada tanaman itu?",
+          "options": [
+            { "id": "a", "label": "Tanaman berbuah sangat banyak" },
+            { "id": "b", "label": "Daunnya layu dan menguning karena kurang air dan cahaya" },
+            { "id": "c", "label": "Tanaman tumbuh makin tinggi dengan cepat" },
+            { "id": "d", "label": "Akarnya berubah menjadi sayap" }
+          ],
+          "correctAnswer": "b",
+          "explanation": "Tanpa air dan cahaya matahari, tumbuhan tidak bisa membuat makanan sehingga menjadi layu."
+        },
+        {
+          "id": "g1-ipas-2-c2",
+          "type": "multiple-choice",
+          "prompt": "Hewan yang tubuhnya ditutupi bulu halus dan berkembang biak dengan bertelur adalah...",
+          "options": [
+            { "id": "a", "label": "Ayam dan bebek" },
+            { "id": "b", "label": "Kucing dan sapi" },
+            { "id": "c", "label": "Ikan dan paus" },
+            { "id": "d", "label": "Kambing dan kuda" }
+          ],
+          "correctAnswer": "a",
+          "explanation": "Ayam dan bebek termasuk unggas yang berbulu, bersayap, dan bertelur."
+        },
+        {
+          "id": "g1-ipas-2-c3",
+          "type": "true-false",
+          "prompt": "Benar atau Salah: Bunga dapat berkembang menjadi buah dan biji untuk menghasilkan tanaman baru.",
+          "options": [
+            { "id": "true", "label": "Benar", "emoji": "✅" },
+            { "id": "false", "label": "Salah", "emoji": "❌" }
+          ],
+          "correctAnswer": "true",
+          "explanation": "Benar! Pada banyak tumbuhan berbunga, bunga menghasilkan buah yang berisi biji untuk tumbuh menjadi tanaman baru."
+        }
+      ],
+      "rewards": {
+        "xp": 60,
+        "badgeId": "ipas-explorer-2",
+        "badgeName": "Sahabat Alam"
+      }
+    },
+    {
+      "id": "g1-ipas-environment",
+      "subjectId": "ipas",
+      "order": 3,
+      "icon": "🌍",
+      "title": "Lingkungan dan Makhluk Hidup",
+      "englishTitle": "Environment & Living Things",
+      "description": "Membedakan benda hidup dan tak hidup serta cara menjaga kebersihan lingkungan rumah dan sekolah.",
+      "estimatedMinutes": 8,
+      "learningObjectives": [
+        "Membedakan makhluk hidup dan benda tak hidup di sekitar kita.",
+        "Menunjukkan sikap peduli dalam menjaga lingkungan tetap bersih."
+      ],
+      "introduction": "Kucing bisa tumbuh besar, sedangkan batu tidak. Ayo belajar membedakannya dan merawat bumi!",
+      "learningContent": [
+        {
+          "title": "Makhluk Hidup vs Benda Tak Hidup",
+          "text": "Makhluk hidup (manusia, hewan, tumbuhan) bisa bernapas, membutuhkan makan dan air, bergerak, serta tumbuh besar. Benda tak hidup (batu, meja, sepeda) tidak bernapas dan tidak tumbuh.",
+          "visual": {
+            "type": "comparison-cards",
+            "cards": [
+              { "emoji": "🐶", "label": "Anjing (Hidup)", "english": "Living Thing" },
+              { "emoji": "🌻", "label": "Bunga (Hidup)", "english": "Living Thing" },
+              { "emoji": "🪨", "label": "Batu (Tak Hidup)", "english": "Non-living" },
+              { "emoji": "🪑", "label": "Kursi (Tak Hidup)", "english": "Non-living" }
+            ],
+            "caption": "Anak anjing bisa tumbuh besar, sedangkan kursi tetap berukuran sama!"
+          },
+          "vocabulary": [
+            { "id": "Makhluk Hidup", "en": "Living Things" },
+            { "id": "Lingkungan", "en": "Environment" }
+          ],
+          "tip": "Ciri mudah makhluk hidup: bernapas, butuh makanan/air, dan bisa bertambah besar!"
+        },
+        {
+          "title": "Menjaga Lingkungan Rumah dan Sekolah",
+          "text": "Lingkungan yang bersih membuat kita nyaman, sehat, dan terhindar dari penyakit. Yuk biasakan membuang sampah pada tempatnya dan menyiram tanaman!",
+          "visual": {
+            "type": "comparison-cards",
+            "cards": [
+              { "emoji": "🗑️", "label": "Buang di Tempat Sampah", "english": "Trash Bin" },
+              { "emoji": "🧹", "label": "Menyapu Kelas", "english": "Sweeping" },
+              { "emoji": "🌳", "label": "Merawat Pohon", "english": "Care for Trees" },
+              { "emoji": "💧", "label": "Hemat Air", "english": "Save Water" }
+            ],
+            "caption": "Kebiasaan kecil kita menjaga bumi tetap bersih dan asri!"
+          },
+          "vocabulary": [
+            { "id": "Sampah", "en": "Trash" },
+            { "id": "Bersih", "en": "Clean" }
+          ],
+          "tip": "Matikan keran air setelah mencuci tangan agar air bersih tidak terbuang sia-sia."
+        }
+      ],
+      "interactiveActivity": {
+        "type": "classify-bins",
+        "title": "Pilah Makhluk Hidup & Benda Tak Hidup!",
+        "instructions": "Masukkan kartu berikut ke kotak Makhluk Hidup atau Benda Tak Hidup!",
+        "bins": [
+          { "id": "hidup", "label": "Makhluk Hidup", "emoji": "🌱" },
+          { "id": "takhidup", "label": "Benda Tak Hidup", "emoji": "🪨" }
+        ],
+        "items": [
+          { "emoji": "🐦", "label": "Burung Pipit", "binId": "hidup", "feedback": "Benar! Burung bernapas, makan, dan bisa tumbuh." },
+          { "emoji": "🚲", "label": "Sepeda", "binId": "takhidup", "feedback": "Tepat! Sepeda bergerak hanya jika dikayuh dan tidak tumbuh." },
+          { "emoji": "🌴", "label": "Pohon Kelapa", "binId": "hidup", "feedback": "Hebat! Tumbuhan adalah makhluk hidup yang tumbuh tinggi." },
+          { "emoji": "✏️", "label": "Pensil", "binId": "takhidup", "feedback": "Benar! Pensil tidak bernapas dan tidak membutuhkan makanan." }
+        ],
+        "successMessage": "Luar biasa! Kamu sudah paham perbedaan makhluk hidup dan benda tak hidup!"
+      },
+      "practiceQuestions": [
+        {
+          "id": "g1-ipas-3-p1",
+          "type": "multiple-choice",
+          "prompt": "Manakah di bawah ini yang termasuk MAKHLUK HIDUP?",
+          "englishHint": "Which one is a living thing?",
+          "options": [
+            { "id": "a", "label": "Batu kali" },
+            { "id": "b", "label": "Pohon mangga" },
+            { "id": "c", "label": "Meja kayu" },
+            { "id": "d", "label": "Botol minum" }
+          ],
+          "correctAnswer": "b",
+          "explanation": "Pohon mangga adalah tumbuhan yang dapat tumbuh besar, membutuhkan air, dan bernapas."
+        },
+        {
+          "id": "g1-ipas-3-p2",
+          "type": "image-based",
+          "prompt": "Saat selesai makan camilan di taman sekolah, ke mana kamu harus membuang bungkusnya?",
+          "visual": {
+            "type": "scene-card",
+            "emoji": "🍬🗑️",
+            "title": "Menjaga Kebersihan Taman"
+          },
+          "options": [
+            { "id": "a", "label": "Ke dalam tempat sampah" },
+            { "id": "b", "label": "Di bawah kursi taman" },
+            { "id": "c", "label": "Ke selokan air" },
+            { "id": "d", "label": "Ditinggal di rumput" }
+          ],
+          "correctAnswer": "a",
+          "explanation": "Membuang sampah ke tempat sampah menjaga taman tetap bersih dan mencegah selokan tersumbat."
+        },
+        {
+          "id": "g1-ipas-3-p3",
+          "type": "true-false",
+          "prompt": "Benar atau Salah: Mobil mainan bisa berjalan dengan baterai, jadi mobil mainan termasuk makhluk hidup.",
+          "options": [
+            { "id": "true", "label": "Benar", "emoji": "✅" },
+            { "id": "false", "label": "Salah", "emoji": "❌" }
+          ],
+          "correctAnswer": "false",
+          "explanation": "Salah! Mobil mainan tidak bernapas, tidak makan, dan tidak tumbuh besar, sehingga tetap benda tak hidup."
+        },
+        {
+          "id": "g1-ipas-3-p4",
+          "type": "multiple-choice",
+          "prompt": "Ciri yang dimiliki oleh semua makhluk hidup adalah...",
+          "options": [
+            { "id": "a", "label": "Terbuat dari plastik" },
+            { "id": "b", "label": "Membutuhkan makanan atau air untuk hidup" },
+            { "id": "c", "label": "Mempunyai empat roda" },
+            { "id": "d", "label": "Tidak pernah berubah ukuran" }
+          ],
+          "correctAnswer": "b",
+          "explanation": "Semua makhluk hidup (manusia, hewan, tumbuhan) membutuhkan air dan makanan/nutrisi untuk bertahan hidup."
+        },
+        {
+          "id": "g1-ipas-3-p5",
+          "type": "multiple-choice",
+          "prompt": "Mengapa ruang kelas yang bersih dan rapi membuat kita nyaman belajar?",
+          "options": [
+            { "id": "a", "label": "Udara terasa segar dan tidak banyak debu atau lalat" },
+            { "id": "b", "label": "Lantai menjadi licin dan kotor" },
+            { "id": "c", "label": "Banyak sampah berserakan" },
+            { "id": "d", "label": "Papan tulis sulit dibaca" }
+          ],
+          "correctAnswer": "a",
+          "explanation": "Kelas yang bersih bebas dari bau dan kuman sehingga kita bisa belajar dengan sehat dan senang."
+        }
+      ],
+      "challengeQuestions": [
+        {
+          "id": "g1-ipas-3-c1",
+          "type": "multiple-choice",
+          "prompt": "Beno melihat keran air di kamar mandi sekolah masih menetes setelah dipakai teman. Apa yang sebaiknya dilakukan Beno?",
+          "options": [
+            { "id": "a", "label": "Membiarkannya mengalir terus" },
+            { "id": "b", "label": "Menutup keran air dengan rapat agar air tidak terbuang" },
+            { "id": "c", "label": "Menyiram lantai dengan air itu" },
+            { "id": "d", "label": "Berlari keluar tanpa peduli" }
+          ],
+          "correctAnswer": "b",
+          "explanation": "Menutup keran yang masih menetes adalah sikap peduli lingkungan untuk menghemat air bersih."
+        },
+        {
+          "id": "g1-ipas-3-c2",
+          "type": "multiple-choice",
+          "prompt": "Jika sungai dekat rumah dipenuhi sampah plastik, akibat buruk yang dapat terjadi adalah...",
+          "options": [
+            { "id": "a", "label": "Air sungai menjadi jernih dan wangi" },
+            { "id": "b", "label": "Aliran air tersumbat, ikan terganggu, dan dapat menyebabkan banjir" },
+            { "id": "c", "label": "Rumput tumbuh makin hijau" },
+            { "id": "d", "label": "Air menjadi lebih sehat diminum" }
+          ],
+          "correctAnswer": "b",
+          "explanation": "Sampah di sungai menyumbat aliran air saat hujan sehingga bisa menyebabkan banjir dan merusak tempat hidup ikan."
+        },
+        {
+          "id": "g1-ipas-3-c3",
+          "type": "true-false",
+          "prompt": "Benar atau Salah: Anak ayam yang menetas dari telur lalu tumbuh menjadi ayam dewasa menunjukkan ciri makhluk hidup yaitu tumbuh.",
+          "options": [
+            { "id": "true", "label": "Benar", "emoji": "✅" },
+            { "id": "false", "label": "Salah", "emoji": "❌" }
+          ],
+          "correctAnswer": "true",
+          "explanation": "Benar! Pertambahan ukuran dan berat dari kecil menjadi besar adalah ciri makhluk hidup."
+        }
+      ],
+      "rewards": {
+        "xp": 60,
+        "badgeId": "ipas-explorer-3",
+        "badgeName": "Pahlawan Bumi"
+      }
+    }
+  ]
+}

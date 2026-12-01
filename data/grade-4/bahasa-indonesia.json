@@ -1,0 +1,535 @@
+{
+  "gradeId": "grade-4",
+  "subjectId": "bahasa-indonesia",
+  "subjectName": "Bahasa Indonesia",
+  "topics": [
+    {
+      "id": "g4-bi-main-idea",
+      "subjectId": "bahasa-indonesia",
+      "order": 1,
+      "icon": "🎯",
+      "title": "Ide Pokok dan Ide Pendukung Paragraf",
+      "englishTitle": "Main Idea & Supporting Details",
+      "description": "Menemukan gagasan utama (ide pokok) serta kalimat pendukung dalam paragraf deduktif dan induktif.",
+      "estimatedMinutes": 9,
+      "learningObjectives": [
+        "Membedakan kalimat utama dan kalimat penjelas dalam paragraf.",
+        "Menentukan ide pokok paragraf bacaan dengan tepat."
+      ],
+      "introduction": "Setiap paragraf punya satu inti cerita yang paling penting. Ayo berlatih menemukannya dengan cepat!",
+      "learningContent": [
+        {
+          "title": "Apa Itu Ide Pokok dan Ide Pendukung?",
+          "text": "Ide pokok adalah inti masalah atau gagasan utama yang dibahas dalam sebuah paragraf. Ide pendukung adalah informasi tambahan yang menjelaskan ide pokok tersebut.",
+          "visual": {
+            "type": "scene-card",
+            "emoji": "🌳🌿",
+            "title": "Ide Pokok = Batang Pohon | Ide Pendukung = Ranting & Daun",
+            "subtitle": "Ide pokok menjadi dasar berdirinya seluruh kalimat penjelas di dalam paragraf."
+          },
+          "vocabulary": [
+            { "id": "Ide Pokok", "en": "Main Idea" },
+            { "id": "Kalimat Penjelas", "en": "Supporting Sentence" }
+          ],
+          "tip": "Jika kalimat utama ada di awal paragraf disebut paragraf deduktif; jika di akhir disebut induktif!"
+        },
+        {
+          "title": "Contoh Praktik Menemukan Ide Pokok",
+          "text": "Baca: 'Olahraga pagi sangat bermanfaat bagi tubuh. Jantung berdetak lebih sehat. Pikiran juga menjadi lebih segar saat belajar.' Ide pokoknya ada di kalimat pertama: manfaat olahraga pagi!",
+          "visual": {
+            "type": "comparison-cards",
+            "cards": [
+              { "emoji": "1️⃣", "label": "Kalimat 1: Ide Pokok" },
+              { "emoji": "2️⃣", "label": "Kalimat 2: Penjelas 1" },
+              { "emoji": "3️⃣", "label": "Kalimat 3: Penjelas 2" }
+            ],
+            "caption": "Kalimat 2 dan 3 memberi bukti mengapa olahraga pagi bermanfaat."
+          },
+          "vocabulary": [
+            { "id": "Deduktif", "en": "Deductive" },
+            { "id": "Inti Paragraf", "en": "Core Message" }
+          ],
+          "tip": "Tanyakan: 'Sebenarnya paragraf ini sedang membicarakan tentang apa?'"
+        }
+      ],
+      "interactiveActivity": {
+        "type": "classify-bins",
+        "title": "Pilah Kalimat Utama vs Kalimat Penjelas!",
+        "instructions": "Berdasarkan topik 'Manfaat Membaca Buku', pilah mana yang Kalimat Utama dan mana yang Kalimat Penjelas!",
+        "bins": [
+          { "id": "utama", "label": "Kalimat Utama (Inti)", "emoji": "🎯" },
+          { "id": "penjelas", "label": "Kalimat Penjelas", "emoji": "🌿" }
+        ],
+        "items": [
+          { "emoji": "📚", "label": "Membaca buku memberikan banyak manfaat bagi siswa.", "binId": "utama", "feedback": "Tepat! Kalimat ini bersifat umum dan menjadi inti paragraf." },
+          { "emoji": "💬", "label": "Pertama, kosakata bahasa kita bertambah kaya.", "binId": "penjelas", "feedback": "Benar! Ini adalah rincian manfaat pertama." },
+          { "emoji": "🧠", "label": "Selain itu, membaca melatih daya ingat dan imajinasi.", "binId": "penjelas", "feedback": "Hebat! Ini menjelaskan manfaat tambahan dari membaca." },
+          { "emoji": "🌍", "label": "Kita juga mengenal banyak tempat baru di dunia.", "binId": "penjelas", "feedback": "Betul! Kalimat ini mendukung ide pokok manfaat membaca." }
+        ],
+        "successMessage": "Luar biasa! Kamu mahir membedakan kalimat utama dan kalimat penjelas!"
+      },
+      "practiceQuestions": [
+        {
+          "id": "g4-bi-1-p1",
+          "type": "multiple-choice",
+          "prompt": "Gagasan yang menjadi inti pembicaraan dalam sebuah paragraf disebut...",
+          "options": [
+            { "id": "a", "label": "Ide pokok" },
+            { "id": "b", "label": "Judul buku" },
+            { "id": "c", "label": "Tanda baca" },
+            { "id": "d", "label": "Daftar pustaka" }
+          ],
+          "correctAnswer": "a",
+          "explanation": "Ide pokok (gagasan utama) adalah inti topik yang dibahas oleh seluruh paragraf."
+        },
+        {
+          "id": "g4-bi-1-p2",
+          "type": "multiple-choice",
+          "prompt": "Bacalah: 'Sampah organik dapat diolah menjadi kompos. Sisa sayuran dan daun kering dikumpulkan di lubang khusus. Setelah beberapa minggu, bahan itu menjadi pupuk penyubur tanaman.' Ide pokoknya adalah...",
+          "options": [
+            { "id": "a", "label": "Daun kering berwarna cokelat" },
+            { "id": "b", "label": "Pengolahan sampah organik menjadi kompos" },
+            { "id": "c", "label": "Cara menanam sayur di pasar" },
+            { "id": "d", "label": "Sampah plastik tidak bisa membusuk" }
+          ],
+          "correctAnswer": "b",
+          "explanation": "Kalimat pertama dan kalimat penjelas berikutnya sama-sama membahas pengolahan sampah organik menjadi kompos."
+        },
+        {
+          "id": "g4-bi-1-p3",
+          "type": "true-false",
+          "prompt": "Benar atau Salah: Dalam sebuah paragraf yang baik, terdapat banyak ide pokok yang saling bertentangan.",
+          "options": [
+            { "id": "true", "label": "Benar", "emoji": "✅" },
+            { "id": "false", "label": "Salah", "emoji": "❌" }
+          ],
+          "correctAnswer": "false",
+          "explanation": "Salah! Satu paragraf hanya memiliki satu ide pokok utama agar pembahasannya fokus."
+        },
+        {
+          "id": "g4-bi-1-p4",
+          "type": "multiple-choice",
+          "prompt": "Paragraf yang kalimat utamanya terletak di AWAL paragraf disebut paragraf...",
+          "options": [
+            { "id": "a", "label": "Deduktif" },
+            { "id": "b", "label": "Induktif" },
+            { "id": "c", "label": "Dialog" },
+            { "id": "d", "label": "Puisi" }
+          ],
+          "correctAnswer": "a",
+          "explanation": "Deduktif berarti dari umum (awal) ke khusus (penjelasan)."
+        },
+        {
+          "id": "g4-bi-1-p5",
+          "type": "multiple-choice",
+          "prompt": "Fungsi kalimat pendukung dalam paragraf adalah...",
+          "options": [
+            { "id": "a", "label": "Menjelaskan dan memberi contoh dari ide pokok" },
+            { "id": "b", "label": "Mengganti judul cerita" },
+            { "id": "c", "label": "Menghapus gagasan utama" },
+            { "id": "d", "label": "Membingungkan pembaca" }
+          ],
+          "correctAnswer": "a",
+          "explanation": "Kalimat pendukung memperkuat dan merinci ide pokok dengan contoh atau alasan."
+        }
+      ],
+      "challengeQuestions": [
+        {
+          "id": "g4-bi-1-c1",
+          "type": "multiple-choice",
+          "prompt": "Bacalah: 'Setiap hari Minggu warga bergotong royong membersihkan selokan. Ada juga yang memangkas ranting pohon. Oleh karena itu, kampung kami selalu bersih dan bebas banjir.' Letak kalimat utama paragraf ini berada di...",
+          "options": [
+            { "id": "a", "label": "Awal paragraf" },
+            { "id": "b", "label": "Akhir paragraf (simpulan)" },
+            { "id": "c", "label": "Di luar paragraf" },
+            { "id": "d", "label": "Tidak memiliki ide pokok" }
+          ],
+          "correctAnswer": "b",
+          "explanation": "Kata 'Oleh karena itu' di kalimat terakhir menyimpulkan keseluruhan kegiatan sebelumnya (paragraf induktif)."
+        },
+        {
+          "id": "g4-bi-1-c2",
+          "type": "multiple-choice",
+          "prompt": "Jika ide pokoknya 'Cara menjaga kesehatan gigi', manakah kalimat pendukung yang PALING tepat?",
+          "options": [
+            { "id": "a", "label": "Sepatu olahraga harus dicuci saat kotor." },
+            { "id": "b", "label": "Sikatlah gigi dua kali sehari memakai pasta gigi berfluoride." },
+            { "id": "c", "label": "Minum es teh sangat segar di siang hari." },
+            { "id": "d", "label": "Rambut perlu disisir agar tampak rapi." }
+          ],
+          "correctAnswer": "b",
+          "explanation": "Menyikat gigi dua kali sehari menjelaskan cara konkret menjaga kesehatan gigi."
+        },
+        {
+          "id": "g4-bi-1-c3",
+          "type": "true-false",
+          "prompt": "Benar atau Salah: Kalimat penjelas biasanya berisi informasi yang lebih khusus daripada kalimat utama.",
+          "options": [
+            { "id": "true", "label": "Benar", "emoji": "✅" },
+            { "id": "false", "label": "Salah", "emoji": "❌" }
+          ],
+          "correctAnswer": "true",
+          "explanation": "Benar! Kalimat utama bersifat umum, sedangkan kalimat penjelas berisi rincian khusus."
+        }
+      ],
+      "rewards": {
+        "xp": 70,
+        "badgeId": "g4-bi-explorer-1",
+        "badgeName": "Pemburu Ide Pokok"
+      }
+    },
+    {
+      "id": "g4-bi-homonym-affix",
+      "subjectId": "bahasa-indonesia",
+      "order": 2,
+      "icon": "🔤",
+      "title": "Kata Berimbuhan dan Homonim",
+      "englishTitle": "Affixes & Homonyms",
+      "description": "Memahami kata berimbuhan (awalan ber- dan me-) serta kata homonim yang sama bunyi/ejaannya namun berbeda arti.",
+      "estimatedMinutes": 9,
+      "learningObjectives": [
+        "Membentuk kata kerja dengan awalan ber- dan me- secara tepat.",
+        "Membedakan makna kata homonim berdasarkan konteks kalimat."
+      ],
+      "introduction": "Kata 'bisa' dapat berarti 'mampu' atau 'racun ular'! Mengapa ya? Yuk pelajari homonim dan imbuhan!",
+      "learningContent": [
+        {
+          "title": "Mengenal Kata Homonim",
+          "text": "Homonim adalah kata yang tulisan dan cara ucapnya sama persis, tetapi artinya berbeda tergantung kalimatnya! Contoh: 'rapat' (pertemuan vs tidak renggang) dan 'bulan' (satelit bumi vs nama waktu).",
+          "visual": {
+            "type": "comparison-cards",
+            "cards": [
+              { "emoji": "🐍", "label": "Bisa = Racun ular" },
+              { "emoji": "💪", "label": "Bisa = Dapat / Mampu" },
+              { "emoji": "🌕", "label": "Bulan = Benda langit" },
+              { "emoji": "📅", "label": "Bulan = 30 hari" }
+            ],
+            "caption": "Baca seluruh kalimatnya untuk memahami arti kata homonim yang tepat!"
+          },
+          "vocabulary": [
+            { "id": "Homonim", "en": "Homonym" },
+            { "id": "Imbuhan", "en": "Affix" }
+          ],
+          "tip": "Selalu lihat kata-kata di sekitar kata homonim sebelum menebak artinya!"
+        },
+        {
+          "title": "Awalan ber- dan me-",
+          "text": "Kata dasar bisa diberi awalan 'ber-' (berjalan, bermain) atau 'me-' (menulis, menyapu). Pada kata dasar tertentu berawalan K, T, S, P yang diikuti huruf vokal, huruf pertamanya luluh saat diberi me- (tulis → menulis, sapu → menyapu)!",
+          "visual": {
+            "type": "comparison-cards",
+            "cards": [
+              { "emoji": "✍️", "label": "me + tulis = menulis" },
+              { "emoji": "🧹", "label": "me + sapu = menyapu" },
+              { "emoji": "✂️", "label": "me + potong = memotong" }
+            ],
+            "caption": "Huruf K-T-S-P luluh saat bertemu awalan me- jika diikuti vokal!"
+          },
+          "vocabulary": [
+            { "id": "Kata Dasar", "en": "Root Word" },
+            { "id": "Awalan", "en": "Prefix" }
+          ],
+          "tip": "Ingat singkatan K-T-S-P (kupas → mengupas, tulis → menulis, sapu → menyapu, potong → memotong)!"
+        }
+      ],
+      "interactiveActivity": {
+        "type": "match-pairs",
+        "title": "Cocokkan Kata Dasar dan Kata Berimbuhannya!",
+        "instructions": "Pasangkan kata dasar di kiri dengan bentuk berimbuhan me- yang baku di kanan!",
+        "pairs": [
+          { "left": "me- + tulis", "leftEmoji": "✏️", "right": "menulis", "rightEmoji": "📝" },
+          { "left": "me- + sapu", "leftEmoji": "🧹", "right": "menyapu", "rightEmoji": "✨" },
+          { "left": "me- + kupas", "leftEmoji": "🍎", "right": "mengupas", "rightEmoji": "🔪" },
+          { "left": "me- + pancing", "leftEmoji": "🎣", "right": "memancing", "rightEmoji": "🐟" }
+        ],
+        "successMessage": "Keren! Kamu paham aturan peluluhan K-T-S-P pada awalan me-!"
+      },
+      "practiceQuestions": [
+        {
+          "id": "g4-bi-2-p1",
+          "type": "multiple-choice",
+          "prompt": "Kata berawalan yang paling baku untuk 'me- + tanam' adalah...",
+          "options": [
+            { "id": "a", "label": "mentanam" },
+            { "id": "b", "label": "menanam" },
+            { "id": "c", "label": "memtanam" },
+            { "id": "d", "label": "mengtanam" }
+          ],
+          "correctAnswer": "b",
+          "explanation": "Huruf 't' pada kata 'tanam' luluh saat bertemu awalan me-, menjadi 'menanam'."
+        },
+        {
+          "id": "g4-bi-2-p2",
+          "type": "multiple-choice",
+          "prompt": "Pada kalimat 'Ibu sedang rapat dengan guru di aula', arti kata 'rapat' adalah...",
+          "options": [
+            { "id": "a", "label": "Sangat dekat jaraknya" },
+            { "id": "b", "label": "Pertemuan untuk berdiskusi" },
+            { "id": "c", "label": "Tertutup keras" },
+            { "id": "d", "label": "Berbaris rapi" }
+          ],
+          "correctAnswer": "b",
+          "explanation": "Dalam konteks sekolah/aula bersama guru, 'rapat' berarti pertemuan untuk membicarakan sesuatu."
+        },
+        {
+          "id": "g4-bi-2-p3",
+          "type": "true-false",
+          "prompt": "Benar atau Salah: Kata 'malang' bisa berarti kota di Jawa Timur dan bisa juga berarti bernasib kurang beruntung.",
+          "options": [
+            { "id": "true", "label": "Benar", "emoji": "✅" },
+            { "id": "false", "label": "Salah", "emoji": "❌" }
+          ],
+          "correctAnswer": "true",
+          "explanation": "Benar! 'Malang' adalah contoh kata homonim yang artinya berbeda tergantung konteks."
+        },
+        {
+          "id": "g4-bi-2-p4",
+          "type": "multiple-choice",
+          "prompt": "Kalimat manakah yang memakai kata 'kali' dengan arti SUNGAI?",
+          "options": [
+            { "id": "a", "label": "Saya sudah dua kali berkunjung ke museum." },
+            { "id": "b", "label": "Air kali di belakang desa tampak jernih." },
+            { "id": "c", "label": "Tiga kali empat sama dengan dua belas." },
+            { "id": "d", "label": "Lain kali kita bermain bersama lagi ya." }
+          ],
+          "correctAnswer": "b",
+          "explanation": "'Air kali di belakang desa' berarti aliran air sungai."
+        },
+        {
+          "id": "g4-bi-2-p5",
+          "type": "multiple-choice",
+          "prompt": "Kata dasar dari kata berimbuhan 'bersepeda' adalah...",
+          "options": [
+            { "id": "a", "label": "berse" },
+            { "id": "b", "label": "sepeda" },
+            { "id": "c", "label": "peda" },
+            { "id": "d", "label": "sepedaan" }
+          ],
+          "correctAnswer": "b",
+          "explanation": "Imbuhan awalan 'ber-' + kata dasar 'sepeda' = 'bersepeda'."
+        }
+      ],
+      "challengeQuestions": [
+        {
+          "id": "g4-bi-2-c1",
+          "type": "multiple-choice",
+          "prompt": "Manakah kata berimbuhan me- yang penulisannya BAKU dan tepat?",
+          "options": [
+            { "id": "a", "label": "mempesona" },
+            { "id": "b", "label": "memesona" },
+            { "id": "c", "label": "mensapu" },
+            { "id": "d", "label": "mengtulis" }
+          ],
+          "correctAnswer": "b",
+          "explanation": "Kata dasar 'pesona' berawalan 'p' diikuti vokal 'e', sehingga 'p' luluh menjadi 'memesona'!"
+        },
+        {
+          "id": "g4-bi-2-c2",
+          "type": "multiple-choice",
+          "prompt": "Kalimat 'Kacang itu disimpan di dalam toples agar tetap rapat' memakai kata 'rapat' dengan arti...",
+          "options": [
+            { "id": "a", "label": "Musyawarah" },
+            { "id": "b", "label": "Tertutup erat tanpa celah" },
+            { "id": "c", "label": "Berkumpul bersama" },
+            { "id": "d", "label": "Berjalan cepat" }
+          ],
+          "correctAnswer": "b",
+          "explanation": "Pada tutup toples, 'rapat' berarti tertutup erat agar udara tidak masuk."
+        },
+        {
+          "id": "g4-bi-2-c3",
+          "type": "true-false",
+          "prompt": "Benar atau Salah: Kata 'berlari' berarti sedang melakukan kegiatan lari.",
+          "options": [
+            { "id": "true", "label": "Benar", "emoji": "✅" },
+            { "id": "false", "label": "Salah", "emoji": "❌" }
+          ],
+          "correctAnswer": "true",
+          "explanation": "Benar! Awalan 'ber-' pada 'berlari' menyatakan melakukan aktivitas."
+        }
+      ],
+      "rewards": {
+        "xp": 70,
+        "badgeId": "g4-bi-explorer-2",
+        "badgeName": "Detektif Kata"
+      }
+    },
+    {
+      "id": "g4-bi-instruction-text",
+      "subjectId": "bahasa-indonesia",
+      "order": 3,
+      "icon": "📋",
+      "title": "Teks Petunjuk dan Wawancara Sederhana",
+      "englishTitle": "Instructions & Interviews",
+      "description": "Membaca dan mengurutkan teks petunjuk langkah demi langkah serta mengenal etika wawancara.",
+      "estimatedMinutes": 9,
+      "learningObjectives": [
+        "Memahami ciri bahasa teks petunjuk yang jelas dan berurutan.",
+        "Mengenal peran pewawancara dan narasumber saat melakukan wawancara."
+      ],
+      "introduction": "Bagaimana cara membuat jus mangga atau mewawancarai petani? Semua butuh langkah yang urut dan bahasa sopan!",
+      "learningContent": [
+        {
+          "title": "Ciri-ciri Teks Petunjuk",
+          "text": "Teks petunjuk menjelaskan cara melakukan atau membuat sesuatu secara berurutan. Bahasanya singkat, jelas, tidak berbelit, dan sering memakai kalimat perintah halus (seperti 'Masukkan...', 'Aduk...').",
+          "visual": {
+            "type": "comparison-cards",
+            "cards": [
+              { "emoji": "1️⃣", "label": "Urut Langkahnya" },
+              { "emoji": "🗣️", "label": "Bahasa Jelas" },
+              { "emoji": "⚡", "label": "Kalimat Perintah" }
+            ],
+            "caption": "Petunjuk yang urut membuat pekerjaan berhasil tanpa salah langkah!"
+          },
+          "vocabulary": [
+            { "id": "Petunjuk", "en": "Instructions" },
+            { "id": "Langkah", "en": "Steps" }
+          ],
+          "tip": "Jika langkah petunjuk tertukar, hasilnya bisa gagal—periksa urutannya dengan cermat!"
+        },
+        {
+          "title": "Mengenal Wawancara",
+          "text": "Wawancara adalah tanya jawab untuk memperoleh informasi dari orang yang ahli atau berpengalaman (narasumber). Orang yang bertanya disebut pewawancara!",
+          "visual": {
+            "type": "scene-card",
+            "emoji": "🎙️👨‍🌾",
+            "title": "Pewawancara & Narasumber",
+            "subtitle": "Gunakan bahasa yang santun, ucapkan salam sebelum mulai, dan ucapkan terima kasih di akhir!"
+          },
+          "vocabulary": [
+            { "id": "Wawancara", "en": "Interview" },
+            { "id": "Narasumber", "en": "Interviewee / Source" }
+          ],
+          "tip": "Siapkan daftar pertanyaan 5W+1H sebelum bertemu narasumber!"
+        }
+      ],
+      "interactiveActivity": {
+        "type": "sequence-builder",
+        "title": "Urutkan Petunjuk Menanam Biji Kacang!",
+        "instructions": "Susun 4 langkah petunjuk berikut dari awal hingga akhir!",
+        "tiles": [
+          "4. Siram secukupnya dan letakkan di tempat terang.",
+          "2. Masukkan biji kacang ke dalam lubang tanah.",
+          "1. Siapkan pot berisi tanah subur.",
+          "3. Tutup biji dengan lapisan tanah tipis."
+        ],
+        "targetSequence": [
+          "1. Siapkan pot berisi tanah subur.",
+          "2. Masukkan biji kacang ke dalam lubang tanah.",
+          "3. Tutup biji dengan lapisan tanah tipis.",
+          "4. Siram secukupnya dan letakkan di tempat terang."
+        ],
+        "joinWith": " ",
+        "successMessage": "Tepat sekali! Langkah petunjuk menanam biji tersusun sempurna!"
+      },
+      "practiceQuestions": [
+        {
+          "id": "g4-bi-3-p1",
+          "type": "multiple-choice",
+          "prompt": "Orang yang memberikan jawaban atau informasi dalam kegiatan wawancara disebut...",
+          "options": [
+            { "id": "a", "label": "Pewawancara" },
+            { "id": "b", "label": "Narasumber" },
+            { "id": "c", "label": "Penulis" },
+            { "id": "d", "label": "Penonton" }
+          ],
+          "correctAnswer": "b",
+          "explanation": "Narasumber adalah pihak yang diwawancarai untuk dimintai keterangan/informasi."
+        },
+        {
+          "id": "g4-bi-3-p2",
+          "type": "multiple-choice",
+          "prompt": "Kalimat berikut yang merupakan kalimat PETUNJUK adalah...",
+          "options": [
+            { "id": "a", "label": "Kemarin aku makan roti keju." },
+            { "id": "b", "label": "Tuangkan air hangat ke dalam gelas lalu aduk hingga larut!" },
+            { "id": "c", "label": "Siapakah yang membeli buah ini?" },
+            { "id": "d", "label": "Warna gelas itu biru muda." }
+          ],
+          "correctAnswer": "b",
+          "explanation": "Teks petunjuk memakai kata kerja perintah seperti 'Tuangkan' dan 'aduk' yang memberi arahan langkah."
+        },
+        {
+          "id": "g4-bi-3-p3",
+          "type": "true-false",
+          "prompt": "Benar atau Salah: Sebelum mewawancarai narasumber, kita sebaiknya membuat janji dan menyiapkan daftar pertanyaan.",
+          "options": [
+            { "id": "true", "label": "Benar", "emoji": "✅" },
+            { "id": "false", "label": "Salah", "emoji": "❌" }
+          ],
+          "correctAnswer": "true",
+          "explanation": "Benar! Persiapan membuat wawancara berjalan lancar, sopan, dan terarah."
+        },
+        {
+          "id": "g4-bi-3-p4",
+          "type": "multiple-choice",
+          "prompt": "Jika kamu ingin mewawancarai petugas perpustakaan tentang cara merawat buku, pertanyaan yang PALING tepat adalah...",
+          "options": [
+            { "id": "a", "label": "Apa warna sepatu Bapak hari ini?" },
+            { "id": "b", "label": "Bagaimana cara merawat buku agar tidak mudah rusak?" },
+            { "id": "c", "label": "Berapa harga makanan di kantin?" },
+            { "id": "d", "label": "Siapa juara lomba lari kemarin?" }
+          ],
+          "correctAnswer": "b",
+          "explanation": "Pertanyaan wawancara harus sesuai dengan keahlian narasumber dan topik yang dicari."
+        },
+        {
+          "id": "g4-bi-3-p5",
+          "type": "multiple-choice",
+          "prompt": "Sikap sopan yang dilakukan pewawancara setelah selesai tanya jawab adalah...",
+          "options": [
+            { "id": "a", "label": "Langsung pergi tanpa bicara" },
+            { "id": "b", "label": "Mengucapkan terima kasih kepada narasumber" },
+            { "id": "c", "label": "Memotong pembicaraan narasumber" },
+            { "id": "d", "label": "Membantah jawaban narasumber dengan marah" }
+          ],
+          "correctAnswer": "b",
+          "explanation": "Mengucapkan terima kasih adalah bentuk penghargaan atas waktu dan ilmu yang dibagikan narasumber."
+        }
+      ],
+      "challengeQuestions": [
+        {
+          "id": "g4-bi-3-c1",
+          "type": "multiple-choice",
+          "prompt": "Bacalah petunjuk acak mencuci tangan: (1) Bilas dengan air bersih, (2) Gosok sabun ke seluruh telapak dan sela jari, (3) Basahi tangan dengan air, (4) Keringkan dengan handuk. Urutan yang benar adalah...",
+          "options": [
+            { "id": "a", "label": "3 - 2 - 1 - 4" },
+            { "id": "b", "label": "1 - 2 - 3 - 4" },
+            { "id": "c", "label": "2 - 3 - 1 - 4" },
+            { "id": "d", "label": "3 - 1 - 2 - 4" }
+          ],
+          "correctAnswer": "a",
+          "explanation": "Basahi tangan dulu (3), gosok sabun (2), bilas air bersih (1), lalu keringkan (4)."
+        },
+        {
+          "id": "g4-bi-3-c2",
+          "type": "multiple-choice",
+          "prompt": "Dalam petunjuk pemakaian obat atau alat elektronik, bahasa yang digunakan harus jelas dan tidak berbelit agar...",
+          "options": [
+            { "id": "a", "label": "Pengguna tidak salah memakai dan tetap aman" },
+            { "id": "b", "label": "Tulisannya menjadi sangat panjang" },
+            { "id": "c", "label": "Pembaca sulit mengerti" },
+            { "id": "d", "label": "Kertas kemasan cepat habis" }
+          ],
+          "correctAnswer": "a",
+          "explanation": "Petunjuk yang jelas mencegah kesalahan penggunaan yang dapat merusak alat atau membahayakan pengguna."
+        },
+        {
+          "id": "g4-bi-3-c3",
+          "type": "true-false",
+          "prompt": "Benar atau Salah: Laporan hasil wawancara memuat nama narasumber, pewawancara, waktu, topik, dan ringkasan jawaban.",
+          "options": [
+            { "id": "true", "label": "Benar", "emoji": "✅" },
+            { "id": "false", "label": "Salah", "emoji": "❌" }
+          ],
+          "correctAnswer": "true",
+          "explanation": "Benar! Itu adalah bagian lengkap dari laporan hasil wawancara."
+        }
+      ],
+      "rewards": {
+        "xp": 70,
+        "badgeId": "g4-bi-explorer-3",
+        "badgeName": "Reporter Cilik"
+      }
+    }
+  ]
+}

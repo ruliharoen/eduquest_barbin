@@ -1,0 +1,548 @@
+{
+  "gradeId": "grade-2",
+  "subjectId": "ipas",
+  "subjectName": "IPAS",
+  "topics": [
+    {
+      "id": "g2-ipas-states-of-matter",
+      "subjectId": "ipas",
+      "order": 1,
+      "icon": "🧊",
+      "title": "Wujud Benda: Padat, Cair, dan Gas",
+      "englishTitle": "States of Matter",
+      "description": "Mengenal sifat benda padat, benda cair, dan gas melalui benda sehari-hari di rumah.",
+      "estimatedMinutes": 9,
+      "learningObjectives": [
+        "Membedakan ciri-ciri benda padat, cair, dan gas.",
+        "Menyebutkan contoh benda padat, cair, dan gas di sekitar kita."
+      ],
+      "introduction": "Mengapa air berubah bentuk sesuai gelasnya, sedangkan pensil tidak? Yuk selidiki wujud benda!",
+      "learningContent": [
+        {
+          "title": "Tiga Wujud Benda di Sekitar Kita",
+          "text": "Benda padat (seperti kayu dan batu) bentuknya tetap. Benda cair (seperti air dan minyak) mengalir dan bentuknya mengikuti wadahnya. Benda gas (seperti udara di balon) mengisi seluruh ruang!",
+          "visual": {
+            "type": "comparison-cards",
+            "cards": [
+              { "emoji": "🧱", "label": "Padat (Tetap)", "english": "Solid" },
+              { "emoji": "💧", "label": "Cair (Mengalir)", "english": "Liquid" },
+              { "emoji": "🎈", "label": "Gas (Mengisi Ruang)", "english": "Gas" }
+            ],
+            "caption": "Perhatikan perbedaan bentuk benda padat, cair, dan gas!"
+          },
+          "vocabulary": [
+            { "id": "Padat", "en": "Solid" },
+            { "id": "Cair", "en": "Liquid" },
+            { "id": "Gas", "en": "Gas" }
+          ],
+          "tip": "Tuangkan air dari botol ke mangkuk—bentuk air berubah, tetapi banyaknya tetap!"
+        },
+        {
+          "title": "Perubahan Wujud Sederhana",
+          "text": "Es batu yang dibiarkan di luar kulkas akan mencair menjadi air karena terkena panas. Sebaliknya, air yang dimasukkan ke freezer akan membeku menjadi es!",
+          "visual": {
+            "type": "scene-card",
+            "emoji": "🧊➡️💧",
+            "title": "Es Mencair Menjadi Air",
+            "subtitle": "Suhu panas membuat es padat berubah menjadi air cair."
+          },
+          "vocabulary": [
+            { "id": "Mencair", "en": "Melting" },
+            { "id": "Membeku", "en": "Freezing" }
+          ],
+          "tip": "Es krim yang lupa dimakan cepat mencair karena udara di sekitar lebih hangat!"
+        }
+      ],
+      "interactiveActivity": {
+        "type": "classify-bins",
+        "title": "Kelompokkan Wujud Benda!",
+        "instructions": "Masukkan setiap benda berikut ke kelompok Padat, Cair, atau Gas!",
+        "bins": [
+          { "id": "padat", "label": "Benda Padat", "emoji": "🧱" },
+          { "id": "cair", "label": "Benda Cair", "emoji": "💧" },
+          { "id": "gas", "label": "Benda Gas", "emoji": "💨" }
+        ],
+        "items": [
+          { "emoji": "📘", "label": "Buku Tulis", "binId": "padat", "feedback": "Benar! Buku tulis bentuknya tetap meskipun dipindahkan." },
+          { "emoji": "🥛", "label": "Susu Segar", "binId": "cair", "feedback": "Tepat! Susu dapat dituang dan mengikuti bentuk gelas." },
+          { "emoji": "🎈", "label": "Udara di Balon", "binId": "gas", "feedback": "Hebat! Udara di dalam balon adalah benda berwujud gas." },
+          { "emoji": "🍯", "label": "Madu", "binId": "cair", "feedback": "Bagus! Madu bisa mengalir dan berwujud cair." }
+        ],
+        "successMessage": "Keren! Kamu sudah bisa membedakan benda padat, cair, dan gas!"
+      },
+      "practiceQuestions": [
+        {
+          "id": "g2-ipas-1-p1",
+          "type": "multiple-choice",
+          "prompt": "Benda yang bentuknya TIDAK berubah saat dipindahkan dari meja ke dalam kotak adalah...",
+          "options": [
+            { "id": "a", "label": "Air minum" },
+            { "id": "b", "label": "Penghapus karet" },
+            { "id": "c", "label": "Minyak goreng" },
+            { "id": "d", "label": "Asap" }
+          ],
+          "correctAnswer": "b",
+          "explanation": "Penghapus adalah benda padat yang bentuk dan ukurannya tetap."
+        },
+        {
+          "id": "g2-ipas-1-p2",
+          "type": "image-based",
+          "prompt": "Jika air sirup dituang ke dalam gelas yang berbeda bentuknya, bentuk air sirup akan...",
+          "visual": {
+            "type": "scene-card",
+            "emoji": "🧃🥤",
+            "title": "Sirup dituang ke gelas"
+          },
+          "options": [
+            { "id": "a", "label": "Menyerupai bentuk gelasnya" },
+            { "id": "b", "label": "Menjadi keras seperti batu" },
+            { "id": "c", "label": "Menghilang ke udara seketika" },
+            { "id": "d", "label": "Berubah menjadi kayu" }
+          ],
+          "correctAnswer": "a",
+          "explanation": "Salah satu sifat benda cair adalah selalu mengikuti bentuk wadah tempatnya berada."
+        },
+        {
+          "id": "g2-ipas-1-p3",
+          "type": "true-false",
+          "prompt": "Benar atau Salah: Udara yang kita hirup setiap hari berwujud gas.",
+          "options": [
+            { "id": "true", "label": "Benar", "emoji": "✅" },
+            { "id": "false", "label": "Salah", "emoji": "❌" }
+          ],
+          "correctAnswer": "true",
+          "explanation": "Benar! Udara adalah benda gas yang tidak terlihat namun dapat kita rasakan."
+        },
+        {
+          "id": "g2-ipas-1-p4",
+          "type": "multiple-choice",
+          "prompt": "Peristiwa berubahnya es batu menjadi air ketika diletakkan di bawah sinar matahari disebut...",
+          "options": [
+            { "id": "a", "label": "Membeku" },
+            { "id": "b", "label": "Mencair" },
+            { "id": "c", "label": "Mengembun" },
+            { "id": "d", "label": "Menyublim" }
+          ],
+          "correctAnswer": "b",
+          "explanation": "Perubahan wujud dari benda padat (es) menjadi cair (air) disebut mencair."
+        },
+        {
+          "id": "g2-ipas-1-p5",
+          "type": "multiple-choice",
+          "prompt": "Contoh benda berwujud CAIR di dapur adalah...",
+          "options": [
+            { "id": "a", "label": "Sendok besi" },
+            { "id": "b", "label": "Kecap manis" },
+            { "id": "c", "label": "Talenan kayu" },
+            { "id": "d", "label": "Piring keramik" }
+          ],
+          "correctAnswer": "b",
+          "explanation": "Kecap manis dapat mengalir dan mengikuti bentuk botol atau sendok sehingga berwujud cair."
+        }
+      ],
+      "challengeQuestions": [
+        {
+          "id": "g2-ipas-1-c1",
+          "type": "multiple-choice",
+          "prompt": "Mengapa ban sepeda yang kempes akan menjadi bulat dan keras kembali setelah dipompa?",
+          "options": [
+            { "id": "a", "label": "Karena diisi air dingin" },
+            { "id": "b", "label": "Karena udara (gas) masuk dan memenuhi seluruh ruang di dalam ban" },
+            { "id": "c", "label": "Karena ban berubah menjadi logam" },
+            { "id": "d", "label": "Karena ban dipanaskan" }
+          ],
+          "correctAnswer": "b",
+          "explanation": "Udara berwujud gas yang menekan dan mengisi seluruh ruang kosong di dalam ban sepeda."
+        },
+        {
+          "id": "g2-ipas-1-c2",
+          "type": "multiple-choice",
+          "prompt": "Sinta memasukkan segelas air sirup ke dalam freezer kulkas selama 5 jam. Apa yang akan terjadi?",
+          "options": [
+            { "id": "a", "label": "Air sirup membeku menjadi es padat" },
+            { "id": "b", "label": "Air sirup mendidih" },
+            { "id": "c", "label": "Gelas berubah menjadi plastik" },
+            { "id": "d", "label": "Air sirup berubah menjadi batu bara" }
+          ],
+          "correctAnswer": "a",
+          "explanation": "Suhu sangat dingin di freezer membuat benda cair membeku menjadi benda padat (es)."
+        },
+        {
+          "id": "g2-ipas-1-c3",
+          "type": "true-false",
+          "prompt": "Benar atau Salah: Mentega yang diletakkan di wajan panas akan mencair.",
+          "options": [
+            { "id": "true", "label": "Benar", "emoji": "✅" },
+            { "id": "false", "label": "Salah", "emoji": "❌" }
+          ],
+          "correctAnswer": "true",
+          "explanation": "Benar! Panas dari wajan membuat mentega padat berubah wujud menjadi cair."
+        }
+      ],
+      "rewards": {
+        "xp": 60,
+        "badgeId": "g2-ipas-explorer-1",
+        "badgeName": "Detektif Benda"
+      }
+    },
+    {
+      "id": "g2-ipas-weather-seasons",
+      "subjectId": "ipas",
+      "order": 2,
+      "icon": "🌦️",
+      "title": "Cuaca dan Musim di Indonesia",
+      "englishTitle": "Weather & Seasons",
+      "description": "Mengenal keadaan cuaca (cerah, berawan, hujan) serta dua musim di Indonesia.",
+      "estimatedMinutes": 8,
+      "learningObjectives": [
+        "Mengidentifikasi ciri-ciri cuaca cerah, berawan, mendung, dan hujan.",
+        "Mengenal musim kemarau dan musim hujan di Indonesia beserta perlengkapannya."
+      ],
+      "introduction": "Lihat ke luar jendela! Apakah langit hari ini cerah atau mendung? Ayo pelajari cuaca dan musim!",
+      "learningContent": [
+        {
+          "title": "Keadaan Cuaca yang Berubah-ubah",
+          "text": "Cuaca adalah keadaan udara di suatu tempat pada waktu tertentu. Pagi hari bisa cerah, lalu siang hari menjadi berawan atau hujan!",
+          "visual": {
+            "type": "comparison-cards",
+            "cards": [
+              { "emoji": "☀️", "label": "Cerah", "english": "Sunny" },
+              { "emoji": "⛅", "label": "Berawan", "english": "Cloudy" },
+              { "emoji": "🌧️", "label": "Hujan", "english": "Rainy" },
+              { "emoji": "💨", "label": "Berangin", "english": "Windy" }
+            ],
+            "caption": "Kita memilih pakaian dan kegiatan menyesuaikan cuaca hari itu."
+          },
+          "vocabulary": [
+            { "id": "Cuaca", "en": "Weather" },
+            { "id": "Hujan", "en": "Rain" }
+          ],
+          "tip": "Saat langit mulai gelap dan berawan tebal (mendung), siapkan payung atau jas hujan!"
+        },
+        {
+          "title": "Dua Musim di Indonesia",
+          "text": "Indonesia memiliki dua musim utama, yaitu Musim Kemarau (banyak panas matahari dan jarang hujan) dan Musim Hujan (sering turun hujan dan udara terasa sejuk).",
+          "visual": {
+            "type": "comparison-cards",
+            "cards": [
+              { "emoji": "👒", "label": "Musim Kemarau", "english": "Dry Season" },
+              { "emoji": "☂️", "label": "Musim Hujan", "english": "Rainy Season" }
+            ],
+            "caption": "Pada musim kemarau kita hemat air; pada musim hujan kita jaga saluran air tetap bersih!"
+          },
+          "vocabulary": [
+            { "id": "Musim Kemarau", "en": "Dry Season" },
+            { "id": "Musim Hujan", "en": "Rainy Season" }
+          ],
+          "tip": "Minum air putih yang cukup saat cuaca panas agar tubuh tetap bugar!"
+        }
+      ],
+      "interactiveActivity": {
+        "type": "match-pairs",
+        "title": "Siapkan Perlengkapan Sesuai Cuaca!",
+        "instructions": "Cocokkan keadaan cuaca di kiri dengan benda atau kegiatan yang tepat di kanan!",
+        "pairs": [
+          { "left": "Cuaca Hujan Deras", "leftEmoji": "🌧️", "right": "Payung dan jas hujan", "rightEmoji": "☂️" },
+          { "left": "Cuaca Cerah Terik", "leftEmoji": "☀️", "right": "Topi dan menjemur pakaian", "rightEmoji": "👒" },
+          { "left": "Cuaca Berangin", "leftEmoji": "💨", "right": "Bermain layang-layang", "rightEmoji": "🪁" },
+          { "left": "Cuaca Dingin Setelah Hujan", "leftEmoji": "❄️", "right": "Memakai jaket hangat", "rightEmoji": "🧥" }
+        ],
+        "successMessage": "Pintar! Kamu siap menghadapi berbagai keadaan cuaca dengan perlengkapan tepat!"
+      },
+      "practiceQuestions": [
+        {
+          "id": "g2-ipas-2-p1",
+          "type": "multiple-choice",
+          "prompt": "Indonesia terletak di daerah khatulistiwa dan memiliki dua musim, yaitu...",
+          "options": [
+            { "id": "a", "label": "Musim salju dan musim semi" },
+            { "id": "b", "label": "Musim kemarau dan musim hujan" },
+            { "id": "c", "label": "Musim gugur dan musim dingin" },
+            { "id": "d", "label": "Musim panas dan musim salju" }
+          ],
+          "correctAnswer": "b",
+          "explanation": "Indonesia memiliki dua musim utama: musim kemarau dan musim hujan."
+        },
+        {
+          "id": "g2-ipas-2-p2",
+          "type": "image-based",
+          "prompt": "Saat langit berwarna biru cerah dan matahari bersinar terang, kegiatan yang paling cocok dilakukan Ibu di rumah adalah...",
+          "visual": {
+            "type": "scene-card",
+            "emoji": "☀️👕",
+            "title": "Cuaca Cerah"
+          },
+          "options": [
+            { "id": "a", "label": "Menjemur pakaian agar cepat kering" },
+            { "id": "b", "label": "Memakai jas hujan di dalam rumah" },
+            { "id": "c", "label": "Menyalakan lampu jalan di siang hari" },
+            { "id": "d", "label": "Bermain perahu kertas di banjir" }
+          ],
+          "correctAnswer": "a",
+          "explanation": "Panas matahari pada cuaca cerah membantu pakaian basah mengering dengan cepat."
+        },
+        {
+          "id": "g2-ipas-2-p3",
+          "type": "true-false",
+          "prompt": "Benar atau Salah: Awan tebal berwarna abu-abu gelap menandakan cuaca mendung dan kemungkinan akan turun hujan.",
+          "options": [
+            { "id": "true", "label": "Benar", "emoji": "✅" },
+            { "id": "false", "label": "Salah", "emoji": "❌" }
+          ],
+          "correctAnswer": "true",
+          "explanation": "Benar! Awan mendung berisi banyak titik air yang siap turun menjadi hujan."
+        },
+        {
+          "id": "g2-ipas-2-p4",
+          "type": "multiple-choice",
+          "prompt": "Saat musim hujan tiba, hal baik yang harus kita lakukan di lingkungan sekitar adalah...",
+          "options": [
+            { "id": "a", "label": "Membuang sampah ke selokan" },
+            { "id": "b", "label": "Membersihkan selokan agar air mengalir lancar" },
+            { "id": "c", "label": "Membiarkan halaman penuh genangan kotor" },
+            { "id": "d", "label": "Bermain di dekat tiang listrik saat petir" }
+          ],
+          "correctAnswer": "b",
+          "explanation": "Selokan yang bersih mencegah air meluap dan mencegah banjir saat hujan deras."
+        },
+        {
+          "id": "g2-ipas-2-p5",
+          "type": "multiple-choice",
+          "prompt": "Pada musim kemarau, sumur bisa mulai kering. Sikap bijak kita adalah...",
+          "options": [
+            { "id": "a", "label": "Menghemat pemakaian air bersih" },
+            { "id": "b", "label": "Membiarkan keran terbuka terus" },
+            { "id": "c", "label": "Menyiram jalanan beraspal seharian" },
+            { "id": "d", "label": "Membuang air minum" }
+          ],
+          "correctAnswer": "a",
+          "explanation": "Menghemat air membantu persediaan air bersih tetap cukup bagi semua orang selama kemarau."
+        }
+      ],
+      "challengeQuestions": [
+        {
+          "id": "g2-ipas-2-c1",
+          "type": "multiple-choice",
+          "prompt": "Petani padi sangat senang saat awal musim hujan mulai datang karena...",
+          "options": [
+            { "id": "a", "label": "Tanaman padi membutuhkan cukup air untuk tumbuh" },
+            { "id": "b", "label": "Sawah menjadi kering kerontang" },
+            { "id": "c", "label": "Matahari hilang selamanya" },
+            { "id": "d", "label": "Padi berubah menjadi es" }
+          ],
+          "correctAnswer": "a",
+          "explanation": "Air hujan membantu mengairi sawah sehingga tanaman padi bisa tumbuh dengan baik."
+        },
+        {
+          "id": "g2-ipas-2-c2",
+          "type": "multiple-choice",
+          "prompt": "Saat hujan disertai petir di luar rumah, tempat yang paling aman bagi kita adalah...",
+          "options": [
+            { "id": "a", "label": "Berdiri di bawah pohon tinggi di lapangan" },
+            { "id": "b", "label": "Berada di dalam rumah atau bangunan yang aman" },
+            { "id": "c", "label": "Berenang di kolam terbuka" },
+            { "id": "d", "label": "Bermain layangan di tanah lapang" }
+          ],
+          "correctAnswer": "b",
+          "explanation": "Berada di dalam bangunan tertutup jauh lebih aman daripada di tempat terbuka atau di bawah pohon saat ada petir."
+        },
+        {
+          "id": "g2-ipas-2-c3",
+          "type": "true-false",
+          "prompt": "Benar atau Salah: Cuaca di pagi hari bisa berbeda dengan cuaca di sore hari pada hari yang sama.",
+          "options": [
+            { "id": "true", "label": "Benar", "emoji": "✅" },
+            { "id": "false", "label": "Salah", "emoji": "❌" }
+          ],
+          "correctAnswer": "true",
+          "explanation": "Benar! Cuaca sifatnya cepat berubah dalam hitungan jam."
+        }
+      ],
+      "rewards": {
+        "xp": 55,
+        "badgeId": "g2-ipas-explorer-2",
+        "badgeName": "Pengamat Cuaca"
+      }
+    },
+    {
+      "id": "g2-ipas-family-rules",
+      "subjectId": "ipas",
+      "order": 3,
+      "icon": "🤝",
+      "title": "Aturan dan Kebersamaan di Lingkungan",
+      "englishTitle": "Rules & Harmony",
+      "description": "Memahami aturan di rumah dan sekolah serta manfaat bekerja sama agar hidup rukun.",
+      "estimatedMinutes": 8,
+      "learningObjectives": [
+        "Menyebutkan contoh aturan di rumah dan di sekolah.",
+        "Menjelaskan manfaat bekerja sama dan bersikap rukun."
+      ],
+      "introduction": "Mengapa kita perlu aturan dan saling membantu di rumah maupun di sekolah? Yuk temukan jawabannya!",
+      "learningContent": [
+        {
+          "title": "Aturan Membuat Hidup Tertib",
+          "text": "Aturan dibuat agar semua orang aman, nyaman, dan tertib. Di rumah kita merapikan tempat tidur dan pamit sebelum pergi. Di sekolah kita datang tepat waktu dan mendengarkan guru.",
+          "visual": {
+            "type": "comparison-cards",
+            "cards": [
+              { "emoji": "🛏️", "label": "Rapikan Kasur (Rumah)" },
+              { "emoji": "⏰", "label": "Datang Tepat Waktu (Sekolah)" },
+              { "emoji": "🤫", "label": "Tenang di Perpustakaan" }
+            ],
+            "caption": "Mematuhi aturan membuat rumah dan sekolah menjadi nyaman untuk semua."
+          },
+          "vocabulary": [
+            { "id": "Aturan", "en": "Rules" },
+            { "id": "Tertib", "en": "Orderly" }
+          ],
+          "tip": "Mematuhi aturan tidak perlu menunggu diingatkan orang tua atau guru!"
+        },
+        {
+          "title": "Indahnya Bekerja Sama (Gotong Royong)",
+          "text": "Pekerjaan yang berat terasa ringan dan cepat selesai jika dikerjakan bersama-sama. Contohnya piket kelas atau membersihkan halaman rumah bersama keluarga.",
+          "visual": {
+            "type": "scene-card",
+            "emoji": "🧹🤝🧼",
+            "title": "Piket Kelas Bersama",
+            "subtitle": "Ada yang menyapu, ada yang menghapus papan tulis, dan ada yang merapikan meja!"
+          },
+          "vocabulary": [
+            { "id": "Kerja Sama", "en": "Teamwork" },
+            { "id": "Rukun", "en": "Harmony" }
+          ],
+          "tip": "Saat bekerja sama, hargailah perbedaan dan berbicaralah dengan ramah!"
+        }
+      ],
+      "interactiveActivity": {
+        "type": "classify-bins",
+        "title": "Pilah Sikap Tertib & Tidak Tertib!",
+        "instructions": "Tentukan apakah perilaku berikut termasuk Sikap Baik & Tertib atau Perlu Diperbaiki!",
+        "bins": [
+          { "id": "baik", "label": "Sikap Baik & Tertib", "emoji": "🌟" },
+          { "id": "perbaiki", "label": "Perlu Diperbaiki", "emoji": "⚠️" }
+        ],
+        "items": [
+          { "emoji": "🙋", "label": "Mengangkat tangan sebelum bertanya di kelas", "binId": "baik", "feedback": "Hebat! Mengangkat tangan membuat diskusi kelas teratur." },
+          { "emoji": "🏃", "label": "Menyerobot antrean kantin", "binId": "perbaiki", "feedback": "Tepat! Kita harus antre dengan sabar dan adil." },
+          { "emoji": "🧸", "label": "Merapikan mainan setelah selesai bermain", "binId": "baik", "feedback": "Benar! Itu bentuk tanggung jawab terhadap barang sendiri." },
+          { "emoji": "🗣️", "label": "Berteriak-teriak di dalam perpustakaan", "binId": "perbaiki", "feedback": "Betul! Di perpustakaan kita berbicara pelan agar tidak mengganggu yang membaca." }
+        ],
+        "successMessage": "Bagus sekali! Kamu memahami sikap tertib dan kebersamaan!"
+      },
+      "practiceQuestions": [
+        {
+          "id": "g2-ipas-3-p1",
+          "type": "multiple-choice",
+          "prompt": "Tujuan utama dibuatnya aturan di sekolah adalah agar...",
+          "options": [
+            { "id": "a", "label": "Siswa takut bermain" },
+            { "id": "b", "label": "Kegiatan belajar berjalan tertib, aman, dan nyaman" },
+            { "id": "c", "label": "Semua siswa boleh datang terlambat" },
+            { "id": "d", "label": "Kelas menjadi berantakan" }
+          ],
+          "correctAnswer": "b",
+          "explanation": "Aturan ada untuk menciptakan ketertiban, keamanan, dan kenyamanan bersama."
+        },
+        {
+          "id": "g2-ipas-3-p2",
+          "type": "multiple-choice",
+          "prompt": "Contoh kerja sama yang baik di lingkungan rumah adalah...",
+          "options": [
+            { "id": "a", "label": "Berebut remote televisi dengan adik" },
+            { "id": "b", "label": "Membersihkan ruang tamu bersama ayah, ibu, dan kakak" },
+            { "id": "c", "label": "Membiarkan ibu mencuci piring sendirian setiap hari" },
+            { "id": "d", "label": "Menyembunyikan mainan adik" }
+          ],
+          "correctAnswer": "b",
+          "explanation": "Membersihkan rumah bersama keluarga adalah contoh gotong royong dan kebersamaan."
+        },
+        {
+          "id": "g2-ipas-3-p3",
+          "type": "true-false",
+          "prompt": "Benar atau Salah: Pekerjaan yang dilakukan bersama-sama akan lebih cepat selesai dan terasa lebih ringan.",
+          "options": [
+            { "id": "true", "label": "Benar", "emoji": "✅" },
+            { "id": "false", "label": "Salah", "emoji": "❌" }
+          ],
+          "correctAnswer": "true",
+          "explanation": "Benar! Kerja sama membuat tugas berat menjadi ringan serta mempererat persahabatan."
+        },
+        {
+          "id": "g2-ipas-3-p4",
+          "type": "image-based",
+          "prompt": "Saat temanmu berbeda hobi atau suku denganmu, sikap yang tepat adalah...",
+          "visual": {
+            "type": "scene-card",
+            "emoji": "👦👧🤝",
+            "title": "Hidup Rukun di Sekolah"
+          },
+          "options": [
+            { "id": "a", "label": "Tetap berteman baik dan saling menghormati" },
+            { "id": "b", "label": "Menjauhinya saat istirahat" },
+            { "id": "c", "label": "Mengejek kesukaannya" },
+            { "id": "d", "label": "Tidak mau satu kelompok" }
+          ],
+          "correctAnswer": "a",
+          "explanation": "Menghormati perbedaan membuat lingkungan sekolah damai dan penuh sahabat."
+        },
+        {
+          "id": "g2-ipas-3-p5",
+          "type": "multiple-choice",
+          "prompt": "Sebelum berangkat ke sekolah atau bermain ke rumah teman, sebaiknya kita...",
+          "options": [
+            { "id": "a", "label": "Pergi diam-diam" },
+            { "id": "b", "label": "Berpamitan kepada orang tua" },
+            { "id": "c", "label": "Meninggalkan tas terbuka" },
+            { "id": "d", "label": "Lupa memakai sepatu" }
+          ],
+          "correctAnswer": "b",
+          "explanation": "Berpamitan kepada orang tua adalah aturan sopan santun dan agar orang tua tahu keberadaan kita."
+        }
+      ],
+      "challengeQuestions": [
+        {
+          "id": "g2-ipas-3-c1",
+          "type": "multiple-choice",
+          "prompt": "Di taman bermain hanya ada satu ayunan, dan ada 3 anak yang ingin memainkannya. Apa solusi paling adil?",
+          "options": [
+            { "id": "a", "label": "Satu anak memakainya terus sampai sore" },
+            { "id": "b", "label": "Bergantian bermain dengan batas waktu yang disepakati bersama" },
+            { "id": "c", "label": "Bertengkar untuk memperebutkan ayunan" },
+            { "id": "d", "label": "Merusak ayunan supaya tidak ada yang main" }
+          ],
+          "correctAnswer": "b",
+          "explanation": "Bermain secara bergantian adalah cara paling adil agar semua anak bisa menikmati permainan."
+        },
+        {
+          "id": "g2-ipas-3-c2",
+          "type": "multiple-choice",
+          "prompt": "Jika jadwal piketmu hari Rabu, namun pada hari itu kamu tidak sempat menyapu karena terlambat bangun, apa yang sebaiknya kamu lakukan?",
+          "options": [
+            { "id": "a", "label": "Pura-pura tidak tahu" },
+            { "id": "b", "label": "Meminta maaf kepada regu piket dan membantu merapikan kelas saat jam istirahat" },
+            { "id": "c", "label": "Menyalahkan teman lain" },
+            { "id": "d", "label": "Pulang lebih awal" }
+          ],
+          "correctAnswer": "b",
+          "explanation": "Mengakui kesalahan dengan jujur dan ikut membantu menunjukkan sikap bertanggung jawab."
+        },
+        {
+          "id": "g2-ipas-3-c3",
+          "type": "true-false",
+          "prompt": "Benar atau Salah: Peraturan di rumah hanya berlaku untuk anak-anak, sedangkan orang dewasa tidak perlu jujur atau tertib.",
+          "options": [
+            { "id": "true", "label": "Benar", "emoji": "✅" },
+            { "id": "false", "label": "Salah", "emoji": "❌" }
+          ],
+          "correctAnswer": "false",
+          "explanation": "Salah! Seluruh anggota keluarga saling menjaga aturan dan memberi teladan yang baik."
+        }
+      ],
+      "rewards": {
+        "xp": 55,
+        "badgeId": "g2-ipas-explorer-3",
+        "badgeName": "Sahabat Rukun"
+      }
+    }
+  ]
+}

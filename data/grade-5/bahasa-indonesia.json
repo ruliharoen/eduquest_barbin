@@ -1,0 +1,530 @@
+{
+  "gradeId": "grade-5",
+  "subjectId": "bahasa-indonesia",
+  "subjectName": "Bahasa Indonesia",
+  "topics": [
+    {
+      "id": "g5-bi-explanation-text",
+      "subjectId": "bahasa-indonesia",
+      "order": 1,
+      "icon": "🌋",
+      "title": "Teks Eksplanasi dan Hubungan Sebab-Akibat",
+      "englishTitle": "Explanatory Texts",
+      "description": "Memahami teks yang menjelaskan proses terjadinya fenomena alam atau sosial serta kalimat sebab-akibat.",
+      "estimatedMinutes": 10,
+      "learningObjectives": [
+        "Mengenal struktur teks eksplanasi (pernyataan umum, deretan penjelas, kesimpulan).",
+        "Mengidentifikasi hubungan sebab dan akibat dalam bacaan."
+      ],
+      "introduction": "Mengapa pelangi muncul setelah hujan atau bagaimana terjadinya hujan? Teks eksplanasi menjelaskannya secara ilmiah!",
+      "learningContent": [
+        {
+          "title": "Struktur Teks Eksplanasi",
+          "text": "Teks eksplanasi menjelaskan proses 'mengapa' dan 'bagaimana' suatu peristiwa terjadi. Strukturnya ada 3: Pernyataan Umum (pengenalan topik), Deretan Penjelas (proses sebab-akibat), dan Penutup/Interpretasi.",
+          "visual": {
+            "type": "comparison-cards",
+            "cards": [
+              { "emoji": "1️⃣", "label": "Pernyataan Umum" },
+              { "emoji": "2️⃣", "label": "Deretan Penjelas (Proses)" },
+              { "emoji": "3️⃣", "label": "Penutup / Simpulan" }
+            ],
+            "caption": "Contoh topik teks eksplanasi: Proses Terjadinya Hujan, Terbentuknya Pelangi, atau Gerhana Bulan."
+          },
+          "vocabulary": [
+            { "id": "Eksplanasi", "en": "Explanation" },
+            { "id": "Sebab-Akibat", "en": "Cause & Effect" }
+          ],
+          "tip": "Kata hubung penanda sebab-akibat antara lain: 'karena', 'sebab', 'sehingga', dan 'akibatnya'!"
+        },
+        {
+          "title": "Membedakan Sebab dan Akibat",
+          "text": "Sebab adalah hal yang memicu peristiwa terjadi. Akibat adalah hasil atau dampak yang muncul setelahnya. Contoh: 'Hutan gundul (sebab), akibatnya terjadi tanah longsor (akibat).'",
+          "visual": {
+            "type": "scene-card",
+            "emoji": "☀️💧☁️🌧️",
+            "title": "Siklus Hujan: Panas Matahari → Penguapan → Awan → Hujan",
+            "subtitle": "Setiap tahap merupakan sebab bagi tahap berikutnya!"
+          },
+          "vocabulary": [
+            { "id": "Fenomena", "en": "Phenomenon" },
+            { "id": "Kesimpulan", "en": "Conclusion" }
+          ],
+          "tip": "Teks eksplanasi bersifat faktual (berdasarkan ilmu pengetahuan), bukan cerita fiksi!"
+        }
+      ],
+      "interactiveActivity": {
+        "type": "sequence-builder",
+        "title": "Susun Proses Terjadinya Hujan!",
+        "instructions": "Urutkan tahapan teks eksplanasi tentang siklus hujan dari awal hingga akhir!",
+        "tiles": [
+          "4. Titik air jatuh menjadi hujan.",
+          "2. Uap air naik lalu mendingin menjadi awan.",
+          "1. Air laut dan sungai menguap terkena panas matahari.",
+          "3. Awan semakin berat dan penuh titik air."
+        ],
+        "targetSequence": [
+          "1. Air laut dan sungai menguap terkena panas matahari.",
+          "2. Uap air naik lalu mendingin menjadi awan.",
+          "3. Awan semakin berat dan penuh titik air.",
+          "4. Titik air jatuh menjadi hujan."
+        ],
+        "joinWith": " ",
+        "successMessage": "Sempurna! Kamu menyusun proses eksplanasi terjadinya hujan dengan runtut!"
+      },
+      "practiceQuestions": [
+        {
+          "id": "g5-bi-1-p1",
+          "type": "multiple-choice",
+          "prompt": "Teks yang berisi penjelasan tentang proses mengapa dan bagaimana suatu fenomena alam atau sosial terjadi disebut...",
+          "options": [
+            { "id": "a", "label": "Teks fabel" },
+            { "id": "b", "label": "Teks eksplanasi" },
+            { "id": "c", "label": "Teks puisi" },
+            { "id": "d", "label": "Teks iklan" }
+          ],
+          "correctAnswer": "b",
+          "explanation": "Teks eksplanasi menjelaskan proses terjadinya fenomena alam, sosial, atau budaya berdasarkan fakta."
+        },
+        {
+          "id": "g5-bi-1-p2",
+          "type": "multiple-choice",
+          "prompt": "Dalam kalimat 'Saluran air tersumbat sampah sehingga jalanan tergenang banjir', bagian yang menjadi SEBAB adalah...",
+          "options": [
+            { "id": "a", "label": "Jalanan tergenang banjir" },
+            { "id": "b", "label": "Saluran air tersumbat sampah" },
+            { "id": "c", "label": "Warga membersihkan jalan" },
+            { "id": "d", "label": "Air mengalir deras" }
+          ],
+          "correctAnswer": "b",
+          "explanation": "Penyumbatan sampah adalah pemicu (sebab), sedangkan banjir adalah dampaknya (akibat)."
+        },
+        {
+          "id": "g5-bi-1-p3",
+          "type": "true-false",
+          "prompt": "Benar atau Salah: Bagian teks eksplanasi yang menguraikan urutan proses terjadinya peristiwa disebut deretan penjelas.",
+          "options": [
+            { "id": "true", "label": "Benar", "emoji": "✅" },
+            { "id": "false", "label": "Salah", "emoji": "❌" }
+          ],
+          "correctAnswer": "true",
+          "explanation": "Benar! Deretan penjelas memaparkan proses sebab-akibat secara berurutan."
+        },
+        {
+          "id": "g5-bi-1-p4",
+          "type": "multiple-choice",
+          "prompt": "Kata hubung yang menunjukkan hubungan SEBAB-AKIBAT adalah...",
+          "options": [
+            { "id": "a", "label": "Oleh karena itu / akibatnya" },
+            { "id": "b", "label": "Atau" },
+            { "id": "c", "label": "Sedangkan" },
+            { "id": "d", "label": "Meskipun" }
+          ],
+          "correctAnswer": "a",
+          "explanation": "'Oleh karena itu', 'sehingga', dan 'akibatnya' menandai hubungan sebab-akibat."
+        },
+        {
+          "id": "g5-bi-1-p5",
+          "type": "multiple-choice",
+          "prompt": "Manakah judul yang paling cocok untuk teks eksplanasi?",
+          "options": [
+            { "id": "a", "label": "Petualangan Kancil di Negeri Awan" },
+            { "id": "b", "label": "Bagaimana Proses Terbentuknya Pelangi" },
+            { "id": "c", "label": "Ayo Beli Sepatu Sekolah Baru!" },
+            { "id": "d", "label": "Puisi untuk Sahabatku" }
+          ],
+          "correctAnswer": "b",
+          "explanation": "'Bagaimana Proses Terbentuknya Pelangi' menjelaskan proses terjadinya fenomena alam secara ilmiah."
+        }
+      ],
+      "challengeQuestions": [
+        {
+          "id": "g5-bi-1-c1",
+          "type": "multiple-choice",
+          "prompt": "Bacalah: 'Pelangi terbentuk ketika cahaya matahari mengenai butiran air hujan di udara lalu dibiaskan menjadi spektrum warna indah.' Pernyataan yang BENAR berdasarkan kutipan tersebut adalah...",
+          "options": [
+            { "id": "a", "label": "Pelangi muncul saat malam hari tanpa cahaya" },
+            { "id": "b", "label": "Pembiasan cahaya matahari oleh butiran air menghasilkan warna pelangi" },
+            { "id": "c", "label": "Pelangi terbuat dari pita warna yang digantung di langit" },
+            { "id": "d", "label": "Air hujan menyerap warna matahari hingga gelap" }
+          ],
+          "correctAnswer": "b",
+          "explanation": "Teks menjelaskan secara tepat bahwa pembiasan cahaya matahari oleh titik air hujan membentuk pelangi."
+        },
+        {
+          "id": "g5-bi-1-c2",
+          "type": "multiple-choice",
+          "prompt": "Bagian pertama teks eksplanasi yang memperkenalkan gambaran umum fenomena sebelum masuk ke rincian proses disebut...",
+          "options": [
+            { "id": "a", "label": "Pernyataan umum" },
+            { "id": "b", "label": "Daftar isi" },
+            { "id": "c", "label": "Koda dongeng" },
+            { "id": "d", "label": "Dialog tokoh" }
+          ],
+          "correctAnswer": "a",
+          "explanation": "Struktur pertama teks eksplanasi adalah pernyataan umum."
+        },
+        {
+          "id": "g5-bi-1-c3",
+          "type": "true-false",
+          "prompt": "Benar atau Salah: Teks eksplanasi menggunakan istilah ilmiah yang sesuai dengan topik yang dibahas.",
+          "options": [
+            { "id": "true", "label": "Benar", "emoji": "✅" },
+            { "id": "false", "label": "Salah", "emoji": "❌" }
+          ],
+          "correctAnswer": "true",
+          "explanation": "Benar! Misalnya kata 'penguapan', 'kondensasi', atau 'pembiasan' sesuai topik ilmiahnya."
+        }
+      ],
+      "rewards": {
+        "xp": 75,
+        "badgeId": "g5-bi-explorer-1",
+        "badgeName": "Analis Eksplanasi"
+      }
+    },
+    {
+      "id": "g5-bi-figurative-pantun",
+      "subjectId": "bahasa-indonesia",
+      "order": 2,
+      "icon": "🎭",
+      "title": "Majas Sederhana dan Pantun Nasihat",
+      "englishTitle": "Figurative Language & Pantun",
+      "description": "Mengenal gaya bahasa (personifikasi, metafora, hiperbola) serta aturan penulisan pantun berima a-b-a-b.",
+      "estimatedMinutes": 9,
+      "learningObjectives": [
+        "Membedakan majas personifikasi, metafora, dan hiperbola.",
+        "Mengidentifikasi bagian sampiran, isi, dan rima pada pantun."
+      ],
+      "introduction": "Pernah mendengar 'daun kelapa melambai-lambai'? Itu adalah majas! Ayo pelajari juga serunya berpantun!",
+      "learningContent": [
+        {
+          "title": "Mengenal Tiga Majas Populer",
+          "text": "Majas adalah bahasa kiasan yang membuat kalimat indah. Personifikasi memberi sifat manusia pada benda mati ('Angin berbisik'). Metafora membandingkan langsung ('Budi kutu buku'). Hiperbola melebih-lebihkan ('Suaranya menggelegar membelah langit').",
+          "visual": {
+            "type": "comparison-cards",
+            "cards": [
+              { "emoji": "🌬️", "label": "Personifikasi (Benda seperti manusia)" },
+              { "emoji": "📚", "label": "Metafora (Kiasan langsung: kutu buku)" },
+              { "emoji": "📢", "label": "Hiperbola (Berlebihan)" }
+            ],
+            "caption": "Kutu buku artinya gemar membaca, bukan kutu sungguhan!"
+          },
+          "vocabulary": [
+            { "id": "Majas", "en": "Figurative Language" },
+            { "id": "Pantun", "en": "Traditional Rhyme" }
+          ],
+          "tip": "Jika benda mati melakukan tindakan manusia (menari, tersenyum, berbisik), itu pasti personifikasi!"
+        },
+        {
+          "title": "Aturan Emas Pantun",
+          "text": "Pantun adalah puisi lama Indonesia: tiap bait punya 4 baris, bersajak a-b-a-b, baris 1 & 2 disebut sampiran, dan baris 3 & 4 adalah isi (pesan pantun)!",
+          "visual": {
+            "type": "scene-card",
+            "emoji": "📜🎵",
+            "title": "Baris 1–2: Sampiran | Baris 3–4: Isi",
+            "subtitle": "Jalan-jalan ke kota Blitar (a) / Jangan lupa membeli sukun (b) / Jika ingin menjadi pintar (a) / Haruslah rajin belajar tekun (b)"
+          },
+          "vocabulary": [
+            { "id": "Sampiran", "en": "Opening Lines" },
+            { "id": "Rima", "en": "Rhyme" }
+          ],
+          "tip": "Untuk mencari amanat pantun, langsung baca baris ke-3 dan ke-4!"
+        }
+      ],
+      "interactiveActivity": {
+        "type": "match-pairs",
+        "title": "Pasangkan Kalimat dengan Jenis Majasnya!",
+        "instructions": "Ketuk kalimat kiasan di kiri lalu cocokkan dengan nama majasnya di kanan!",
+        "pairs": [
+          { "left": "Ombak laut mengejar pantai.", "leftEmoji": "🌊", "right": "Personifikasi", "rightEmoji": "🧑" },
+          { "left": "Rina dikenal sebagai bintang kelas.", "leftEmoji": "⭐", "right": "Metafora", "rightEmoji": "💡" },
+          { "left": "Air matanya membanjiri seluruh kota.", "leftEmoji": "💧", "right": "Hiperbola", "rightEmoji": "📢" },
+          { "left": "Matahari tersenyum cerah pagi ini.", "leftEmoji": "☀️", "right": "Personifikasi", "rightEmoji": "😊" }
+        ],
+        "successMessage": "Keren! Kamu jago membedakan personifikasi, metafora, dan hiperbola!"
+      },
+      "practiceQuestions": [
+        {
+          "id": "g5-bi-2-p1",
+          "type": "multiple-choice",
+          "prompt": "Kalimat 'Pena menari-nari di atas kertas putih' menggunakan majas...",
+          "options": [
+            { "id": "a", "label": "Personifikasi" },
+            { "id": "b", "label": "Hiperbola" },
+            { "id": "c", "label": "Metafora" },
+            { "id": "d", "label": "Sinonim" }
+          ],
+          "correctAnswer": "a",
+          "explanation": "Pena adalah benda mati yang digambarkan bisa 'menari-nari' seperti manusia (personifikasi)."
+        },
+        {
+          "id": "g5-bi-2-p2",
+          "type": "multiple-choice",
+          "prompt": "Dalam satu bait pantun yang terdiri dari 4 baris, bagian ISI pantun terletak pada baris...",
+          "options": [
+            { "id": "a", "label": "1 dan 2" },
+            { "id": "b", "label": "2 dan 3" },
+            { "id": "c", "label": "3 dan 4" },
+            { "id": "d", "label": "1 dan 4" }
+          ],
+          "correctAnswer": "c",
+          "explanation": "Baris 1 dan 2 adalah sampiran; baris 3 dan 4 adalah isi yang memuat pesan pantun."
+        },
+        {
+          "id": "g5-bi-2-p3",
+          "type": "true-false",
+          "prompt": "Benar atau Salah: Pola rima (sajak) pada pantun yang benar adalah a-b-a-b.",
+          "options": [
+            { "id": "true", "label": "Benar", "emoji": "✅" },
+            { "id": "false", "label": "Salah", "emoji": "❌" }
+          ],
+          "correctAnswer": "true",
+          "explanation": "Benar! Akhiran bunyi baris 1 sama dengan baris 3, dan baris 2 sama dengan baris 4."
+        },
+        {
+          "id": "g5-bi-2-p4",
+          "type": "multiple-choice",
+          "prompt": "Arti ungkapan metafora 'buah tangan' dalam kalimat 'Ayah membawa buah tangan dari Bandung' adalah...",
+          "options": [
+            { "id": "a", "label": "Oleh-oleh" },
+            { "id": "b", "label": "Buah apel" },
+            { "id": "c", "label": "Sarung tangan" },
+            { "id": "d", "label": "Hasil karya lukisan" }
+          ],
+          "correctAnswer": "a",
+          "explanation": "'Buah tangan' adalah ungkapan kiasan yang berarti oleh-oleh atau cenderamata."
+        },
+        {
+          "id": "g5-bi-2-p5",
+          "type": "multiple-choice",
+          "prompt": "Contoh majas HIPERBOLA (melebih-lebihkan) adalah...",
+          "options": [
+            { "id": "a", "label": "Rumah itu sangat bersih." },
+            { "id": "b", "label": "Teriakannya mengguncang bumi hingga ke langit." },
+            { "id": "c", "label": "Adik minum segelas susu hangat." },
+            { "id": "d", "label": "Kucing tidur di atas karpet." }
+          ],
+          "correctAnswer": "b",
+          "explanation": "'Mengguncang bumi hingga ke langit' adalah ungkapan yang sengaja dilebih-lebihkan (hiperbola)."
+        }
+      ],
+      "challengeQuestions": [
+        {
+          "id": "g5-bi-2-c1",
+          "type": "multiple-choice",
+          "prompt": "Perhatikan pantun berikut: (1) Pagi hari minum jamu, (2) Duduk santai di atas tikar, (3) ..., (4) Agar cita-cita mudah dikejar. Baris ke-3 yang rimanya tepat (a-b-a-b) adalah...",
+          "options": [
+            { "id": "a", "label": "Rajinlah selalu menuntut ilmu" },
+            { "id": "b", "label": "Jangan lupa makan nasi" },
+            { "id": "c", "label": "Pergi sekolah naik sepeda" },
+            { "id": "d", "label": "Bermain bola di halaman" }
+          ],
+          "correctAnswer": "a",
+          "explanation": "Baris 1 berakhiran bunyi '-mu' (jamu), sehingga baris 3 harus berakhiran '-mu' juga ('ilmu') agar bersajak a-b-a-b."
+        },
+        {
+          "id": "g5-bi-2-c2",
+          "type": "multiple-choice",
+          "prompt": "Makna ungkapan 'rendah hati' adalah...",
+          "options": [
+            { "id": "a", "label": "Suka menyombongkan diri" },
+            { "id": "b", "label": "Tidak sombong dan suka menghargai orang lain" },
+            { "id": "c", "label": "Selalu merasa takut" },
+            { "id": "d", "label": "Mudah menyerah" }
+          ],
+          "correctAnswer": "b",
+          "explanation": "Rendah hati berarti tidak angkuh atau tidak sombong (berbeda dengan rendah diri yang berarti kurang percaya diri)."
+        },
+        {
+          "id": "g5-bi-2-c3",
+          "type": "true-false",
+          "prompt": "Benar atau Salah: Setiap baris dalam pantun umumnya terdiri atas 8 sampai 12 suku kata.",
+          "options": [
+            { "id": "true", "label": "Benar", "emoji": "✅" },
+            { "id": "false", "label": "Salah", "emoji": "❌" }
+          ],
+          "correctAnswer": "true",
+          "explanation": "Benar! Panjang baris 8–12 suku kata membuat pantun enak dilafalkan dengan irama yang pas."
+        }
+      ],
+      "rewards": {
+        "xp": 75,
+        "badgeId": "g5-bi-explorer-2",
+        "badgeName": "Pujangga Muda"
+      }
+    },
+    {
+      "id": "g5-bi-official-letters",
+      "subjectId": "bahasa-indonesia",
+      "order": 3,
+      "icon": "✉️",
+      "title": "Surat Undangan dan Ringkasan Bacaan",
+      "englishTitle": "Letters & Summaries",
+      "description": "Membedakan surat resmi dan pribadi serta meringkas bacaan panjang dengan bahasa sendiri yang efektif.",
+      "estimatedMinutes": 9,
+      "learningObjectives": [
+        "Membedakan bagian surat resmi (kop surat, nomor, salam pembuka) dan surat pribadi.",
+        "Menyusun ringkasan bacaan tanpa mengubah urutan ide pokoknya."
+      ],
+      "introduction": "Apa bedanya surat undangan resmi dari sekolah dan surat untuk sahabatmu? Yuk kenali bagian-bagian surat!",
+      "learningContent": [
+        {
+          "title": "Surat Resmi vs Surat Pribadi",
+          "text": "Surat resmi dikirim oleh lembaga/sekolah untuk keperluan resmi, memakai bahasa baku dan punya Kop Surat (kepala surat). Surat pribadi dikirim untuk teman atau keluarga dengan bahasa yang lebih santai dan hangat!",
+          "visual": {
+            "type": "comparison-cards",
+            "cards": [
+              { "emoji": "🏫", "label": "Surat Resmi (Kop + Bahasa Baku)" },
+              { "emoji": "💌", "label": "Surat Pribadi (Santai & Akrab)" }
+            ],
+            "caption": "Kedua jenis surat tetap mencantumkan tanggal, tujuan, isi, dan tanda tangan pengirim."
+          },
+          "vocabulary": [
+            { "id": "Kop Surat", "en": "Letterhead" },
+            { "id": "Ringkasan", "en": "Summary" }
+          ],
+          "tip": "Contoh surat resmi adalah surat undangan rapat orang tua siswa atau surat edaran sekolah!"
+        },
+        {
+          "title": "Langkah Meringkas Bacaan",
+          "text": "Untuk membuat ringkasan yang baik: (1) Baca naskah asli dengan saksama, (2) Catat ide pokok tiap paragraf, (3) Gabungkan ide pokok menjadi paragraf baru yang singkat dan jelas.",
+          "visual": {
+            "type": "scene-card",
+            "emoji": "📄➡️📝",
+            "title": "Baca Teks → Catat Ide Pokok → Susun Ringkasan",
+            "subtitle": "Ringkasan mempertahankan urutan alur bacaan aslinya."
+          },
+          "vocabulary": [
+            { "id": "Bahasa Baku", "en": "Formal Language" },
+            { "id": "Alur", "en": "Sequence" }
+          ],
+          "tip": "Hindari menyalin seluruh kalimat panjang saat meringkas—ambil intinya saja!"
+        }
+      ],
+      "interactiveActivity": {
+        "type": "classify-bins",
+        "title": "Pilah Surat Resmi vs Surat Pribadi!",
+        "instructions": "Masukkan setiap ciri atau contoh surat ke kategori Surat Resmi atau Surat Pribadi!",
+        "bins": [
+          { "id": "resmi", "label": "Surat Resmi", "emoji": "🏫" },
+          { "id": "pribadi", "label": "Surat Pribadi", "emoji": "💌" }
+        ],
+        "items": [
+          { "emoji": "🏛️", "label": "Memiliki kop surat dan nomor surat", "binId": "resmi", "feedback": "Benar! Kop surat dan nomor adalah ciri khas surat resmi lembaga." },
+          { "emoji": "🤗", "label": "Memakai sapaan 'Hai sahabatku, apa kabar?'", "binId": "pribadi", "feedback": "Tepat! Bahasa akrab dipakai dalam surat pribadi." },
+          { "emoji": "📋", "label": "Undangan pengambilan rapor dari kepala sekolah", "binId": "resmi", "feedback": "Hebat! Itu surat resmi dari instansi sekolah." },
+          { "emoji": "🎂", "label": "Surat ucapan ulang tahun untuk sepupu", "binId": "pribadi", "feedback": "Betul! Surat antar anggota keluarga termasuk surat pribadi." }
+        ],
+        "successMessage": "Bagus! Kamu dapat membedakan surat resmi dan surat pribadi dengan jelas!"
+      },
+      "practiceQuestions": [
+        {
+          "id": "g5-bi-3-p1",
+          "type": "multiple-choice",
+          "prompt": "Bagian paling atas pada surat resmi yang memuat nama lembaga dan alamat instansi disebut...",
+          "options": [
+            { "id": "a", "label": "Salam penutup" },
+            { "id": "b", "label": "Kop surat (kepala surat)" },
+            { "id": "c", "label": "Tembusan" },
+            { "id": "d", "label": "Lampiran" }
+          ],
+          "correctAnswer": "b",
+          "explanation": "Kop surat berada di bagian paling atas surat resmi untuk menunjukkan identitas instansi pengirim."
+        },
+        {
+          "id": "g5-bi-3-p2",
+          "type": "multiple-choice",
+          "prompt": "Ragam bahasa yang harus digunakan dalam penulisan surat resmi adalah...",
+          "options": [
+            { "id": "a", "label": "Bahasa gaul sehari-hari" },
+            { "id": "b", "label": "Bahasa Indonesia yang baku dan sopan" },
+            { "id": "c", "label": "Singkatan bebas yang sulit dimengerti" },
+            { "id": "d", "label": "Bahasa rahasia" }
+          ],
+          "correctAnswer": "b",
+          "explanation": "Surat resmi menggunakan kalimat efektif dan kosakata baku sesuai EYD/KBBI."
+        },
+        {
+          "id": "g5-bi-3-p3",
+          "type": "true-false",
+          "prompt": "Benar atau Salah: Saat membuat ringkasan bacaan, urutan kejadian atau gagasan utama harus tetap mengikuti teks aslinya.",
+          "options": [
+            { "id": "true", "label": "Benar", "emoji": "✅" },
+            { "id": "false", "label": "Salah", "emoji": "❌" }
+          ],
+          "correctAnswer": "true",
+          "explanation": "Benar! Ringkasan memadatkan bacaan tanpa mengacak urutan gagasannya."
+        },
+        {
+          "id": "g5-bi-3-p4",
+          "type": "multiple-choice",
+          "prompt": "Kalimat penutup surat resmi yang PALING tepat dan baku adalah...",
+          "options": [
+            { "id": "a", "label": "Udah dulu ya, sampai ketemu nanti!" },
+            { "id": "b", "label": "Atas perhatian Bapak/Ibu, kami ucapkan terima kasih." },
+            { "id": "c", "label": "Makasih banyak ya udah baca." },
+            { "id": "d", "label": "Jangan lupa datang pokoknya!" }
+          ],
+          "correctAnswer": "b",
+          "explanation": "'Atas perhatian Bapak/Ibu, kami ucapkan terima kasih.' adalah bentuk penutup surat resmi yang santun dan baku."
+        },
+        {
+          "id": "g5-bi-3-p5",
+          "type": "multiple-choice",
+          "prompt": "Langkah pertama sebelum kita mulai menulis ringkasan dari sebuah artikel adalah...",
+          "options": [
+            { "id": "a", "label": "Membaca naskah asli secara utuh untuk memahami isinya" },
+            { "id": "b", "label": "Langsung menulis penutupnya" },
+            { "id": "c", "label": "Menghapus semua judul" },
+            { "id": "d", "label": "Mengubah tokoh cerita" }
+          ],
+          "correctAnswer": "a",
+          "explanation": "Membaca keseluruhan teks membantu kita menangkap gambaran umum dan ide pokok tiap paragraf."
+        }
+      ],
+      "challengeQuestions": [
+        {
+          "id": "g5-bi-3-c1",
+          "type": "multiple-choice",
+          "prompt": "Perhatikan kalimat surat ini: 'Demikian surat undangan ini kami sampaikan. Atas kehadirannya, kami haturkan banyak terima kasih.' Bagian yang kurang efektif/baku untuk diperbaiki adalah...",
+          "options": [
+            { "id": "a", "label": "'Atas kehadirannya' sebaiknya diganti 'Atas kehadiran Bapak/Ibu'" },
+            { "id": "b", "label": "'Surat undangan' dihapus" },
+            { "id": "c", "label": "'Kami sampaikan' diganti 'aku kasih tahu'" },
+            { "id": "d", "label": "Tidak ada tanda titik di akhir" }
+          ],
+          "correctAnswer": "a",
+          "explanation": "Dalam surat resmi, sapaan yang jelas seperti 'Atas kehadiran Bapak/Ibu' lebih tepat dan santun daripada '-nya'."
+        },
+        {
+          "id": "g5-bi-3-c2",
+          "type": "multiple-choice",
+          "prompt": "Jika sebuah bacaan terdiri dari 3 paragraf dengan ide pokok: (1) Pengertian daur ulang, (2) Jenis sampah yang bisa didaur ulang, (3) Manfaat daur ulang bagi bumi, maka ringkasan yang baik harus memuat...",
+          "options": [
+            { "id": "a", "label": "Ketiga ide pokok tersebut secara singkat dan runtut" },
+            { "id": "b", "label": "Hanya paragraf ke-3 saja" },
+            { "id": "c", "label": "Pendapat pribadi tentang harga plastik" },
+            { "id": "d", "label": "Judul tanpa penjelasan" }
+          ],
+          "correctAnswer": "a",
+          "explanation": "Ringkasan yang lengkap merangkum seluruh ide pokok penting dari awal hingga akhir."
+        },
+        {
+          "id": "g5-bi-3-c3",
+          "type": "true-false",
+          "prompt": "Benar atau Salah: Dalam surat undangan kegiatan sekolah, informasi hari, tanggal, waktu, dan tempat acara wajib dicantumkan dengan jelas.",
+          "options": [
+            { "id": "true", "label": "Benar", "emoji": "✅" },
+            { "id": "false", "label": "Salah", "emoji": "❌" }
+          ],
+          "correctAnswer": "true",
+          "explanation": "Benar! Tanpa waktu dan tempat yang jelas, penerima undangan tidak tahu kapan dan di mana acara berlangsung."
+        }
+      ],
+      "rewards": {
+        "xp": 75,
+        "badgeId": "g5-bi-explorer-3",
+        "badgeName": "Sekretaris Handal"
+      }
+    }
+  ]
+}

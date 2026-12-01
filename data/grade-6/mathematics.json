@@ -1,0 +1,534 @@
+{
+  "gradeId": "grade-6",
+  "subjectId": "mathematics",
+  "subjectName": "Matematika",
+  "topics": [
+    {
+      "id": "g6-math-ratios-proportions",
+      "subjectId": "mathematics",
+      "order": 1,
+      "icon": "⚖️",
+      "title": "Rasio dan Perbandingan Sederhana",
+      "englishTitle": "Ratios & Proportions",
+      "description": "Memahami rasio dua besaran, menyederhanakan perbandingan, dan menyelesaikan masalah proporsi.",
+      "estimatedMinutes": 11,
+      "learningObjectives": [
+        "Menuliskan dan menyederhanakan rasio antara dua jumlah benda.",
+        "Menghitung nilai perbandingan senilai dalam kehidupan sehari-hari."
+      ],
+      "introduction": "Jika 2 gelas sirup dicampur 6 gelas air, berapa perbandingan sirup dan air? Ayo pelajari rasio!",
+      "learningContent": [
+        {
+          "title": "Menulis dan Menyederhanakan Rasio",
+          "text": "Rasio membandingkan dua besaran dengan tanda titik dua (:). Jika ada 4 apel dan 6 jeruk, rasio apel terhadap jeruk adalah 4 : 6. Sederhanakan dengan membagi FPB-nya (2), menjadi 2 : 3!",
+          "visual": {
+            "type": "comparison-cards",
+            "cards": [
+              { "emoji": "🍎🍎🍎🍎", "label": "4 Apel" },
+              { "emoji": "🍊🍊🍊🍊🍊🍊", "label": "6 Jeruk" },
+              { "emoji": "⚖️", "label": "Rasio = 4 : 6 = 2 : 3" }
+            ],
+            "caption": "Artinya setiap 2 apel selalu berpasangan dengan 3 jeruk!"
+          },
+          "vocabulary": [
+            { "id": "Rasio", "en": "Ratio" },
+            { "id": "Perbandingan", "en": "Proportion" }
+          ],
+          "tip": "Pastikan urutan penulisan rasio sesuai dengan urutan yang ditanyakan soal!"
+        },
+        {
+          "title": "Menggunakan Rasio untuk Menghitung Jumlah",
+          "text": "Jika rasio siswa laki-laki : perempuan = 3 : 2, dan ada 15 siswa laki-laki (3 bagian = 15, berarti 1 bagian = 5), maka jumlah siswa perempuan = 2 × 5 = 10 anak!",
+          "visual": {
+            "type": "scene-card",
+            "emoji": "👦👧",
+            "title": "Rasio 3 : 2 → Jika 3 bagian = 15, maka 1 bagian = 5",
+            "subtitle": "Gunakan nilai '1 bagian' (unit rate) agar semua soal perbandingan jadi sangat mudah!"
+          },
+          "vocabulary": [
+            { "id": "Skala", "en": "Scale" },
+            { "id": "Satuan", "en": "Unit Rate" }
+          ],
+          "tip": "Cari dulu nilai untuk 1 bagian, lalu kalikan dengan bagian yang ditanyakan!"
+        }
+      ],
+      "interactiveActivity": {
+        "type": "match-pairs",
+        "title": "Sederhanakan Rasionya!",
+        "instructions": "Ketuk rasio di kiri lalu pasangkan dengan bentuk paling sederhananya di kanan!",
+        "pairs": [
+          { "left": "6 : 8", "leftEmoji": "⚖️", "right": "3 : 4", "rightEmoji": "✨" },
+          { "left": "10 : 15", "leftEmoji": "⚖️", "right": "2 : 3", "rightEmoji": "🌟" },
+          { "left": "12 : 4", "leftEmoji": "⚖️", "right": "3 : 1", "rightEmoji": "🎉" },
+          { "left": "25 : 100", "leftEmoji": "⚖️", "right": "1 : 4", "rightEmoji": "🏆" }
+        ],
+        "successMessage": "Hebat! Kamu jago menyederhanakan rasio!"
+      },
+      "practiceQuestions": [
+        {
+          "id": "g6-math-1-p1",
+          "type": "multiple-choice",
+          "prompt": "Di kelas terdapat 12 siswa gemar melukis dan 18 siswa gemar musik. Rasio paling sederhana siswa gemar melukis terhadap musik adalah...",
+          "options": [
+            { "id": "a", "label": "2 : 3" },
+            { "id": "b", "label": "3 : 2" },
+            { "id": "c", "label": "4 : 6" },
+            { "id": "d", "label": "6 : 9" }
+          ],
+          "correctAnswer": "a",
+          "explanation": "Bagi 12 dan 18 dengan FPB-nya (6): 12÷6 = 2 dan 18÷6 = 3, sehingga rasionya 2 : 3."
+        },
+        {
+          "id": "g6-math-1-p2",
+          "type": "multiple-choice",
+          "prompt": "Resep minuman mencampur 1 gelas sirup dengan 4 gelas air. Jika memakai 3 gelas sirup, berapa gelas air yang dibutuhkan?",
+          "options": [
+            { "id": "a", "label": "7 gelas" },
+            { "id": "b", "label": "12 gelas" },
+            { "id": "c", "label": "9 gelas" },
+            { "id": "d", "label": "16 gelas" }
+          ],
+          "correctAnswer": "b",
+          "explanation": "Rasio 1 : 4 dikalikan 3 menjadi 3 : 12. Jadi butuh 12 gelas air."
+        },
+        {
+          "id": "g6-math-1-p3",
+          "type": "true-false",
+          "prompt": "Benar atau Salah: Rasio 5 : 10 senilai dengan rasio 1 : 2.",
+          "options": [
+            { "id": "true", "label": "Benar", "emoji": "✅" },
+            { "id": "false", "label": "Salah", "emoji": "❌" }
+          ],
+          "correctAnswer": "true",
+          "explanation": "Benar! Kedua bilangan pada 5 : 10 jika dibagi 5 menjadi 1 : 2."
+        },
+        {
+          "id": "g6-math-1-p4",
+          "type": "multiple-choice",
+          "prompt": "Harga 3 buku tulis adalah Rp15.000. Berapakah harga 5 buku tulis yang sama?",
+          "options": [
+            { "id": "a", "label": "Rp20.000" },
+            { "id": "b", "label": "Rp25.000" },
+            { "id": "c", "label": "Rp30.000" },
+            { "id": "d", "label": "Rp18.000" }
+          ],
+          "correctAnswer": "b",
+          "explanation": "Harga 1 buku = 15.000 ÷ 3 = Rp5.000. Jadi harga 5 buku = 5 × 5.000 = Rp25.000."
+        },
+        {
+          "id": "g6-math-1-p5",
+          "type": "image-based",
+          "prompt": "Perhatikan kartu buah: ada 6 pisang dan 3 apel. Rasio BANYAK PISANG terhadap SELURUH BUAH adalah...",
+          "visual": {
+            "type": "comparison-cards",
+            "cards": [
+              { "emoji": "🍌", "label": "6 Pisang" },
+              { "emoji": "🍎", "label": "3 Apel" }
+            ]
+          },
+          "options": [
+            { "id": "a", "label": "2 : 1" },
+            { "id": "b", "label": "2 : 3" },
+            { "id": "c", "label": "1 : 3" },
+            { "id": "d", "label": "3 : 2" }
+          ],
+          "correctAnswer": "b",
+          "explanation": "Total seluruh buah = 6 + 3 = 9. Rasio pisang : total = 6 : 9 = 2 : 3."
+        }
+      ],
+      "challengeQuestions": [
+        {
+          "id": "g6-math-1-c1",
+          "type": "multiple-choice",
+          "prompt": "Perbandingan uang Andi dan Budi adalah 3 : 5. Jika jumlah uang mereka berdua Rp40.000, berapakah uang Budi?",
+          "options": [
+            { "id": "a", "label": "Rp15.000" },
+            { "id": "b", "label": "Rp24.000" },
+            { "id": "c", "label": "Rp25.000" },
+            { "id": "d", "label": "Rp30.000" }
+          ],
+          "correctAnswer": "c",
+          "explanation": "Total bagian = 3 + 5 = 8 bagian = Rp40.000, maka 1 bagian = Rp5.000. Uang Budi = 5 × Rp5.000 = Rp25.000."
+        },
+        {
+          "id": "g6-math-1-c2",
+          "type": "multiple-choice",
+          "prompt": "Pada peta berskala 1 : 100.000, jarak dua kota pada peta adalah 4 cm. Berapa km jarak sebenarnya?",
+          "options": [
+            { "id": "a", "label": "4 km" },
+            { "id": "b", "label": "40 km" },
+            { "id": "c", "label": "0,4 km" },
+            { "id": "d", "label": "400 km" }
+          ],
+          "correctAnswer": "a",
+          "explanation": "Jarak sebenarnya = 4 × 100.000 cm = 400.000 cm. Karena 1 km = 100.000 cm, maka jaraknya 4 km."
+        },
+        {
+          "id": "g6-math-1-c3",
+          "type": "true-false",
+          "prompt": "Benar atau Salah: Semakin banyak pekerja membangun pagar (pada kecepatan kerja sama), waktu selesainya justru semakin singkat (perbandingan berbalik nilai).",
+          "options": [
+            { "id": "true", "label": "Benar", "emoji": "✅" },
+            { "id": "false", "label": "Salah", "emoji": "❌" }
+          ],
+          "correctAnswer": "true",
+          "explanation": "Benar! Ketika jumlah pekerja bertambah, pekerjaan selesai lebih cepat."
+        }
+      ],
+      "rewards": {
+        "xp": 85,
+        "badgeId": "g6-math-explorer-1",
+        "badgeName": "Ahli Rasio"
+      }
+    },
+    {
+      "id": "g6-math-circles",
+      "subjectId": "mathematics",
+      "order": 2,
+      "icon": "⭕",
+      "title": "Lingkaran: Keliling dan Luas",
+      "englishTitle": "Circles: Circumference & Area",
+      "description": "Mengenal jari-jari, diameter, konstanta pi (π), serta menghitung keliling dan luas lingkaran.",
+      "estimatedMinutes": 11,
+      "learningObjectives": [
+        "Membedakan jari-jari (r) dan diameter (d = 2r) pada lingkaran.",
+        "Menghitung keliling dan luas lingkaran dengan π = 22/7 atau 3,14."
+      ],
+      "introduction": "Berapa jauh sepeda melaju dalam satu putaran roda? Yuk pecahkan dengan rumus keliling dan luas lingkaran!",
+      "learningContent": [
+        {
+          "title": "Unsur Penting Lingkaran: r, d, dan π",
+          "text": "Jari-jari (r) adalah jarak dari titik pusat ke tepi lingkaran. Diameter (d) adalah garis lurus melewati pusat dari tepi ke tepi (d = 2 × r). Konstanta π (pi) bernilai 22/7 (untuk r kelipatan 7) atau 3,14!",
+          "visual": {
+            "type": "shapes-svg",
+            "shapes": [
+              { "shape": "circle", "label": "d = 2 × r | π ≈ 22/7 atau 3,14" }
+            ],
+            "caption": "Gunakan π = 22/7 jika jari-jari atau diameter adalah kelipatan 7 (7, 14, 21, 28)!"
+          },
+          "vocabulary": [
+            { "id": "Jari-jari", "en": "Radius" },
+            { "id": "Diameter", "en": "Diameter" }
+          ],
+          "tip": "Jika diketahui diameter 14 cm, maka jari-jarinya setengahnya, yaitu 7 cm!"
+        },
+        {
+          "title": "Rumus Keliling dan Luas Lingkaran",
+          "text": "Keliling lingkaran: K = π × d (atau 2 × π × r). Luas lingkaran: L = π × r × r (π × r²)!",
+          "visual": {
+            "type": "scene-card",
+            "emoji": "⭕📐",
+            "title": "r = 7 cm → K = 2 × (22/7) × 7 = 44 cm",
+            "subtitle": "Luasnya = (22/7) × 7 × 7 = 154 cm²!"
+          },
+          "vocabulary": [
+            { "id": "Keliling", "en": "Circumference" },
+            { "id": "Luas", "en": "Area" }
+          ],
+          "tip": "Hati-hati: Keliling memakai d (atau 2r), sedangkan Luas memakai r × r!"
+        }
+      ],
+      "interactiveActivity": {
+        "type": "match-pairs",
+        "title": "Cocokkan Ukuran Lingkaran!",
+        "instructions": "Ketuk informasi lingkaran di kiri dan pasangkan dengan hasil tepatnya di kanan (gunakan π = 22/7 atau 3,14)!",
+        "pairs": [
+          { "left": "Jari-jari r = 7 cm", "leftEmoji": "📏", "right": "Diameter = 14 cm", "rightEmoji": "⭕" },
+          { "left": "Keliling, d = 7 cm", "leftEmoji": "🛞", "right": "22 cm", "rightEmoji": "✨" },
+          { "left": "Luas, r = 7 cm", "leftEmoji": "🎯", "right": "154 cm²", "rightEmoji": "🌟" },
+          { "left": "Keliling, d = 10 cm", "leftEmoji": "🪙", "right": "31,4 cm", "rightEmoji": "🏆" }
+        ],
+        "successMessage": "Keren! Kamu lancar menggunakan π = 22/7 dan 3,14!"
+      },
+      "practiceQuestions": [
+        {
+          "id": "g6-math-2-p1",
+          "type": "multiple-choice",
+          "prompt": "Sebuah jam dinding berbentuk lingkaran memiliki diameter 28 cm. Berapakah panjang jari-jarinya?",
+          "options": [
+            { "id": "a", "label": "7 cm" },
+            { "id": "b", "label": "14 cm" },
+            { "id": "c", "label": "56 cm" },
+            { "id": "d", "label": "21 cm" }
+          ],
+          "correctAnswer": "b",
+          "explanation": "Jari-jari (r) = diameter ÷ 2 = 28 ÷ 2 = 14 cm."
+        },
+        {
+          "id": "g6-math-2-p2",
+          "type": "multiple-choice",
+          "prompt": "Hitunglah keliling lingkaran yang memiliki diameter 14 cm (gunakan π = 22/7)!",
+          "options": [
+            { "id": "a", "label": "22 cm" },
+            { "id": "b", "label": "44 cm" },
+            { "id": "c", "label": "88 cm" },
+            { "id": "d", "label": "154 cm" }
+          ],
+          "correctAnswer": "b",
+          "explanation": "Keliling = π × d = (22/7) × 14 = 22 × 2 = 44 cm."
+        },
+        {
+          "id": "g6-math-2-p3",
+          "type": "true-false",
+          "prompt": "Benar atau Salah: Diameter selalu dua kali lebih panjang daripada jari-jari lingkaran.",
+          "options": [
+            { "id": "true", "label": "Benar", "emoji": "✅" },
+            { "id": "false", "label": "Salah", "emoji": "❌" }
+          ],
+          "correctAnswer": "true",
+          "explanation": "Benar! d = 2 × r."
+        },
+        {
+          "id": "g6-math-2-p4",
+          "type": "multiple-choice",
+          "prompt": "Berapakah luas lingkaran dengan jari-jari 10 cm (gunakan π = 3,14)?",
+          "options": [
+            { "id": "a", "label": "31,4 cm²" },
+            { "id": "b", "label": "62,8 cm²" },
+            { "id": "c", "label": "314 cm²" },
+            { "id": "d", "label": "100 cm²" }
+          ],
+          "correctAnswer": "c",
+          "explanation": "Luas = π × r × r = 3,14 × 10 × 10 = 314 cm²."
+        },
+        {
+          "id": "g6-math-2-p5",
+          "type": "multiple-choice",
+          "prompt": "Nilai π yang paling praktis digunakan jika jari-jari lingkaran adalah 21 cm adalah...",
+          "options": [
+            { "id": "a", "label": "22/7" },
+            { "id": "b", "label": "1/2" },
+            { "id": "c", "label": "10" },
+            { "id": "d", "label": "7/22" }
+          ],
+          "correctAnswer": "a",
+          "explanation": "Karena 21 habis dibagi 7 (kelipatan 7), π = 22/7 membuat perhitungan cepat tanpa koma."
+        }
+      ],
+      "challengeQuestions": [
+        {
+          "id": "g6-math-2-c1",
+          "type": "multiple-choice",
+          "prompt": "Sebuah taman berbentuk setengah lingkaran memiliki diameter 14 m. Berapakah luas taman tersebut? (π = 22/7)",
+          "options": [
+            { "id": "a", "label": "77 m²" },
+            { "id": "b", "label": "154 m²" },
+            { "id": "c", "label": "308 m²" },
+            { "id": "d", "label": "44 m²" }
+          ],
+          "correctAnswer": "a",
+          "explanation": "r = 14 ÷ 2 = 7 m. Luas lingkaran penuh = (22/7) × 7 × 7 = 154 m². Setengahnya = 154 ÷ 2 = 77 m²."
+        },
+        {
+          "id": "g6-math-2-c2",
+          "type": "multiple-choice",
+          "prompt": "Keliling sebuah tutup toples bundar adalah 62,8 cm (π = 3,14). Berapakah panjang diameternya?",
+          "options": [
+            { "id": "a", "label": "10 cm" },
+            { "id": "b", "label": "20 cm" },
+            { "id": "c", "label": "30 cm" },
+            { "id": "d", "label": "40 cm" }
+          ],
+          "correctAnswer": "b",
+          "explanation": "Diameter = Keliling ÷ π = 62,8 ÷ 3,14 = 20 cm."
+        },
+        {
+          "id": "g6-math-2-c3",
+          "type": "true-false",
+          "prompt": "Benar atau Salah: Sebuah roda sepeda berjari-jari 35 cm (keliling 220 cm) jika berputar 10 kali akan menempuh jarak 22 meter.",
+          "options": [
+            { "id": "true", "label": "Benar", "emoji": "✅" },
+            { "id": "false", "label": "Salah", "emoji": "❌" }
+          ],
+          "correctAnswer": "true",
+          "explanation": "Benar! 10 × 220 cm = 2.200 cm = 22 meter."
+        }
+      ],
+      "rewards": {
+        "xp": 85,
+        "badgeId": "g6-math-explorer-2",
+        "badgeName": "Penakluk Lingkaran"
+      }
+    },
+    {
+      "id": "g6-math-data-statistics",
+      "subjectId": "mathematics",
+      "order": 3,
+      "icon": "📊",
+      "title": "Pengolahan Data: Mean, Median, dan Modus",
+      "englishTitle": "Statistics: Mean, Median & Mode",
+      "description": "Menghitung rata-rata (mean), nilai tengah (median), dan nilai paling sering muncul (modus) dari sekumpulan data.",
+      "estimatedMinutes": 10,
+      "learningObjectives": [
+        "Menghitung mean (rata-rata) dengan membagi jumlah data dengan banyaknya data.",
+        "Menentukan median (nilai tengah setelah diurutkan) dan modus."
+      ],
+      "introduction": "Bagaimana cara menentukan nilai rata-rata ulangan kelas atau ukuran sepatu paling laris? Ayo pelajari statistika dasar!",
+      "learningContent": [
+        {
+          "title": "Mengenal Mean, Median, dan Modus",
+          "text": "Mean (rata-rata) = Jumlah semua nilai ÷ Banyak data. Median = Nilai yang berada tepat di tengah setelah data diurutkan dari terkecil! Modus = Data yang paling sering muncul.",
+          "visual": {
+            "type": "comparison-cards",
+            "cards": [
+              { "emoji": "➗", "label": "Mean = Rata-rata", "english": "Average" },
+              { "emoji": "🎯", "label": "Median = Nilai Tengah", "english": "Middle Value" },
+              { "emoji": "🔥", "label": "Modus = Paling Sering", "english": "Most Frequent" }
+            ],
+            "caption": "Selalu urutkan data dari terkecil ke terbesar sebelum mencari Median!"
+          },
+          "vocabulary": [
+            { "id": "Rata-rata", "en": "Mean" },
+            { "id": "Modus", "en": "Mode" }
+          ],
+          "tip": "Modus mudah diingat: MOdus = paling sering Muncul!"
+        },
+        {
+          "title": "Contoh Menghitung Data Nilai",
+          "text": "Data nilai: 7, 8, 8, 9, 8. Jumlahnya = 40, banyak data = 5 → Mean = 40 ÷ 5 = 8. Urutannya: 7, 8, 8, 8, 9 → nilai tengah (Median) = 8. Angka yang paling banyak muncul (Modus) = 8!",
+          "visual": {
+            "type": "scene-card",
+            "emoji": "📊✨",
+            "title": "Data: 7, 8, 8, 8, 9 → Mean = 8 | Median = 8 | Modus = 8",
+            "subtitle": "Jika banyak data genap, median adalah rata-rata dua nilai di tengah!"
+          },
+          "vocabulary": [
+            { "id": "Nilai Tengah", "en": "Median" },
+            { "id": "Data", "en": "Data" }
+          ],
+          "tip": "Jika data berjumlah genap (misal 6 data), ambil data ke-3 dan ke-4, jumlahkan, lalu bagi 2 untuk Median!"
+        }
+      ],
+      "interactiveActivity": {
+        "type": "match-pairs",
+        "title": "Cocokkan Istilah Statistika!",
+        "instructions": "Ketuk istilah di kiri, lalu pasangkan dengan artinya di kanan!",
+        "pairs": [
+          { "left": "Mean", "leftEmoji": "➗", "right": "Jumlah data dibagi banyak data", "rightEmoji": "📊" },
+          { "left": "Median", "leftEmoji": "🎯", "right": "Nilai tengah setelah diurutkan", "rightEmoji": "📏" },
+          { "left": "Modus", "leftEmoji": "🔥", "right": "Nilai yang paling sering muncul", "rightEmoji": "⭐" },
+          { "left": "Jangkauan", "leftEmoji": "↔️", "right": "Nilai terbesar dikurangi terkecil", "rightEmoji": "🏆" }
+        ],
+        "successMessage": "Mantap! Kamu paham arti Mean, Median, Modus, dan Jangkauan!"
+      },
+      "practiceQuestions": [
+        {
+          "id": "g6-math-3-p1",
+          "type": "multiple-choice",
+          "prompt": "Diketahui data umur siswa (tahun): 11, 12, 11, 13, 11, 12. Berapakah MODUS data tersebut?",
+          "options": [
+            { "id": "a", "label": "11" },
+            { "id": "b", "label": "12" },
+            { "id": "c", "label": "13" },
+            { "id": "d", "label": "11,5" }
+          ],
+          "correctAnswer": "a",
+          "explanation": "Angka 11 muncul 3 kali (paling sering dibanding 12 yang 2 kali dan 13 yang 1 kali)."
+        },
+        {
+          "id": "g6-math-3-p2",
+          "type": "multiple-choice",
+          "prompt": "Nilai ulangan Budi adalah: 80, 90, 70, 80. Berapakah nilai RATA-RATA (mean) Budi?",
+          "options": [
+            { "id": "a", "label": "75" },
+            { "id": "b", "label": "80" },
+            { "id": "c", "label": "85" },
+            { "id": "d", "label": "90" }
+          ],
+          "correctAnswer": "b",
+          "explanation": "Jumlah = 80 + 90 + 70 + 80 = 320. Rata-rata = 320 ÷ 4 = 80."
+        },
+        {
+          "id": "g6-math-3-p3",
+          "type": "true-false",
+          "prompt": "Benar atau Salah: Sebelum menentukan median, data harus diurutkan terlebih dahulu dari yang terkecil hingga terbesar.",
+          "options": [
+            { "id": "true", "label": "Benar", "emoji": "✅" },
+            { "id": "false", "label": "Salah", "emoji": "❌" }
+          ],
+          "correctAnswer": "true",
+          "explanation": "Benar! Mengurutkan data wajib dilakukan agar nilai tengah (median) tepat."
+        },
+        {
+          "id": "g6-math-3-p4",
+          "type": "multiple-choice",
+          "prompt": "Tentukan MEDIAN dari data yang sudah terurut ini: 5, 6, 7, 9, 10!",
+          "options": [
+            { "id": "a", "label": "6" },
+            { "id": "b", "label": "7" },
+            { "id": "c", "label": "9" },
+            { "id": "d", "label": "7,4" }
+          ],
+          "correctAnswer": "b",
+          "explanation": "Ada 5 data yang sudah urut; nilai yang berada tepat di posisi ke-3 (tengah) adalah 7."
+        },
+        {
+          "id": "g6-math-3-p5",
+          "type": "image-based",
+          "prompt": "Data penjualan es krim: Senin 10, Selasa 15, Rabu 20, Kamis 15. Hari apakah penjualan TERTINGGI?",
+          "visual": {
+            "type": "comparison-cards",
+            "cards": [
+              { "emoji": "🍦", "label": "Senin: 10" },
+              { "emoji": "🍦", "label": "Selasa: 15" },
+              { "emoji": "🍦", "label": "Rabu: 20" },
+              { "emoji": "🍦", "label": "Kamis: 15" }
+            ]
+          },
+          "options": [
+            { "id": "a", "label": "Senin" },
+            { "id": "b", "label": "Selasa" },
+            { "id": "c", "label": "Rabu" },
+            { "id": "d", "label": "Kamis" }
+          ],
+          "correctAnswer": "c",
+          "explanation": "Pada hari Rabu terjual 20 es krim, terbanyak dibanding hari lainnya."
+        }
+      ],
+      "challengeQuestions": [
+        {
+          "id": "g6-math-3-c1",
+          "type": "multiple-choice",
+          "prompt": "Rata-rata nilai 4 siswa adalah 80. Jika nilai 1 siswa baru sebesar 100 digabungkan, berapakah rata-rata nilai 5 siswa sekarang?",
+          "options": [
+            { "id": "a", "label": "82" },
+            { "id": "b", "label": "84" },
+            { "id": "c", "label": "85" },
+            { "id": "d", "label": "90" }
+          ],
+          "correctAnswer": "b",
+          "explanation": "Total nilai 4 siswa = 4 × 80 = 320. Ditambah 100 menjadi 420. Rata-rata 5 siswa = 420 ÷ 5 = 84."
+        },
+        {
+          "id": "g6-math-3-c2",
+          "type": "multiple-choice",
+          "prompt": "Tentukan MEDIAN dari data berikut: 8, 4, 10, 6, 12, 8!",
+          "options": [
+            { "id": "a", "label": "7" },
+            { "id": "b", "label": "8" },
+            { "id": "c", "label": "9" },
+            { "id": "d", "label": "6" }
+          ],
+          "correctAnswer": "b",
+          "explanation": "Urutkan dulu: 4, 6, 8, 8, 10, 12. Ada 6 data, jadi ambil tengah ke-3 (8) dan ke-4 (8): (8 + 8) ÷ 2 = 8."
+        },
+        {
+          "id": "g6-math-3-c3",
+          "type": "true-false",
+          "prompt": "Benar atau Salah: Dalam sekumpulan data, jika semua nilai muncul tepat satu kali saja, maka data tersebut tidak memiliki satu modus dominan.",
+          "options": [
+            { "id": "true", "label": "Benar", "emoji": "✅" },
+            { "id": "false", "label": "Salah", "emoji": "❌" }
+          ],
+          "correctAnswer": "true",
+          "explanation": "Benar! Jika frekuensinya sama rata (semua muncul sekali), tidak ada nilai yang lebih sering muncul dari yang lain."
+        }
+      ],
+      "rewards": {
+        "xp": 85,
+        "badgeId": "g6-math-explorer-3",
+        "badgeName": "Analis Data"
+      }
+    }
+  ]
+}

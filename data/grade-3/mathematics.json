@@ -1,0 +1,539 @@
+{
+  "gradeId": "grade-3",
+  "subjectId": "mathematics",
+  "subjectName": "Matematika",
+  "topics": [
+    {
+      "id": "g3-math-thousands",
+      "subjectId": "mathematics",
+      "order": 1,
+      "icon": "🧮",
+      "title": "Bilangan Ribuan dan Operasi Hitung",
+      "englishTitle": "Thousands & Operations",
+      "description": "Membaca dan menulis bilangan sampai 10.000 serta penjumlahan dan pengurangan bersusun.",
+      "estimatedMinutes": 10,
+      "learningObjectives": [
+        "Menentukan nilai tempat ribuan, ratusan, puluhan, dan satuan.",
+        "Menghitung penjumlahan dan pengurangan bilangan ratusan hingga ribuan."
+      ],
+      "introduction": "Mari naik tingkat ke bilangan ribuan! Kiko akan membantumu menghitung ribuan dengan mudah.",
+      "learningContent": [
+        {
+          "title": "Nilai Tempat Empat Angka (Ribuan)",
+          "text": "Bilangan 3.452 memiliki 4 nilai tempat: 3 ribuan (3.000), 4 ratusan (400), 5 puluhan (50), dan 2 satuan (2).",
+          "visual": {
+            "type": "comparison-cards",
+            "cards": [
+              { "emoji": "🟪", "label": "3 Ribuan (3.000)", "english": "Thousands" },
+              { "emoji": "🟦", "label": "4 Ratusan (400)", "english": "Hundreds" },
+              { "emoji": "🟩", "label": "5 Puluhan (50)", "english": "Tens" },
+              { "emoji": "🟧", "label": "2 Satuan (2)", "english": "Ones" }
+            ],
+            "caption": "3.452 dibaca: tiga ribu empat ratus lima puluh dua."
+          },
+          "vocabulary": [
+            { "id": "Ribuan", "en": "Thousands" },
+            { "id": "Penjumlahan Bersusun", "en": "Column Addition" }
+          ],
+          "tip": "Gunakan tanda titik (.) untuk memisahkan angka ribuan agar mudah dibaca, seperti 2.500!"
+        },
+        {
+          "title": "Penjumlahan dan Pengurangan Bersusun",
+          "text": "Saat menjumlahkan atau mengurangkan bilangan besar secara bersusun, sejajarkan satuan dengan satuan, puluhan dengan puluhan, dan hitung mulai dari sebelah kanan (satuan)!",
+          "visual": {
+            "type": "scene-card",
+            "emoji": "📝✨",
+            "title": "1.250 + 1.120 = 2.370",
+            "subtitle": "Satuan: 0+0=0 | Puluhan: 5+2=7 | Ratusan: 2+1=3 | Ribuan: 1+1=2"
+          },
+          "vocabulary": [
+            { "id": "Selisih", "en": "Difference" },
+            { "id": "Jumlah", "en": "Sum" }
+          ],
+          "tip": "Selalu mulai menghitung dari kolom satuan paling kanan!"
+        }
+      ],
+      "interactiveActivity": {
+        "type": "match-pairs",
+        "title": "Pasangkan Bilangan Ribuan & Bacaannya!",
+        "instructions": "Ketuk bilangan di kiri lalu cocokkan dengan cara membacanya di kanan!",
+        "pairs": [
+          { "left": "2.400", "leftEmoji": "🔢", "right": "Dua ribu empat ratus", "rightEmoji": "📖" },
+          { "left": "5.030", "leftEmoji": "🔢", "right": "Lima ribu tiga puluh", "rightEmoji": "✨" },
+          { "left": "1.200 + 800", "leftEmoji": "➕", "right": "2.000", "rightEmoji": "🎯" },
+          { "left": "3.500 − 1.200", "leftEmoji": "➖", "right": "2.300", "rightEmoji": "🏆" }
+        ],
+        "successMessage": "Luar biasa! Kamu mahir membaca dan menghitung bilangan ribuan!"
+      },
+      "practiceQuestions": [
+        {
+          "id": "g3-math-1-p1",
+          "type": "multiple-choice",
+          "prompt": "Pada bilangan 6.841, angka 6 menempati nilai tempat...",
+          "options": [
+            { "id": "a", "label": "Ratusan" },
+            { "id": "b", "label": "Ribuan" },
+            { "id": "c", "label": "Puluhan" },
+            { "id": "d", "label": "Satuan" }
+          ],
+          "correctAnswer": "b",
+          "explanation": "Angka paling kiri pada bilangan 4 digit (6.841) adalah ribuan, bernilai 6.000."
+        },
+        {
+          "id": "g3-math-1-p2",
+          "type": "multiple-choice",
+          "prompt": "Hasil dari 1.350 + 2.420 adalah...",
+          "options": [
+            { "id": "a", "label": "3.670" },
+            { "id": "b", "label": "3.770" },
+            { "id": "c", "label": "3.750" },
+            { "id": "d", "label": "4.770" }
+          ],
+          "correctAnswer": "b",
+          "explanation": "1.000+2.000=3.000, 300+400=700, 50+20=70. Jadi hasilnya 3.770."
+        },
+        {
+          "id": "g3-math-1-p3",
+          "type": "true-false",
+          "prompt": "Benar atau Salah: Bilangan 4.009 dibaca empat ribu sembilan.",
+          "options": [
+            { "id": "true", "label": "Benar", "emoji": "✅" },
+            { "id": "false", "label": "Salah", "emoji": "❌" }
+          ],
+          "correctAnswer": "true",
+          "explanation": "Benar! Ratusan dan puluhannya 0, sehingga dibaca empat ribu sembilan."
+        },
+        {
+          "id": "g3-math-1-p4",
+          "type": "multiple-choice",
+          "prompt": "Pak Tono memanen 2.600 mangga. Sebanyak 1.150 mangga sudah terjual. Berapa sisa mangga Pak Tono?",
+          "options": [
+            { "id": "a", "label": "1.450 mangga" },
+            { "id": "b", "label": "1.550 mangga" },
+            { "id": "c", "label": "1.350 mangga" },
+            { "id": "d", "label": "3.750 mangga" }
+          ],
+          "correctAnswer": "a",
+          "explanation": "2.600 − 1.150 = 1.450 mangga."
+        },
+        {
+          "id": "g3-math-1-p5",
+          "type": "image-based",
+          "prompt": "Perhatikan kartu jarak tempuh berikut. Kota manakah yang jaraknya paling jauh?",
+          "visual": {
+            "type": "comparison-cards",
+            "cards": [
+              { "emoji": "🏙️", "label": "Kota A: 4.120 m" },
+              { "emoji": "⛰️", "label": "Kota B: 4.210 m" },
+              { "emoji": "🏖️", "label": "Kota C: 3.980 m" }
+            ]
+          },
+          "options": [
+            { "id": "a", "label": "Kota A" },
+            { "id": "b", "label": "Kota B" },
+            { "id": "c", "label": "Kota C" },
+            { "id": "d", "label": "Semua sama" }
+          ],
+          "correctAnswer": "b",
+          "explanation": "4.210 m lebih besar dari 4.120 m (ratusannya 2 > 1) dan lebih besar dari 3.980 m."
+        }
+      ],
+      "challengeQuestions": [
+        {
+          "id": "g3-math-1-c1",
+          "type": "multiple-choice",
+          "prompt": "Perpustakaan sekolah memiliki 1.450 buku cerita dan 1.280 buku pelajaran. Berapa jumlah seluruh buku?",
+          "options": [
+            { "id": "a", "label": "2.630 buku" },
+            { "id": "b", "label": "2.730 buku" },
+            { "id": "c", "label": "2.830 buku" },
+            { "id": "d", "label": "1.730 buku" }
+          ],
+          "correctAnswer": "b",
+          "explanation": "1.450 + 1.280 = 2.730 (50 + 80 = 130, simpan 1 ratusan)."
+        },
+        {
+          "id": "g3-math-1-c2",
+          "type": "multiple-choice",
+          "prompt": "Selisih nilai angka 5 pada bilangan 5.350 adalah...",
+          "options": [
+            { "id": "a", "label": "4.950" },
+            { "id": "b", "label": "5.050" },
+            { "id": "c", "label": "4.500" },
+            { "id": "d", "label": "0" }
+          ],
+          "correctAnswer": "a",
+          "explanation": "Angka 5 pertama bernilai 5.000 dan angka 5 kedua bernilai 50. Selisihnya = 5.000 − 50 = 4.950."
+        },
+        {
+          "id": "g3-math-1-c3",
+          "type": "true-false",
+          "prompt": "Benar atau Salah: 3.000 − 450 = 2.550.",
+          "options": [
+            { "id": "true", "label": "Benar", "emoji": "✅" },
+            { "id": "false", "label": "Salah", "emoji": "❌" }
+          ],
+          "correctAnswer": "true",
+          "explanation": "Benar! Karena 2.550 + 450 = 3.000."
+        }
+      ],
+      "rewards": {
+        "xp": 70,
+        "badgeId": "g3-math-explorer-1",
+        "badgeName": "Penakluk Ribuan"
+      }
+    },
+    {
+      "id": "g3-math-fractions",
+      "subjectId": "mathematics",
+      "order": 2,
+      "icon": "🍕",
+      "title": "Mengenal Pecahan Sederhana",
+      "englishTitle": "Simple Fractions",
+      "description": "Memahami pecahan sebagai bagian dari keseluruhan serta membandingkan pecahan berpenyebut sama.",
+      "estimatedMinutes": 10,
+      "learningObjectives": [
+        "Membaca dan menuliskan pecahan sederhana seperti 1/2, 1/3, dan 1/4.",
+        "Membandingkan dua pecahan dengan penyebut atau pembilang sederhana."
+      ],
+      "introduction": "Satu kue dibagi menjadi 4 potong yang sama besar—berapa bagian yang kamu dapat? Ayo pelajari pecahan!",
+      "learningContent": [
+        {
+          "title": "Apa Itu Pembilang dan Penyebut?",
+          "text": "Jika satu kue dipotong menjadi 4 bagian sama besar dan kamu mengambil 1 potong, bagianmu ditulis 1/4. Angka atas (1) disebut pembilang, angka bawah (4) disebut penyebut!",
+          "visual": {
+            "type": "comparison-cards",
+            "cards": [
+              { "emoji": "🌗", "label": "1/2 (Setengah)", "english": "One Half" },
+              { "emoji": "🍰", "label": "1/3 (Sepertiga)", "english": "One Third" },
+              { "emoji": "🍕", "label": "1/4 (Seperempat)", "english": "One Fourth" }
+            ],
+            "caption": "Semua potongan dalam pecahan harus sama besar!"
+          },
+          "vocabulary": [
+            { "id": "Pecahan", "en": "Fraction" },
+            { "id": "Pembilang", "en": "Numerator" },
+            { "id": "Penyebut", "en": "Denominator" }
+          ],
+          "tip": "Penyebut (bawah) adalah jumlah total potongan yang sama besar."
+        },
+        {
+          "title": "Membandingkan Pecahan Sederhana",
+          "text": "Jika penyebutnya sama (misal 2/5 dan 4/5), pecahan dengan pembilang lebih besar adalah yang lebih besar. Jika pembilangnya sama (1/2 dan 1/4), potongan yang dibagi lebih sedikit (1/2) ukurannya lebih besar!",
+          "visual": {
+            "type": "scene-card",
+            "emoji": "🍕⚖️",
+            "title": "1/2 lebih besar dari 1/4",
+            "subtitle": "Membagi kue untuk 2 orang menghasilkan potongan lebih besar daripada dibagi untuk 4 orang!"
+          },
+          "vocabulary": [
+            { "id": "Setengah", "en": "Half" },
+            { "id": "Seperempat", "en": "Quarter" }
+          ],
+          "tip": "Bayangkan membagi sebatang cokelat: makin banyak yang dibagi, makin kecil tiap potongannya!"
+        }
+      ],
+      "interactiveActivity": {
+        "type": "match-pairs",
+        "title": "Cocokkan Cerita Pecahan!",
+        "instructions": "Pasangkan cerita pembagian di kiri dengan lambang pecahannya di kanan!",
+        "pairs": [
+          { "left": "1 dari 2 bagian sama besar", "leftEmoji": "🌗", "right": "1/2", "rightEmoji": "✨" },
+          { "left": "1 dari 4 bagian sama besar", "leftEmoji": "🍕", "right": "1/4", "rightEmoji": "🌟" },
+          { "left": "2 dari 5 bagian sama besar", "leftEmoji": "🍫", "right": "2/5", "rightEmoji": "🎉" },
+          { "left": "3 dari 4 bagian sama besar", "leftEmoji": "🥧", "right": "3/4", "rightEmoji": "🏆" }
+        ],
+        "successMessage": "Mantap! Kamu memahami arti pembilang dan penyebut dengan tepat!"
+      },
+      "practiceQuestions": [
+        {
+          "id": "g3-math-2-p1",
+          "type": "multiple-choice",
+          "prompt": "Pada pecahan 3/8, angka 8 disebut...",
+          "options": [
+            { "id": "a", "label": "Pembilang" },
+            { "id": "b", "label": "Penyebut" },
+            { "id": "c", "label": "Satuan" },
+            { "id": "d", "label": "Ribuan" }
+          ],
+          "correctAnswer": "b",
+          "explanation": "Angka di bagian bawah pecahan (8) disebut penyebut."
+        },
+        {
+          "id": "g3-math-2-p2",
+          "type": "multiple-choice",
+          "prompt": "Sebuah melon dipotong menjadi 6 bagian sama besar. Beni makan 2 potong. Bagian yang dimakan Beni adalah...",
+          "options": [
+            { "id": "a", "label": "2/6" },
+            { "id": "b", "label": "6/2" },
+            { "id": "c", "label": "1/6" },
+            { "id": "d", "label": "4/6" }
+          ],
+          "correctAnswer": "a",
+          "explanation": "2 potong dari total 6 potong sama besar ditulis sebagai pecahan 2/6."
+        },
+        {
+          "id": "g3-math-2-p3",
+          "type": "true-false",
+          "prompt": "Benar atau Salah: Pecahan 3/5 lebih besar daripada 2/5.",
+          "options": [
+            { "id": "true", "label": "Benar", "emoji": "✅" },
+            { "id": "false", "label": "Salah", "emoji": "❌" }
+          ],
+          "correctAnswer": "true",
+          "explanation": "Benar! Penyebutnya sama (5), dan 3 lebih besar daripada 2."
+        },
+        {
+          "id": "g3-math-2-p4",
+          "type": "image-based",
+          "prompt": "Ibu membagi satu piza menjadi 4 potong sama besar, lalu 1 potong diambil ayah. Sisa piza di piring adalah...",
+          "visual": {
+            "type": "scene-card",
+            "emoji": "🍕",
+            "title": "4 potong dikurangi 1 potong"
+          },
+          "options": [
+            { "id": "a", "label": "1/4" },
+            { "id": "b", "label": "2/4" },
+            { "id": "c", "label": "3/4" },
+            { "id": "d", "label": "4/4" }
+          ],
+          "correctAnswer": "c",
+          "explanation": "Dari 4 potong diambil 1 potong, tersisa 3 potong dari 4, yaitu 3/4."
+        },
+        {
+          "id": "g3-math-2-p5",
+          "type": "multiple-choice",
+          "prompt": "Manakah pecahan yang nilainya PALING BESAR?",
+          "options": [
+            { "id": "a", "label": "1/2" },
+            { "id": "b", "label": "1/3" },
+            { "id": "c", "label": "1/4" },
+            { "id": "d", "label": "1/6" }
+          ],
+          "correctAnswer": "a",
+          "explanation": "1/2 berarti kue hanya dibagi dua sehingga potongannya paling besar dibanding dibagi 3, 4, atau 6."
+        }
+      ],
+      "challengeQuestions": [
+        {
+          "id": "g3-math-2-c1",
+          "type": "multiple-choice",
+          "prompt": "Edo mempunyai 1 batang cokelat berisi 8 kotak kecil. Ia memberi 3 kotak ke Adi dan 2 kotak ke Siti. Sisa cokelat Edo adalah...",
+          "options": [
+            { "id": "a", "label": "3/8" },
+            { "id": "b", "label": "5/8" },
+            { "id": "c", "label": "2/8" },
+            { "id": "d", "label": "6/8" }
+          ],
+          "correctAnswer": "a",
+          "explanation": "Yang diberikan = 3 + 2 = 5 kotak. Sisa = 8 − 5 = 3 kotak dari 8, yaitu 3/8."
+        },
+        {
+          "id": "g3-math-2-c2",
+          "type": "multiple-choice",
+          "prompt": "Hasil penjumlahan pecahan berpenyebut sama: 2/7 + 3/7 = ...",
+          "options": [
+            { "id": "a", "label": "5/14" },
+            { "id": "b", "label": "5/7" },
+            { "id": "c", "label": "6/7" },
+            { "id": "d", "label": "1/7" }
+          ],
+          "correctAnswer": "b",
+          "explanation": "Jika penyebutnya sudah sama (7), cukup jumlahkan pembilangnya: 2 + 3 = 5, sehingga menjadi 5/7."
+        },
+        {
+          "id": "g3-math-2-c3",
+          "type": "true-false",
+          "prompt": "Benar atau Salah: Pecahan 4/4 nilainya sama dengan 1 benda utuh.",
+          "options": [
+            { "id": "true", "label": "Benar", "emoji": "✅" },
+            { "id": "false", "label": "Salah", "emoji": "❌" }
+          ],
+          "correctAnswer": "true",
+          "explanation": "Benar! Mengambil semua 4 bagian dari 4 potongan sama dengan mengambil 1 benda utuh."
+        }
+      ],
+      "rewards": {
+        "xp": 70,
+        "badgeId": "g3-math-explorer-2",
+        "badgeName": "Jagoan Pecahan"
+      }
+    },
+    {
+      "id": "g3-math-perimeter-area",
+      "subjectId": "mathematics",
+      "order": 3,
+      "icon": "📐",
+      "title": "Keliling dan Luas Bangun Datar",
+      "englishTitle": "Perimeter & Area",
+      "description": "Menghitung keliling persegi dan persegi panjang serta mengenal luas dengan petak satuan.",
+      "estimatedMinutes": 10,
+      "learningObjectives": [
+        "Menghitung keliling bangun datar dengan menjumlahkan panjang seluruh sisinya.",
+        "Menentukan luas bangun datar menggunakan petak satuan."
+      ],
+      "introduction": "Berapa meter pagar yang dibutuhkan untuk mengelilingi kebun sekolah? Yuk hitung keliling dan luas!",
+      "learningContent": [
+        {
+          "title": "Keliling Adalah Jumlah Panjang Semua Sisi",
+          "text": "Untuk mencari keliling persegi atau persegi panjang, bayangkan kamu berjalan mengelilingi tepi bangun tersebut dan menjumlahkan panjang keempat sisinya!",
+          "visual": {
+            "type": "shapes-svg",
+            "shapes": [
+              { "shape": "square", "label": "Persegi: 4 × sisi" },
+              { "shape": "rectangle", "label": "Persegi Panjang: 2×(p+l)" }
+            ],
+            "caption": "Misal persegi bersisi 5 cm: kelilingnya = 5 + 5 + 5 + 5 = 20 cm!"
+          },
+          "vocabulary": [
+            { "id": "Keliling", "en": "Perimeter" },
+            { "id": "Sisi", "en": "Side" }
+          ],
+          "tip": "Keliling selalu menghitung panjang tepi bagian luar bangun!"
+        },
+        {
+          "title": "Luas dengan Petak Satuan",
+          "text": "Luas adalah ukuran daerah di bagian dalam bangun datar. Kita dapat menghitung luas dengan menghitung jumlah persegi satuan yang menutupi permukaannya!",
+          "visual": {
+            "type": "scene-card",
+            "emoji": "🟩🟩🟩",
+            "title": "3 baris × 4 kolom = 12 petak satuan",
+            "subtitle": "Keliling di luar (tepi), Luas di dalam (isi permukaan)."
+          },
+          "vocabulary": [
+            { "id": "Luas", "en": "Area" },
+            { "id": "Petak Satuan", "en": "Square Units" }
+          ],
+          "tip": "Bedakan: Keliling = panjang pinggirnya, Luas = isi bagian dalamnya!"
+        }
+      ],
+      "interactiveActivity": {
+        "type": "match-pairs",
+        "title": "Hitung & Cocokkan Kelilingnya!",
+        "instructions": "Pasangkan bangun di kiri dengan ukuran keliling yang tepat di kanan!",
+        "pairs": [
+          { "left": "Persegi sisi 4 cm", "leftEmoji": "🟩", "right": "16 cm", "rightEmoji": "📏" },
+          { "left": "Persegi sisi 6 cm", "leftEmoji": "🟩", "right": "24 cm", "rightEmoji": "✨" },
+          { "left": "Persegi panjang 5 cm × 3 cm", "leftEmoji": "🟧", "right": "16 cm (5+3+5+3)", "rightEmoji": "📐" },
+          { "left": "Segitiga sama sisi 7 cm", "leftEmoji": "🔺", "right": "21 cm", "rightEmoji": "🏆" }
+        ],
+        "successMessage": "Hebat! Kamu jago menghitung keliling bangun datar!"
+      },
+      "practiceQuestions": [
+        {
+          "id": "g3-math-3-p1",
+          "type": "multiple-choice",
+          "prompt": "Sebuah saputangan berbentuk persegi memiliki panjang sisi 10 cm. Berapakah keliling saputangan tersebut?",
+          "options": [
+            { "id": "a", "label": "20 cm" },
+            { "id": "b", "label": "30 cm" },
+            { "id": "c", "label": "40 cm" },
+            { "id": "d", "label": "100 cm" }
+          ],
+          "correctAnswer": "c",
+          "explanation": "Persegi punya 4 sisi sama panjang: 10 + 10 + 10 + 10 = 40 cm."
+        },
+        {
+          "id": "g3-math-3-p2",
+          "type": "multiple-choice",
+          "prompt": "Sebuah buku tulis berbentuk persegi panjang dengan panjang 20 cm dan lebar 15 cm. Berapa kelilingnya?",
+          "options": [
+            { "id": "a", "label": "35 cm" },
+            { "id": "b", "label": "55 cm" },
+            { "id": "c", "label": "70 cm" },
+            { "id": "d", "label": "300 cm" }
+          ],
+          "correctAnswer": "c",
+          "explanation": "Keliling = 20 + 15 + 20 + 15 = 70 cm."
+        },
+        {
+          "id": "g3-math-3-p3",
+          "type": "true-false",
+          "prompt": "Benar atau Salah: Luas menunjukkan ukuran seluruh permukaan bagian dalam suatu bangun datar.",
+          "options": [
+            { "id": "true", "label": "Benar", "emoji": "✅" },
+            { "id": "false", "label": "Salah", "emoji": "❌" }
+          ],
+          "correctAnswer": "true",
+          "explanation": "Benar! Keliling mengukur tepi luar, sedangkan luas mengukur permukaan bagian dalam."
+        },
+        {
+          "id": "g3-math-3-p4",
+          "type": "image-based",
+          "prompt": "Sebuah ubin persegi panjang terdiri dari 3 baris petak dan setiap baris berisi 5 petak satuan. Berapa luas ubin itu?",
+          "visual": {
+            "type": "scene-card",
+            "emoji": "🟦🟦🟦🟦🟦",
+            "title": "3 baris × 5 petak"
+          },
+          "options": [
+            { "id": "a", "label": "8 petak satuan" },
+            { "id": "b", "label": "15 petak satuan" },
+            { "id": "c", "label": "16 petak satuan" },
+            { "id": "d", "label": "12 petak satuan" }
+          ],
+          "correctAnswer": "b",
+          "explanation": "3 baris × 5 petak = 15 petak satuan."
+        },
+        {
+          "id": "g3-math-3-p5",
+          "type": "multiple-choice",
+          "prompt": "Keliling sebuah segitiga dengan panjang sisi 6 cm, 8 cm, dan 10 cm adalah...",
+          "options": [
+            { "id": "a", "label": "14 cm" },
+            { "id": "b", "label": "18 cm" },
+            { "id": "c", "label": "24 cm" },
+            { "id": "d", "label": "48 cm" }
+          ],
+          "correctAnswer": "c",
+          "explanation": "Jumlahkan ketiga sisinya: 6 + 8 + 10 = 24 cm."
+        }
+      ],
+      "challengeQuestions": [
+        {
+          "id": "g3-math-3-c1",
+          "type": "multiple-choice",
+          "prompt": "Keliling sebuah persegi adalah 36 cm. Berapakah panjang SATU sisi persegi tersebut?",
+          "options": [
+            { "id": "a", "label": "6 cm" },
+            { "id": "b", "label": "9 cm" },
+            { "id": "c", "label": "12 cm" },
+            { "id": "d", "label": "18 cm" }
+          ],
+          "correctAnswer": "b",
+          "explanation": "Karena persegi memiliki 4 sisi yang sama panjang, maka panjang satu sisi = 36 ÷ 4 = 9 cm."
+        },
+        {
+          "id": "g3-math-3-c2",
+          "type": "multiple-choice",
+          "prompt": "Pak RT ingin memasang pagar di sekeliling taman persegi panjang berukuran panjang 8 m dan lebar 5 m. Berapa meter pagar yang diperlukan?",
+          "options": [
+            { "id": "a", "label": "13 m" },
+            { "id": "b", "label": "26 m" },
+            { "id": "c", "label": "40 m" },
+            { "id": "d", "label": "21 m" }
+          ],
+          "correctAnswer": "b",
+          "explanation": "Pagar dipasang di sekeliling taman (keliling): 8 + 5 + 8 + 5 = 26 meter."
+        },
+        {
+          "id": "g3-math-3-c3",
+          "type": "true-false",
+          "prompt": "Benar atau Salah: Dua persegi panjang bisa memiliki luas yang sama, misalnya 12 petak (3×4 dan 2×6).",
+          "options": [
+            { "id": "true", "label": "Benar", "emoji": "✅" },
+            { "id": "false", "label": "Salah", "emoji": "❌" }
+          ],
+          "correctAnswer": "true",
+          "explanation": "Benar! 3 × 4 = 12 dan 2 × 6 = 12, keduanya memiliki luas 12 petak satuan meski bentuknya berbeda."
+        }
+      ],
+      "rewards": {
+        "xp": 70,
+        "badgeId": "g3-math-explorer-3",
+        "badgeName": "Arsitek Cilik"
+      }
+    }
+  ]
+}

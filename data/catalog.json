@@ -1,0 +1,88 @@
+{
+  "appName": "EduQuest",
+  "grades": [
+    {
+      "id": "grade-1",
+      "number": 1,
+      "label": "Kelas 1",
+      "phase": "Fase A",
+      "description": "Dasar berhitung, membaca kata sederhana, dan mengenal lingkungan sekitar.",
+      "available": true,
+      "dataPath": "./data/grade-1"
+    },
+    {
+      "id": "grade-2",
+      "number": 2,
+      "label": "Kelas 2",
+      "phase": "Fase A",
+      "description": "Bilangan ratusan, perkalian dasar, cerita fabel, dan wujud benda.",
+      "available": true,
+      "dataPath": "./data/grade-2"
+    },
+    {
+      "id": "grade-3",
+      "number": 3,
+      "label": "Kelas 3",
+      "phase": "Fase B",
+      "description": "Bilangan ribuan, pecahan sederhana, teks informatif, dan perubahan energi.",
+      "available": true,
+      "dataPath": "./data/grade-3"
+    },
+    {
+      "id": "grade-4",
+      "number": 4,
+      "label": "Kelas 4",
+      "phase": "Fase B",
+      "description": "Operasi hitung lanjutan, sudut & keliling, ide pokok paragraf, dan gaya & ekosistem.",
+      "available": true,
+      "dataPath": "./data/grade-4"
+    },
+    {
+      "id": "grade-5",
+      "number": 5,
+      "label": "Kelas 5",
+      "phase": "Fase C",
+      "description": "Pecahan & desimal, volume bangun ruang, teks eksplanasi, dan organ tubuh & tata surya.",
+      "available": true,
+      "dataPath": "./data/grade-5"
+    },
+    {
+      "id": "grade-6",
+      "number": 6,
+      "label": "Kelas 6",
+      "phase": "Fase C",
+      "description": "Rasio & statistika dasar, lingkaran, teks persuasi, dan listrik & pelestarian bumi.",
+      "available": true,
+      "dataPath": "./data/grade-6"
+    }
+  ],
+  "subjects": [
+    {
+      "id": "mathematics",
+      "name": "Matematika",
+      "englishName": "Mathematics",
+      "icon": "🧮",
+      "accentColor": "blue",
+      "description": "Berhitung angka, operasi hitung, bangun datar & ruang, serta pemecahan masalah seru.",
+      "file": "mathematics.json"
+    },
+    {
+      "id": "bahasa-indonesia",
+      "name": "Bahasa Indonesia",
+      "englishName": "Indonesian Language",
+      "icon": "📖",
+      "accentColor": "green",
+      "description": "Membaca lancar, memahami kosakata, struktur kalimat, dan berbagai jenis bacaan.",
+      "file": "bahasa-indonesia.json"
+    },
+    {
+      "id": "ipas",
+      "name": "IPAS",
+      "englishName": "Science & Social",
+      "icon": "🌱",
+      "accentColor": "orange",
+      "description": "Mengenal tubuh, makhluk hidup, energi, bumi, dan kehidupan masyarakat sekitar.",
+      "file": "ipas.json"
+    }
+  ]
+}

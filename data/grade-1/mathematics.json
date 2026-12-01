@@ -1,0 +1,545 @@
+{
+  "gradeId": "grade-1",
+  "subjectId": "mathematics",
+  "subjectName": "Matematika",
+  "topics": [
+    {
+      "id": "g1-math-numbers-place-value",
+      "subjectId": "mathematics",
+      "order": 1,
+      "icon": "🔢",
+      "title": "Bilangan dan Nilai Tempat",
+      "englishTitle": "Numbers & Place Value",
+      "description": "Mengenal bilangan 1 sampai 20 serta memahami puluhan dan satuan dengan benda nyata.",
+      "estimatedMinutes": 8,
+      "learningObjectives": [
+        "Membilang benda secara urut dari 1 sampai 20.",
+        "Mengenal nilai tempat puluhan dan satuan pada bilangan dua angka."
+      ],
+      "introduction": "Ayo bantu Kiko menghitung buah apel di kebun dan mengelompokkannya menjadi sepuluh!",
+      "learningContent": [
+        {
+          "title": "Mengelompokkan Sepuluh (Puluhan)",
+          "text": "Jika ada banyak benda, kita bisa mengelompokkan 10 benda menjadi satu ikatan puluhan agar lebih mudah dihitung!",
+          "visual": {
+            "type": "emoji-grid",
+            "emoji": "🍎",
+            "count": 13,
+            "groupBy": 10,
+            "caption": "10 apel (1 puluhan) dan 3 apel (3 satuan) = 13 apel."
+          },
+          "vocabulary": [
+            { "id": "Puluhan", "en": "Tens" },
+            { "id": "Satuan", "en": "Ones" }
+          ],
+          "tip": "Angka di sebelah kiri menunjukkan puluhan, sedangkan angka di kanan menunjukkan satuan."
+        },
+        {
+          "title": "Membaca Nilai Tempat dengan Balok",
+          "text": "Lihat balok biru dan oranye di bawah ini! 1 batang puluhan bernilai 10, ditambah 4 balok satuan menjadi bilangan 14.",
+          "visual": {
+            "type": "place-value",
+            "tens": 1,
+            "ones": 4,
+            "caption": "1 puluhan + 4 satuan = 14 (empat belas)"
+          },
+          "vocabulary": [
+            { "id": "Nilai Tempat", "en": "Place Value" },
+            { "id": "Empat belas", "en": "Fourteen" }
+          ],
+          "tip": "Selalu hitung puluhan terlebih dahulu, lalu lanjutkan menghitung satuannya!"
+        }
+      ],
+      "interactiveActivity": {
+        "type": "count-group",
+        "title": "Panen Apel untuk Kiko!",
+        "instructions": "Ketuk tepat 12 buah apel di bawah ini agar menjadi 1 puluhan dan 2 satuan!",
+        "itemEmoji": "🍎",
+        "totalItems": 15,
+        "targetCount": 12,
+        "groupSize": 10,
+        "successMessage": "Keren! 12 apel sama dengan 1 puluhan (10) dan 2 satuan (2)!"
+      },
+      "practiceQuestions": [
+        {
+          "id": "g1-math-1-p1",
+          "type": "image-based",
+          "prompt": "Ada berapa bintang semuanya pada gambar di bawah ini?",
+          "englishHint": "Count the stars!",
+          "visual": {
+            "type": "emoji-grid",
+            "emoji": "⭐",
+            "count": 11,
+            "groupBy": 10,
+            "caption": "Hitung kelompok 10 terlebih dahulu, lalu sisanya."
+          },
+          "options": [
+            { "id": "a", "label": "9" },
+            { "id": "b", "label": "11" },
+            { "id": "c", "label": "13" },
+            { "id": "d", "label": "20" }
+          ],
+          "correctAnswer": "b",
+          "explanation": "Ada 1 kelompok berisi 10 bintang ditambah 1 bintang lagi. Jadi seluruhnya ada 11 bintang."
+        },
+        {
+          "id": "g1-math-1-p2",
+          "type": "image-based",
+          "prompt": "Berapakah bilangan yang ditunjukkan oleh balok puluhan dan satuan berikut?",
+          "visual": {
+            "type": "place-value",
+            "tens": 1,
+            "ones": 6,
+            "hideTotal": true
+          },
+          "options": [
+            { "id": "a", "label": "16" },
+            { "id": "b", "label": "61" },
+            { "id": "c", "label": "7" },
+            { "id": "d", "label": "15" }
+          ],
+          "correctAnswer": "a",
+          "explanation": "1 batang puluhan bernilai 10 dan 6 balok satuan bernilai 6. Jadi 10 + 6 = 16."
+        },
+        {
+          "id": "g1-math-1-p3",
+          "type": "true-false",
+          "prompt": "Benar atau Salah: Pada bilangan 18, angka 8 menempati nilai tempat satuan.",
+          "options": [
+            { "id": "true", "label": "Benar", "emoji": "✅" },
+            { "id": "false", "label": "Salah", "emoji": "❌" }
+          ],
+          "correctAnswer": "true",
+          "explanation": "Benar! Bilangan 18 terdiri dari 1 puluhan (10) dan 8 satuan (8)."
+        },
+        {
+          "id": "g1-math-1-p4",
+          "type": "multiple-choice",
+          "prompt": "Bilangan manakah yang terdiri dari 1 puluhan dan 5 satuan?",
+          "options": [
+            { "id": "a", "label": "5" },
+            { "id": "b", "label": "10" },
+            { "id": "c", "label": "15" },
+            { "id": "d", "label": "51" }
+          ],
+          "correctAnswer": "c",
+          "explanation": "1 puluhan nilainya 10, ditambah 5 satuan menjadi 15."
+        },
+        {
+          "id": "g1-math-1-p5",
+          "type": "multiple-choice",
+          "prompt": "Setelah bilangan 19, bilangan berapakah yang datang berikutnya?",
+          "options": [
+            { "id": "a", "label": "18" },
+            { "id": "b", "label": "20" },
+            { "id": "c", "label": "10" },
+            { "id": "d", "label": "21" }
+          ],
+          "correctAnswer": "b",
+          "explanation": "Saat menghitung urut dari 18, 19, bilangan berikutnya adalah 20 (dua puluhan)."
+        }
+      ],
+      "challengeQuestions": [
+        {
+          "id": "g1-math-1-c1",
+          "type": "multiple-choice",
+          "prompt": "Rani memiliki 1 kantong berisi 10 permen dan 7 permen di luar kantong. Jika Rani makan 2 permen di luar kantong, berapa sisa permen Rani?",
+          "options": [
+            { "id": "a", "label": "15 permen" },
+            { "id": "b", "label": "17 permen" },
+            { "id": "c", "label": "12 permen" },
+            { "id": "d", "label": "5 permen" }
+          ],
+          "correctAnswer": "a",
+          "explanation": "Awalnya ada 10 + 7 = 17 permen. Dimakan 2 permen, sehingga tersisa 10 + 5 = 15 permen."
+        },
+        {
+          "id": "g1-math-1-c2",
+          "type": "true-false",
+          "prompt": "Benar atau Salah: Bilangan 20 memiliki 2 puluhan dan 0 satuan.",
+          "options": [
+            { "id": "true", "label": "Benar", "emoji": "✅" },
+            { "id": "false", "label": "Salah", "emoji": "❌" }
+          ],
+          "correctAnswer": "true",
+          "explanation": "Benar! Dua kelompok berisi sepuluh benda (10 + 10) sama dengan 20, atau 2 puluhan dan 0 satuan."
+        },
+        {
+          "id": "g1-math-1-c3",
+          "type": "multiple-choice",
+          "prompt": "Manakah pernyataan yang paling tepat tentang bilangan 14 dan 17?",
+          "options": [
+            { "id": "a", "label": "Keduanya memiliki 1 puluhan yang sama" },
+            { "id": "b", "label": "14 lebih besar daripada 17" },
+            { "id": "c", "label": "Angka 1 pada 14 bernilai 1 satuan" },
+            { "id": "d", "label": "17 memiliki 7 puluhan" }
+          ],
+          "correctAnswer": "a",
+          "explanation": "Tepat! Baik 14 maupun 17 sama-sama dimulai dengan 1 puluhan (10), perbedaannya ada pada satuannya (4 dan 7)."
+        }
+      ],
+      "rewards": {
+        "xp": 50,
+        "badgeId": "math-explorer-1",
+        "badgeName": "Penjelajah Angka"
+      }
+    },
+    {
+      "id": "g1-math-addition-subtraction",
+      "subjectId": "mathematics",
+      "order": 2,
+      "icon": "➕",
+      "title": "Penjumlahan dan Pengurangan",
+      "englishTitle": "Addition & Subtraction",
+      "description": "Belajar menggabungkan dan mengambil benda untuk berhitung sampai 20.",
+      "estimatedMinutes": 10,
+      "learningObjectives": [
+        "Menghitung penjumlahan sederhana sampai 20 menggunakan gambar.",
+        "Menghitung pengurangan sederhana dalam cerita sehari-hari."
+      ],
+      "introduction": "Berapa jumlah kelerengmu jika diberi teman atau diberikan ke adik? Yuk kita cari tahu bersama!",
+      "learningContent": [
+        {
+          "title": "Penjumlahan (+) Berarti Digabung",
+          "text": "Jika kamu punya 4 kelereng kuning lalu ditambah 3 kelereng biru, jumlah seluruh kelereng menjadi bertambah banyak!",
+          "visual": {
+            "type": "addition-scene",
+            "left": { "emoji": "🟡", "count": 4 },
+            "right": { "emoji": "🔵", "count": 3 },
+            "operator": "+",
+            "caption": "4 + 3 = 7 kelereng semuanya!"
+          },
+          "vocabulary": [
+            { "id": "Tambah / Penjumlahan", "en": "Addition" },
+            { "id": "Jumlah", "en": "Total" }
+          ],
+          "tip": "Untuk menjumlahkan, mulai dari angka yang lebih besar lalu hitung maju!"
+        },
+        {
+          "title": "Pengurangan (−) Berarti Diambil atau Berkurang",
+          "text": "Ketika sebagian benda dimakan, hilang, atau diberikan kepada teman, jumlah benda kita berkurang. Kita memakai tanda kurang (−).",
+          "visual": {
+            "type": "addition-scene",
+            "left": { "emoji": "🍪", "count": 8 },
+            "right": { "emoji": "😋", "count": 3 },
+            "operator": "−",
+            "caption": "Ada 8 kue, dimakan 3 kue. Sisanya tinggal 5 kue!"
+          },
+          "vocabulary": [
+            { "id": "Kurang / Pengurangan", "en": "Subtraction" },
+            { "id": "Sisa", "en": "Left / Remaining" }
+          ],
+          "tip": "Hitung mundur dari jumlah awal sebanyak benda yang diambil."
+        }
+      ],
+      "interactiveActivity": {
+        "type": "match-pairs",
+        "title": "Cocokkan Cerita Hitung!",
+        "instructions": "Ketuk soal hitung di kiri, lalu pasangkan dengan hasil yang tepat di kanan!",
+        "pairs": [
+          { "left": "5 + 4", "leftEmoji": "🎈", "right": "9", "rightEmoji": "✨" },
+          { "left": "10 − 3", "leftEmoji": "🍪", "right": "7", "rightEmoji": "🌟" },
+          { "left": "8 + 6", "leftEmoji": "🍓", "right": "14", "rightEmoji": "🎉" },
+          { "left": "15 − 5", "leftEmoji": "🐟", "right": "10", "rightEmoji": "🏆" }
+        ],
+        "successMessage": "Hebat! Kamu bisa mencocokkan semua penjumlahan dan pengurangan dengan tepat!"
+      },
+      "practiceQuestions": [
+        {
+          "id": "g1-math-2-p1",
+          "type": "image-based",
+          "prompt": "Perhatikan gambar buah berikut. Berapakah hasil penjumlahannya?",
+          "englishHint": "How many fruits in total?",
+          "visual": {
+            "type": "addition-scene",
+            "left": { "emoji": "🍌", "count": 5 },
+            "right": { "emoji": "🍊", "count": 4 },
+            "operator": "+"
+          },
+          "options": [
+            { "id": "a", "label": "8" },
+            { "id": "b", "label": "9" },
+            { "id": "c", "label": "10" },
+            { "id": "d", "label": "1" }
+          ],
+          "correctAnswer": "b",
+          "explanation": "5 pisang digabung dengan 4 jeruk menjadi 9 buah seluruhnya (5 + 4 = 9)."
+        },
+        {
+          "id": "g1-math-2-p2",
+          "type": "multiple-choice",
+          "prompt": "Di pohon ada 12 burung. Sebanyak 4 burung terbang pergi. Berapa burung yang masih hinggap di pohon?",
+          "options": [
+            { "id": "a", "label": "16 burung" },
+            { "id": "b", "label": "9 burung" },
+            { "id": "c", "label": "8 burung" },
+            { "id": "d", "label": "7 burung" }
+          ],
+          "correctAnswer": "c",
+          "explanation": "Karena ada burung yang terbang pergi, jumlahnya berkurang: 12 − 4 = 8 burung."
+        },
+        {
+          "id": "g1-math-2-p3",
+          "type": "true-false",
+          "prompt": "Benar atau Salah: Jika 6 ditambah 0, hasilnya tetap 6.",
+          "options": [
+            { "id": "true", "label": "Benar", "emoji": "✅" },
+            { "id": "false", "label": "Salah", "emoji": "❌" }
+          ],
+          "correctAnswer": "true",
+          "explanation": "Benar! Menambahkan 0 berarti tidak ada benda baru yang ditambahkan, sehingga jumlahnya tetap 6."
+        },
+        {
+          "id": "g1-math-2-p4",
+          "type": "multiple-choice",
+          "prompt": "Dina memiliki 7 pensil warna, lalu Ibu membelikan 6 pensil warna lagi. Berapa jumlah pensil warna Dina sekarang?",
+          "options": [
+            { "id": "a", "label": "12" },
+            { "id": "b", "label": "13" },
+            { "id": "c", "label": "14" },
+            { "id": "d", "label": "1" }
+          ],
+          "correctAnswer": "b",
+          "explanation": "7 + 6 = 13. Kamu bisa menghitung 7 + 3 = 10, lalu tambah 3 lagi menjadi 13!"
+        },
+        {
+          "id": "g1-math-2-p5",
+          "type": "image-based",
+          "prompt": "Budi punya 9 balon, lalu 3 balon meletus. Berapa balon Budi yang tersisa?",
+          "visual": {
+            "type": "addition-scene",
+            "left": { "emoji": "🎈", "count": 9 },
+            "right": { "emoji": "💥", "count": 3 },
+            "operator": "−"
+          },
+          "options": [
+            { "id": "a", "label": "5 balon" },
+            { "id": "b", "label": "6 balon" },
+            { "id": "c", "label": "7 balon" },
+            { "id": "d", "label": "12 balon" }
+          ],
+          "correctAnswer": "b",
+          "explanation": "9 dikurangi 3 sama dengan 6. Jadi tersisa 6 balon yang masih utuh."
+        }
+      ],
+      "challengeQuestions": [
+        {
+          "id": "g1-math-2-c1",
+          "type": "multiple-choice",
+          "prompt": "Di keranjang ada 10 bola. Andi memasukkan 5 bola lagi, lalu mengambil 2 bola untuk bermain. Berapa bola di keranjang sekarang?",
+          "options": [
+            { "id": "a", "label": "13 bola" },
+            { "id": "b", "label": "15 bola" },
+            { "id": "c", "label": "17 bola" },
+            { "id": "d", "label": "8 bola" }
+          ],
+          "correctAnswer": "a",
+          "explanation": "Pertama 10 + 5 = 15 bola. Lalu diambil 2 bola, jadi 15 − 2 = 13 bola."
+        },
+        {
+          "id": "g1-math-2-c2",
+          "type": "multiple-choice",
+          "prompt": "Bilangan berapakah yang harus mengisi titik-titik agar benar: 9 + ... = 16?",
+          "options": [
+            { "id": "a", "label": "5" },
+            { "id": "b", "label": "6" },
+            { "id": "c", "label": "7" },
+            { "id": "d", "label": "8" }
+          ],
+          "correctAnswer": "c",
+          "explanation": "Dari 9 menuju 16 kita perlu melangkah maju sebanyak 7 (9 + 1 = 10, tambah 6 lagi = 16, jadi 1 + 6 = 7)."
+        },
+        {
+          "id": "g1-math-2-c3",
+          "type": "true-false",
+          "prompt": "Benar atau Salah: Hasil dari 8 + 5 sama dengan hasil dari 5 + 8.",
+          "options": [
+            { "id": "true", "label": "Benar", "emoji": "✅" },
+            { "id": "false", "label": "Salah", "emoji": "❌" }
+          ],
+          "correctAnswer": "true",
+          "explanation": "Benar! Dalam penjumlahan, menukar urutan dua bilangan hasilnya tetap sama, yaitu 13."
+        }
+      ],
+      "rewards": {
+        "xp": 60,
+        "badgeId": "math-explorer-2",
+        "badgeName": "Jagoan Hitung"
+      }
+    },
+    {
+      "id": "g1-math-shapes-patterns",
+      "subjectId": "mathematics",
+      "order": 3,
+      "icon": "🔺",
+      "title": "Bangun Datar dan Pola Sederhana",
+      "englishTitle": "Shapes & Simple Patterns",
+      "description": "Mengenal segitiga, lingkaran, segiempat, serta melanjutkan pola gambar yang berulang.",
+      "estimatedMinutes": 8,
+      "learningObjectives": [
+        "Mengenali bentuk lingkaran, segitiga, dan segiempat di sekitar kita.",
+        "Melanjutkan pola berulang sederhana berdasarkan bentuk dan warna."
+      ],
+      "introduction": "Lihatlah roda sepeda, atap rumah, dan ubin lantai! Semua punya bentuk dan pola menarik.",
+      "learningContent": [
+        {
+          "title": "Mengenal Bangun Datar di Sekitar Kita",
+          "text": "Bangun datar punya bentuk yang berbeda. Lingkaran melengkung tanpa sudut, segitiga punya 3 sisi, dan persegi punya 4 sisi yang sama panjang.",
+          "visual": {
+            "type": "shapes-svg",
+            "shapes": [
+              { "shape": "circle", "label": "Lingkaran" },
+              { "shape": "triangle", "label": "Segitiga" },
+              { "shape": "square", "label": "Persegi" },
+              { "shape": "rectangle", "label": "Persegi Panjang" }
+            ],
+            "caption": "Perhatikan jumlah sisi dan bentuk sudut masing-masing bangun!"
+          },
+          "vocabulary": [
+            { "id": "Lingkaran", "en": "Circle" },
+            { "id": "Segitiga", "en": "Triangle" },
+            { "id": "Persegi", "en": "Square" }
+          ],
+          "tip": "Hitung jumlah sisinya: 3 sisi berarti segitiga, 4 sisi berarti segiempat!"
+        },
+        {
+          "title": "Apa Itu Pola Berulang?",
+          "text": "Pola adalah susunan bentuk atau warna yang teratur dan berulang. Contohnya: Lingkaran → Segitiga → Lingkaran → Segitiga!",
+          "visual": {
+            "type": "shapes-svg",
+            "shapes": ["circle", "triangle", "circle", "triangle", "circle"],
+            "caption": "Setelah lingkaran pada pola di atas, bentuk selanjutnya pasti segitiga!"
+          },
+          "vocabulary": [
+            { "id": "Pola", "en": "Pattern" },
+            { "id": "Bentuk", "en": "Shape" }
+          ],
+          "tip": "Sebutkan urutannya dengan suara pelan untuk menebak bentuk berikutnya!"
+        }
+      ],
+      "interactiveActivity": {
+        "type": "sequence-builder",
+        "title": "Lengkapi Pola Kalung Bintang!",
+        "instructions": "Susun pola berulang: 🔵 → 🟡 → 🔵 → 🟡 secara berurutan!",
+        "tiles": ["🟡", "🔵", "🟡", "🔵"],
+        "targetSequence": ["🔵", "🟡", "🔵", "🟡"],
+        "joinWith": " ",
+        "successMessage": "Keren! Kalung pola Biru-Kuning-Biru-Kuning tersusun rapi!"
+      },
+      "practiceQuestions": [
+        {
+          "id": "g1-math-3-p1",
+          "type": "image-based",
+          "prompt": "Manakah gambar bangun datar SEGITIGA?",
+          "englishHint": "Find the triangle!",
+          "options": [
+            { "id": "a", "label": "Lingkaran", "shape": "circle" },
+            { "id": "b", "label": "Segitiga", "shape": "triangle" },
+            { "id": "c", "label": "Persegi", "shape": "square" },
+            { "id": "d", "label": "Persegi Panjang", "shape": "rectangle" }
+          ],
+          "correctAnswer": "b",
+          "explanation": "Segitiga adalah bangun datar yang memiliki 3 sisi dan 3 sudut lancip seperti atap rumah."
+        },
+        {
+          "id": "g1-math-3-p2",
+          "type": "multiple-choice",
+          "prompt": "Benda di rumah yang berbentuk seperti LINGKARAN adalah...",
+          "options": [
+            { "id": "a", "label": "Pintu rumah" },
+            { "id": "b", "label": "Roda sepeda" },
+            { "id": "c", "label": "Buku tulis" },
+            { "id": "d", "label": "Penggaris segitiga" }
+          ],
+          "correctAnswer": "b",
+          "explanation": "Roda sepeda berbentuk bulat atau lingkaran sehingga dapat berputar dengan lancar."
+        },
+        {
+          "id": "g1-math-3-p3",
+          "type": "true-false",
+          "prompt": "Benar atau Salah: Bangun persegi memiliki 4 sisi yang sama panjang.",
+          "options": [
+            { "id": "true", "label": "Benar", "emoji": "✅" },
+            { "id": "false", "label": "Salah", "emoji": "❌" }
+          ],
+          "correctAnswer": "true",
+          "explanation": "Benar! Persegi memiliki 4 sisi lurus yang semuanya sama panjang."
+        },
+        {
+          "id": "g1-math-3-p4",
+          "type": "image-based",
+          "prompt": "Lihat pola berikut: Persegi → Lingkaran → Persegi → Lingkaran → ... Bentuk selanjutnya adalah?",
+          "visual": {
+            "type": "shapes-svg",
+            "shapes": ["square", "circle", "square", "circle"]
+          },
+          "options": [
+            { "id": "a", "label": "Persegi", "shape": "square" },
+            { "id": "b", "label": "Segitiga", "shape": "triangle" },
+            { "id": "c", "label": "Bintang", "shape": "star" },
+            { "id": "d", "label": "Lingkaran", "shape": "circle" }
+          ],
+          "correctAnswer": "a",
+          "explanation": "Polanya bergantian Persegi lalu Lingkaran. Setelah Lingkaran, bentuk yang muncul kembali adalah Persegi."
+        },
+        {
+          "id": "g1-math-3-p5",
+          "type": "multiple-choice",
+          "prompt": "Berapakah jumlah sisi pada bangun datar segitiga?",
+          "options": [
+            { "id": "a", "label": "2 sisi" },
+            { "id": "b", "label": "3 sisi" },
+            { "id": "c", "label": "4 sisi" },
+            { "id": "d", "label": "5 sisi" }
+          ],
+          "correctAnswer": "b",
+          "explanation": "Sesuai namanya, segi-tiga memiliki tepat 3 sisi."
+        }
+      ],
+      "challengeQuestions": [
+        {
+          "id": "g1-math-3-c1",
+          "type": "multiple-choice",
+          "prompt": "Perhatikan pola warna bendera: Merah → Kuning → Hijau → Merah → Kuning → ... Warna bendera ke-6 adalah?",
+          "options": [
+            { "id": "a", "label": "Merah" },
+            { "id": "b", "label": "Kuning" },
+            { "id": "c", "label": "Hijau" },
+            { "id": "d", "label": "Biru" }
+          ],
+          "correctAnswer": "c",
+          "explanation": "Pola berulang setiap 3 warna: (1) Merah, (2) Kuning, (3) Hijau, (4) Merah, (5) Kuning, (6) Hijau."
+        },
+        {
+          "id": "g1-math-3-c2",
+          "type": "multiple-choice",
+          "prompt": "Sinta ingin membuat bingkai foto berbentuk persegi panjang. Ia butuh 2 sisi panjang dan 2 sisi...",
+          "options": [
+            { "id": "a", "label": "Melengkung" },
+            { "id": "b", "label": "Lebih pendek" },
+            { "id": "c", "label": "Tidak beraturan" },
+            { "id": "d", "label": "Tiga sudut" }
+          ],
+          "correctAnswer": "b",
+          "explanation": "Persegi panjang memiliki 4 sisi: sepasang sisi panjang dan sepasang sisi yang lebih pendek."
+        },
+        {
+          "id": "g1-math-3-c3",
+          "type": "true-false",
+          "prompt": "Benar atau Salah: Lingkaran tidak memiliki sudut lancip seperti segitiga.",
+          "options": [
+            { "id": "true", "label": "Benar", "emoji": "✅" },
+            { "id": "false", "label": "Salah", "emoji": "❌" }
+          ],
+          "correctAnswer": "true",
+          "explanation": "Benar! Lingkaran dibatasi oleh satu garis lengkung yang tersambung tanpa sudut."
+        }
+      ],
+      "rewards": {
+        "xp": 60,
+        "badgeId": "math-explorer-3",
+        "badgeName": "Detektif Bentuk"
+      }
+    }
+  ]
+}

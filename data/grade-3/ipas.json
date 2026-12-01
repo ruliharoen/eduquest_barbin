@@ -1,0 +1,537 @@
+{
+  "gradeId": "grade-3",
+  "subjectId": "ipas",
+  "subjectName": "IPAS",
+  "topics": [
+    {
+      "id": "g3-ipas-animal-metamorphosis",
+      "subjectId": "ipas",
+      "order": 1,
+      "icon": "🦋",
+      "title": "Siklus Hidup dan Metamorfosis Hewan",
+      "englishTitle": "Life Cycles & Metamorphosis",
+      "description": "Mempelajari tahap pertumbuhan hewan dari telur hingga dewasa serta metamorfosis sempurna dan tidak sempurna.",
+      "estimatedMinutes": 10,
+      "learningObjectives": [
+        "Mengurutkan tahap metamorfosis kupu-kupu dan katak.",
+        "Membedakan metamorfosis sempurna dan metamorfosis tidak sempurna."
+      ],
+      "introduction": "Bagaimana ulat kecil bisa berubah menjadi kupu-kupu bersayap indah? Ayo ikuti siklus hidupnya!",
+      "learningContent": [
+        {
+          "title": "Metamorfosis Sempurna pada Kupu-kupu",
+          "text": "Kupu-kupu mengalami 4 tahap perubahan bentuk yang sangat berbeda: Telur → Larva (Ulat) → Pupa (Kepompong) → Kupu-kupu Dewasa!",
+          "visual": {
+            "type": "comparison-cards",
+            "cards": [
+              { "emoji": "🥚", "label": "1. Telur", "english": "Egg" },
+              { "emoji": "🐛", "label": "2. Ulat (Larva)", "english": "Caterpillar" },
+              { "emoji": "🫛", "label": "3. Kepompong (Pupa)", "english": "Chrysalis" },
+              { "emoji": "🦋", "label": "4. Kupu-kupu", "english": "Butterfly" }
+            ],
+            "caption": "Karena melewati fase kepompong dan bentuknya berubah total, disebut metamorfosis sempurna."
+          },
+          "vocabulary": [
+            { "id": "Metamorfosis", "en": "Metamorphosis" },
+            { "id": "Kepompong", "en": "Pupa / Chrysalis" }
+          ],
+          "tip": "Ingat urutan 4 tahap: Telur → Ulat → Kepompong → Kupu-kupu!"
+        },
+        {
+          "title": "Metamorfosis Tidak Sempurna",
+          "text": "Beberapa hewan seperti belalang dan kecoa hanya mengalami 3 tahap: Telur → Nimfa (hewan muda mirip induk, belum bersayap) → Dewasa, tanpa tahap kepompong!",
+          "visual": {
+            "type": "scene-card",
+            "emoji": "🥚➡️🦗",
+            "title": "Telur → Nimfa → Belalang Dewasa",
+            "subtitle": "Tidak ada tahap kepompong pada metamorfosis tidak sempurna!"
+          },
+          "vocabulary": [
+            { "id": "Siklus Hidup", "en": "Life Cycle" },
+            { "id": "Nimfa", "en": "Nymph" }
+          ],
+          "tip": "Kucing dan ayam tidak mengalami metamorfosis karena bentuk anaknya sudah mirip induknya sejak lahir/menetas!"
+        }
+      ],
+      "interactiveActivity": {
+        "type": "sequence-builder",
+        "title": "Urutkan Daur Hidup Kupu-kupu!",
+        "instructions": "Susun tahap pertumbuhan kupu-kupu dari awal hingga dewasa!",
+        "tiles": ["🦋 Kupu-kupu", "🐛 Ulat", "🥚 Telur", "🫛 Kepompong"],
+        "targetSequence": ["🥚 Telur", "🐛 Ulat", "🫛 Kepompong", "🦋 Kupu-kupu"],
+        "joinWith": " → ",
+        "successMessage": "Sempurna! Urutan siklus hidup kupu-kupu tepat sekali!"
+      },
+      "practiceQuestions": [
+        {
+          "id": "g3-ipas-1-p1",
+          "type": "multiple-choice",
+          "prompt": "Setelah menetas dari telur, kupu-kupu muda berwujud sebagai...",
+          "options": [
+            { "id": "a", "label": "Kepompong" },
+            { "id": "b", "label": "Ulat (larva)" },
+            { "id": "c", "label": "Berudu" },
+            { "id": "d", "label": "Nimfa" }
+          ],
+          "correctAnswer": "b",
+          "explanation": "Telur kupu-kupu menetas menjadi ulat (larva) yang gemar makan daun."
+        },
+        {
+          "id": "g3-ipas-1-p2",
+          "type": "multiple-choice",
+          "prompt": "Hewan yang mengalami metamorfosis TIDAK sempurna (tanpa tahap kepompong) adalah...",
+          "options": [
+            { "id": "a", "label": "Kupu-kupu" },
+            { "id": "b", "label": "Nyamuk" },
+            { "id": "c", "label": "Belalang" },
+            { "id": "d", "label": "Katak" }
+          ],
+          "correctAnswer": "c",
+          "explanation": "Belalang mengalami metamorfosis tidak sempurna: Telur → Nimfa → Belalang dewasa."
+        },
+        {
+          "id": "g3-ipas-1-p3",
+          "type": "true-false",
+          "prompt": "Benar atau Salah: Katak muda saat baru menetas di air berbentuk kecebong (berudu) dan bernapas dengan insang.",
+          "options": [
+            { "id": "true", "label": "Benar", "emoji": "✅" },
+            { "id": "false", "label": "Salah", "emoji": "❌" }
+          ],
+          "correctAnswer": "true",
+          "explanation": "Benar! Berudu hidup di air dan bernapas dengan insang sebelum tumbuh kaki dan menjadi katak dewasa."
+        },
+        {
+          "id": "g3-ipas-1-p4",
+          "type": "image-based",
+          "prompt": "Hewan pada gambar ini berkembang biak dengan melahirkan dan anaknya langsung mirip induknya. Hewan ini...",
+          "visual": {
+            "type": "scene-card",
+            "emoji": "🐈",
+            "title": "Kucing"
+          },
+          "options": [
+            { "id": "a", "label": "Mengalami metamorfosis sempurna" },
+            { "id": "b", "label": "Tidak mengalami metamorfosis" },
+            { "id": "c", "label": "Menjadi kepompong" },
+            { "id": "d", "label": "Hidup sebagai berudu" }
+          ],
+          "correctAnswer": "b",
+          "explanation": "Kucing hanya bertambah besar tanpa perubahan bentuk tubuh yang ekstrem, sehingga tidak bermetamorfosis."
+        },
+        {
+          "id": "g3-ipas-1-p5",
+          "type": "multiple-choice",
+          "prompt": "Pada tahap apakah kupu-kupu berpuasa dan membungkus diri untuk berubah bentuk?",
+          "options": [
+            { "id": "a", "label": "Telur" },
+            { "id": "b", "label": "Ulat" },
+            { "id": "c", "label": "Kepompong (pupa)" },
+            { "id": "d", "label": "Kupu-kupu dewasa" }
+          ],
+          "correctAnswer": "c",
+          "explanation": "Di dalam kepompong (pupa), ulat mengalami perubahan besar hingga keluar sebagai kupu-kupu bersayap."
+        }
+      ],
+      "challengeQuestions": [
+        {
+          "id": "g3-ipas-1-c1",
+          "type": "multiple-choice",
+          "prompt": "Nyamuk bertelur di genangan air yang tenang. Agar nyamuk demam berdarah tidak berkembang biak di rumah, cara terbaik adalah...",
+          "options": [
+            { "id": "a", "label": "Membiarkan bak mandi tidak dikuras" },
+            { "id": "b", "label": "Menguras bak mandi dan menutup wadah penampungan air (3M)" },
+            { "id": "c", "label": "Menampung air hujan di kaleng bekas terbuka" },
+            { "id": "d", "label": "Mematikan semua kupu-kupu" }
+          ],
+          "correctAnswer": "b",
+          "explanation": "Menutup, menguras, dan mengubur wadah air memutus siklus hidup nyamuk sejak tahap telur dan jentik!"
+        },
+        {
+          "id": "g3-ipas-1-c2",
+          "type": "multiple-choice",
+          "prompt": "Perbedaan utama ulat dan kupu-kupu dewasa dalam mencari makan adalah...",
+          "options": [
+            { "id": "a", "label": "Ulat memakan daun, kupu-kupu mengisap nektar bunga" },
+            { "id": "b", "label": "Keduanya hanya makan daging" },
+            { "id": "c", "label": "Ulat mengisap madu dengan sayap" },
+            { "id": "d", "label": "Kupu-kupu tidak membutuhkan makanan" }
+          ],
+          "correctAnswer": "a",
+          "explanation": "Ulat mengunyah daun dengan rahangnya, sedangkan kupu-kupu mengisap nektar manis dari bunga."
+        },
+        {
+          "id": "g3-ipas-1-c3",
+          "type": "true-false",
+          "prompt": "Benar atau Salah: Kupu-kupu membantu tumbuhan berkembang biak karena kakinya memindahkan serbuk sari antar bunga.",
+          "options": [
+            { "id": "true", "label": "Benar", "emoji": "✅" },
+            { "id": "false", "label": "Salah", "emoji": "❌" }
+          ],
+          "correctAnswer": "true",
+          "explanation": "Benar! Kupu-kupu membantu proses penyerbukan pada bunga."
+        }
+      ],
+      "rewards": {
+        "xp": 70,
+        "badgeId": "g3-ipas-explorer-1",
+        "badgeName": "Ahli Siklus Hidup"
+      }
+    },
+    {
+      "id": "g3-ipas-energy-changes",
+      "subjectId": "ipas",
+      "order": 2,
+      "icon": "⚡",
+      "title": "Energi dan Perubahannya",
+      "englishTitle": "Energy & Transformations",
+      "description": "Mengenal sumber energi (matahari, listrik, makanan) serta perubahan bentuk energi di sekitar kita.",
+      "estimatedMinutes": 9,
+      "learningObjectives": [
+        "Menyebutkan sumber energi utama di bumi dan kegunaannya.",
+        "Memberikan contoh perubahan energi listrik menjadi panas, cahaya, dan gerak."
+      ],
+      "introduction": "Mengapa kipas angin bisa berputar dan setrika bisa panas saat dicolokkan? Ayo pelajari energi!",
+      "learningContent": [
+        {
+          "title": "Sumber Energi di Sekitar Kita",
+          "text": "Energi adalah kemampuan untuk melakukan kerja atau aktivitas. Matahari adalah sumber energi panas dan cahaya terbesar di bumi. Makanan memberi energi bagi tubuh kita!",
+          "visual": {
+            "type": "comparison-cards",
+            "cards": [
+              { "emoji": "☀️", "label": "Matahari (Panas & Cahaya)", "english": "Solar Energy" },
+              { "emoji": "🔌", "label": "Listrik (Alat Rumah)", "english": "Electricity" },
+              { "emoji": "🍎", "label": "Makanan (Energi Tubuh)", "english": "Food Energy" }
+            ],
+            "caption": "Tanpa energi, lampu tidak bisa menyala dan tubuh kita terasa lemas."
+          },
+          "vocabulary": [
+            { "id": "Energi", "en": "Energy" },
+            { "id": "Listrik", "en": "Electricity" }
+          ],
+          "tip": "Matikan lampu di siang hari dan cabut alat listrik yang tidak dipakai untuk menghemat energi!"
+        },
+        {
+          "title": "Perubahan Bentuk Energi",
+          "text": "Energi tidak hilang, melainkan berubah bentuk! Misalnya kipas angin mengubah energi listrik menjadi gerak, lampu mengubah listrik menjadi cahaya, dan setrika mengubah listrik menjadi panas.",
+          "visual": {
+            "type": "comparison-cards",
+            "cards": [
+              { "emoji": "💡", "label": "Listrik → Cahaya (Lampu)" },
+              { "emoji": "🌀", "label": "Listrik → Gerak (Kipas)" },
+              { "emoji": "📻", "label": "Listrik → Bunyi (Radio)" }
+            ],
+            "caption": "Satu sumber energi listrik bisa menghasilkan banyak manfaat berbeda!"
+          },
+          "vocabulary": [
+            { "id": "Cahaya", "en": "Light" },
+            { "id": "Panas", "en": "Heat" }
+          ],
+          "tip": "Amati alat elektronik di rumahmu dan tebak perubahan energinya!"
+        }
+      ],
+      "interactiveActivity": {
+        "type": "match-pairs",
+        "title": "Cocokkan Alat & Perubahan Energinya!",
+        "instructions": "Ketuk alat di kiri, lalu pasangkan dengan perubahan energi listrik yang tepat di kanan!",
+        "pairs": [
+          { "left": "Kipas Angin", "leftEmoji": "🌀", "right": "Listrik → Gerak", "rightEmoji": "💨" },
+          { "left": "Setrika Baju", "leftEmoji": "🔥", "right": "Listrik → Panas", "rightEmoji": "♨️" },
+          { "left": "Lampu Belajar", "leftEmoji": "💡", "right": "Listrik → Cahaya", "rightEmoji": "✨" },
+          { "left": "Bel Sekolah Listrik", "leftEmoji": "🔔", "right": "Listrik → Bunyi", "rightEmoji": "🎵" }
+        ],
+        "successMessage": "Keren! Kamu memahami perubahan bentuk energi listrik dengan tepat!"
+      },
+      "practiceQuestions": [
+        {
+          "id": "g3-ipas-2-p1",
+          "type": "multiple-choice",
+          "prompt": "Sumber energi panas dan cahaya terbesar yang menerangi bumi adalah...",
+          "options": [
+            { "id": "a", "label": "Lampu senter" },
+            { "id": "b", "label": "Matahari" },
+            { "id": "c", "label": "Baterai" },
+            { "id": "d", "label": "Lilin" }
+          ],
+          "correctAnswer": "b",
+          "explanation": "Matahari memancarkan energi panas dan cahaya alami bagi seluruh makhluk hidup di bumi."
+        },
+        {
+          "id": "g3-ipas-2-p2",
+          "type": "multiple-choice",
+          "prompt": "Perubahan energi yang terjadi pada penanak nasi listrik (rice cooker) adalah listrik menjadi...",
+          "options": [
+            { "id": "a", "label": "Bunyi" },
+            { "id": "b", "label": "Panas" },
+            { "id": "c", "label": "Gerak" },
+            { "id": "d", "label": "Angin" }
+          ],
+          "correctAnswer": "b",
+          "explanation": "Rice cooker menghasilkan panas untuk menanak beras menjadi nasi."
+        },
+        {
+          "id": "g3-ipas-2-p3",
+          "type": "true-false",
+          "prompt": "Benar atau Salah: Tubuh manusia memperoleh energi untuk bergerak dan berpikir dari makanan bergizi.",
+          "options": [
+            { "id": "true", "label": "Benar", "emoji": "✅" },
+            { "id": "false", "label": "Salah", "emoji": "❌" }
+          ],
+          "correctAnswer": "true",
+          "explanation": "Benar! Energi kimia dalam makanan diubah tubuh menjadi tenaga untuk beraktivitas."
+        },
+        {
+          "id": "g3-ipas-2-p4",
+          "type": "image-based",
+          "prompt": "Alat musik gitar yang dipetik mengubah energi gerak tangan menjadi energi...",
+          "visual": {
+            "type": "scene-card",
+            "emoji": "🎸🎵",
+            "title": "Memetik Senar Gitar"
+          },
+          "options": [
+            { "id": "a", "label": "Bunyi" },
+            { "id": "b", "label": "Listrik" },
+            { "id": "c", "label": "Cahaya" },
+            { "id": "d", "label": "Dingin" }
+          ],
+          "correctAnswer": "a",
+          "explanation": "Getaran senar gitar yang dipetik menghasilkan energi bunyi."
+        },
+        {
+          "id": "g3-ipas-2-p5",
+          "type": "multiple-choice",
+          "prompt": "Kebiasaan menghemat energi di rumah ditunjukkan dengan cara...",
+          "options": [
+            { "id": "a", "label": "Menyalakan televisi saat tidak ada yang menonton" },
+            { "id": "b", "label": "Mematikan lampu dan kipas angin saat keluar dari kamar" },
+            { "id": "c", "label": "Membuka pintu kulkas terlalu lama" },
+            { "id": "d", "label": "Menyalakan semua lampu di siang terik" }
+          ],
+          "correctAnswer": "b",
+          "explanation": "Mematikan alat listrik saat tidak dipakai menghemat energi dan menjaga tagihan listrik tetap hemat."
+        }
+      ],
+      "challengeQuestions": [
+        {
+          "id": "g3-ipas-2-c1",
+          "type": "multiple-choice",
+          "prompt": "Kincir angin yang berputar kencang saat ditiup angin membuktikan bahwa...",
+          "options": [
+            { "id": "a", "label": "Angin yang bergerak memiliki energi gerak" },
+            { "id": "b", "label": "Kertas bisa menyala tanpa api" },
+            { "id": "c", "label": "Angin berubah menjadi batu" },
+            { "id": "d", "label": "Kincir memiliki baterai tersembunyi" }
+          ],
+          "correctAnswer": "a",
+          "explanation": "Udara yang bergerak (angin) memiliki energi yang dapat menggerakkan baling-baling kincir atau layangan."
+        },
+        {
+          "id": "g3-ipas-2-c2",
+          "type": "multiple-choice",
+          "prompt": "Saat kamu menggosok-gosokkan kedua telapak tangan dengan cepat, tangan terasa hangat. Perubahan energi yang terjadi adalah...",
+          "options": [
+            { "id": "a", "label": "Cahaya menjadi bunyi" },
+            { "id": "b", "label": "Gerak menjadi panas" },
+            { "id": "c", "label": "Listrik menjadi cahaya" },
+            { "id": "d", "label": "Panas menjadi dingin" }
+          ],
+          "correctAnswer": "b",
+          "explanation": "Gerakan gesekan kedua tangan menghasilkan energi panas!"
+        },
+        {
+          "id": "g3-ipas-2-c3",
+          "type": "true-false",
+          "prompt": "Benar atau Salah: Panel surya di atap rumah memanfaatkan energi cahaya matahari untuk menghasilkan listrik.",
+          "options": [
+            { "id": "true", "label": "Benar", "emoji": "✅" },
+            { "id": "false", "label": "Salah", "emoji": "❌" }
+          ],
+          "correctAnswer": "true",
+          "explanation": "Benar! Panel surya mengubah energi cahaya matahari menjadi energi listrik yang ramah lingkungan."
+        }
+      ],
+      "rewards": {
+        "xp": 65,
+        "badgeId": "g3-ipas-explorer-2",
+        "badgeName": "Penjaga Energi"
+      }
+    },
+    {
+      "id": "g3-ipas-directions-maps",
+      "subjectId": "ipas",
+      "order": 3,
+      "icon": "🧭",
+      "title": "Arah Mata Angin dan Denah Lingkungan",
+      "englishTitle": "Directions & Simple Maps",
+      "description": "Mengenal 4 arah mata angin utama serta membaca denah sederhana rumah dan sekolah.",
+      "estimatedMinutes": 8,
+      "learningObjectives": [
+        "Menyebutkan arah mata angin Utara, Selatan, Timur, dan Barat.",
+        "Membaca posisi tempat pada denah sederhana."
+      ],
+      "introduction": "Di sebelah mana matahari terbit setiap pagi? Yuk kenali arah mata angin dan membaca denah bersama Kiko!",
+      "learningContent": [
+        {
+          "title": "Empat Arah Mata Angin Utama",
+          "text": "Empat arah utama pada kompas adalah Utara (atas pada peta), Selatan (bawah), Timur (kanan, tempat matahari terbit), dan Barat (kiri, tempat matahari terbenam).",
+          "visual": {
+            "type": "comparison-cards",
+            "cards": [
+              { "emoji": "⬆️", "label": "Utara (Atas)", "english": "North" },
+              { "emoji": "⬇️", "label": "Selatan (Bawah)", "english": "South" },
+              { "emoji": "➡️", "label": "Timur (Terbit)", "english": "East" },
+              { "emoji": "⬅️", "label": "Barat (Terbenam)", "english": "West" }
+            ],
+            "caption": "Jika kamu menghadap ke Timur (matahari terbit), maka Barat ada di belakangmu!"
+          },
+          "vocabulary": [
+            { "id": "Mata Angin", "en": "Compass Directions" },
+            { "id": "Denah", "en": "Floor Plan / Map" }
+          ],
+          "tip": "Pada denah atau peta, tanda panah bertuliskan 'U' selalu menunjuk ke arah Utara!"
+        },
+        {
+          "title": "Fungsi Denah Lingkungan",
+          "text": "Denah adalah gambar sederhana yang menunjukkan letak ruang, rumah, atau jalan agar kita tidak tersesat saat mencari suatu tempat.",
+          "visual": {
+            "type": "scene-card",
+            "emoji": "🗺️🏫",
+            "title": "Denah Sekolah",
+            "subtitle": "Perpustakaan di sebelah utara lapangan, dan kantin di sebelah timur ruang kelas."
+          },
+          "vocabulary": [
+            { "id": "Kompas", "en": "Compass" },
+            { "id": "Utara", "en": "North" }
+          ],
+          "tip": "Perhatikan letak jalan utama dan petunjuk arah 'U' sebelum membaca denah!"
+        }
+      ],
+      "interactiveActivity": {
+        "type": "match-pairs",
+        "title": "Cocokkan Arah Mata Angin!",
+        "instructions": "Pasangkan petunjuk di kiri dengan arah mata angin yang benar di kanan!",
+        "pairs": [
+          { "left": "Arah matahari terbit pagi", "leftEmoji": "🌅", "right": "Timur", "rightEmoji": "➡️" },
+          { "left": "Arah matahari terbenam sore", "leftEmoji": "🌇", "right": "Barat", "rightEmoji": "⬅️" },
+          { "left": "Lawan arah Selatan", "leftEmoji": "🧭", "right": "Utara", "rightEmoji": "⬆️" },
+          { "left": "Bagian bawah pada peta standar", "leftEmoji": "🗺️", "right": "Selatan", "rightEmoji": "⬇️" }
+        ],
+        "successMessage": "Hebat! Kamu tidak akan tersesat karena sudah paham arah mata angin!"
+      },
+      "practiceQuestions": [
+        {
+          "id": "g3-ipas-3-p1",
+          "type": "multiple-choice",
+          "prompt": "Alat yang digunakan oleh pelaut atau pendaki gunung untuk menunjukkan arah mata angin adalah...",
+          "options": [
+            { "id": "a", "label": "Penggaris" },
+            { "id": "b", "label": "Kompas" },
+            { "id": "c", "label": "Termometer" },
+            { "id": "d", "label": "Timbangan" }
+          ],
+          "correctAnswer": "b",
+          "explanation": "Kompas memiliki jarum magnet yang selalu menunjuk arah utara dan selatan."
+        },
+        {
+          "id": "g3-ipas-3-p2",
+          "type": "multiple-choice",
+          "prompt": "Pada pagi hari, matahari selalu terbit dari sebelah...",
+          "options": [
+            { "id": "a", "label": "Barat" },
+            { "id": "b", "label": "Utara" },
+            { "id": "c", "label": "Timur" },
+            { "id": "d", "label": "Selatan" }
+          ],
+          "correctAnswer": "c",
+          "explanation": "Matahari terbit di sebelah Timur dan terbenam di sebelah Barat."
+        },
+        {
+          "id": "g3-ipas-3-p3",
+          "type": "true-false",
+          "prompt": "Benar atau Salah: Denah berguna untuk membantu kita menemukan letak suatu ruangan atau alamat dengan mudah.",
+          "options": [
+            { "id": "true", "label": "Benar", "emoji": "✅" },
+            { "id": "false", "label": "Salah", "emoji": "❌" }
+          ],
+          "correctAnswer": "true",
+          "explanation": "Benar! Denah menggambarkan posisi bangunan, jalan, atau ruangan secara sederhana."
+        },
+        {
+          "id": "g3-ipas-3-p4",
+          "type": "image-based",
+          "prompt": "Jika arah Utara berada di atas denah, maka arah Selatan berada di...",
+          "visual": {
+            "type": "scene-card",
+            "emoji": "🧭",
+            "title": "Utara di atas (U ↑)"
+          },
+          "options": [
+            { "id": "a", "label": "Bawah" },
+            { "id": "b", "label": "Kanan" },
+            { "id": "c", "label": "Kiri" },
+            { "id": "d", "label": "Samping kanan atas" }
+          ],
+          "correctAnswer": "a",
+          "explanation": "Selatan selalu berlawanan dengan Utara, sehingga berada di bagian bawah denah."
+        },
+        {
+          "id": "g3-ipas-3-p5",
+          "type": "multiple-choice",
+          "prompt": "Jika kamu berdiri menghadap tepat ke arah UTARA, maka tangan kananmu menunjuk ke arah...",
+          "options": [
+            { "id": "a", "label": "Barat" },
+            { "id": "b", "label": "Timur" },
+            { "id": "c", "label": "Selatan" },
+            { "id": "d", "label": "Utara" }
+          ],
+          "correctAnswer": "b",
+          "explanation": "Saat menghadap ke Utara, sisi kanan adalah Timur dan sisi kiri adalah Barat."
+        }
+      ],
+      "challengeQuestions": [
+        {
+          "id": "g3-ipas-3-c1",
+          "type": "multiple-choice",
+          "prompt": "Rumah Dino menghadap ke selatan. Jika Dino keluar rumah lalu berjalan lurus ke sebelah kanannya, ke arah manakah Dino berjalan?",
+          "options": [
+            { "id": "a", "label": "Timur" },
+            { "id": "b", "label": "Barat" },
+            { "id": "c", "label": "Utara" },
+            { "id": "d", "label": "Selatan" }
+          ],
+          "correctAnswer": "b",
+          "explanation": "Saat menghadap ke Selatan, sebelah kiri adalah Timur dan sebelah kanan adalah Barat."
+        },
+        {
+          "id": "g3-ipas-3-c2",
+          "type": "multiple-choice",
+          "prompt": "Pada denah sekolah, Kantin berada di sebelah timur Lapangan. Artinya jika dari Kantin ingin ke Lapangan, kita berjalan ke arah...",
+          "options": [
+            { "id": "a", "label": "Barat" },
+            { "id": "b", "label": "Timur" },
+            { "id": "c", "label": "Utara" },
+            { "id": "d", "label": "Selatan" }
+          ],
+          "correctAnswer": "a",
+          "explanation": "Karena Kantin di sebelah timur Lapangan, maka dari Kantin menuju Lapangan harus berjalan ke arah berlawanan, yaitu Barat."
+        },
+        {
+          "id": "g3-ipas-3-c3",
+          "type": "true-false",
+          "prompt": "Benar atau Salah: Bayangan tubuhmu pada pagi hari pukul 07.00 akan jatuh mengarah ke sebelah Barat.",
+          "options": [
+            { "id": "true", "label": "Benar", "emoji": "✅" },
+            { "id": "false", "label": "Salah", "emoji": "❌" }
+          ],
+          "correctAnswer": "true",
+          "explanation": "Benar! Karena matahari pagi berada di Timur, bayangan benda selalu jatuh ke arah berlawanan yaitu Barat."
+        }
+      ],
+      "rewards": {
+        "xp": 65,
+        "badgeId": "g3-ipas-explorer-3",
+        "badgeName": "Navigator Cilik"
+      }
+    }
+  ]
+}

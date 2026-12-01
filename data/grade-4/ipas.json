@@ -1,0 +1,542 @@
+{
+  "gradeId": "grade-4",
+  "subjectId": "ipas",
+  "subjectName": "IPAS",
+  "topics": [
+    {
+      "id": "g4-ipas-plant-photosynthesis",
+      "subjectId": "ipas",
+      "order": 1,
+      "icon": "🌿",
+      "title": "Fotosintesis dan Perkembangbiakan Tumbuhan",
+      "englishTitle": "Photosynthesis & Plants",
+      "description": "Memahami bagaimana tumbuhan hijau memasak makanan sendiri melalui fotosintesis dan cara penyerbukan.",
+      "estimatedMinutes": 10,
+      "learningObjectives": [
+        "Menjelaskan bahan dan hasil proses fotosintesis pada tumbuhan hijau.",
+        "Mengenal bagian bunga serta proses penyerbukan."
+      ],
+      "introduction": "Mengapa daun berwarna hijau dan bisa menghasilkan oksigen yang kita hirup? Ayo pelajari dapur ajaib tumbuhan!",
+      "learningContent": [
+        {
+          "title": "Fotosintesis: Cara Tumbuhan Memasak Makanan",
+          "text": "Tumbuhan hijau berdaun berklorofil memasak makanannya sendiri dibantu cahaya matahari. Bahannya adalah air (dari akar) dan karbon dioksida (dari udara), lalu menghasilkan makanan (karbohidrat) dan oksigen!",
+          "visual": {
+            "type": "comparison-cards",
+            "cards": [
+              { "emoji": "💧", "label": "Air + CO₂ (Bahan)", "english": "Water & CO2" },
+              { "emoji": "☀️", "label": "Cahaya Matahari + Klorofil", "english": "Sunlight" },
+              { "emoji": "🌬️", "label": "Hasil: Makanan + Oksigen", "english": "Glucose & Oxygen" }
+            ],
+            "caption": "Oksigen hasil fotosintesis sangat penting bagi manusia dan hewan untuk bernapas!"
+          },
+          "vocabulary": [
+            { "id": "Fotosintesis", "en": "Photosynthesis" },
+            { "id": "Oksigen", "en": "Oxygen" }
+          ],
+          "tip": "Fotosintesis umumnya terjadi pada siang hari saat ada cahaya matahari!"
+        },
+        {
+          "title": "Penyerbukan pada Bunga",
+          "text": "Bunga adalah alat perkembangbiakan tumbuhan berbiji. Penyerbukan terjadi saat serbuk sari jatuh ke kepala putik—sering dibantu oleh angin, lebah, atau kupu-kupu!",
+          "visual": {
+            "type": "scene-card",
+            "emoji": "🌺🐝",
+            "title": "Serbuk Sari → Kepala Putik",
+            "subtitle": "Setelah penyerbukan dan pembuahan, bunga berkembang menjadi buah yang berisi biji!"
+          },
+          "vocabulary": [
+            { "id": "Penyerbukan", "en": "Pollination" },
+            { "id": "Klorofil", "en": "Chlorophyll" }
+          ],
+          "tip": "Jangan memetik bunga sembarangan karena bunga membantu menghasilkan biji dan buah baru!"
+        }
+      ],
+      "interactiveActivity": {
+        "type": "classify-bins",
+        "title": "Pilah Bahan & Hasil Fotosintesis!",
+        "instructions": "Tentukan apakah komponen berikut termasuk Bahan yang Dibutuhkan atau Hasil Fotosintesis!",
+        "bins": [
+          { "id": "bahan", "label": "Bahan / Syarat Dibutuhkan", "emoji": "📥" },
+          { "id": "hasil", "label": "Hasil Fotosintesis", "emoji": "🎁" }
+        ],
+        "items": [
+          { "emoji": "💧", "label": "Air dari tanah", "binId": "bahan", "feedback": "Benar! Air diserap akar untuk bahan fotosintesis." },
+          { "emoji": "🌬️", "label": "Gas Oksigen (O₂)", "binId": "hasil", "feedback": "Tepat! Tumbuhan melepaskan oksigen ke udara." },
+          { "emoji": "🌫️", "label": "Karbon Dioksida (CO₂)", "binId": "bahan", "feedback": "Hebat! Daun menyerap CO₂ melalui stomata." },
+          { "emoji": "🍠", "label": "Karbohidrat (Makanan Tumbuhan)", "binId": "hasil", "feedback": "Bagus! Makanan hasil fotosintesis diedarkan ke seluruh tumbuhan." }
+        ],
+        "successMessage": "Hebat! Kamu memahami proses fotosintesis dengan sangat baik!"
+      },
+      "practiceQuestions": [
+        {
+          "id": "g4-ipas-1-p1",
+          "type": "multiple-choice",
+          "prompt": "Zat hijau daun yang berfungsi menangkap cahaya matahari saat fotosintesis disebut...",
+          "options": [
+            { "id": "a", "label": "Klorofil" },
+            { "id": "b", "label": "Oksigen" },
+            { "id": "c", "label": "Putik" },
+            { "id": "d", "label": "Nektar" }
+          ],
+          "correctAnswer": "a",
+          "explanation": "Klorofil adalah pigmen hijau pada daun yang menyerap energi cahaya matahari."
+        },
+        {
+          "id": "g4-ipas-1-p2",
+          "type": "multiple-choice",
+          "prompt": "Gas yang dilepaskan tumbuhan ke udara sebagai hasil fotosintesis dan dibutuhkan manusia untuk bernapas adalah...",
+          "options": [
+            { "id": "a", "label": "Karbon dioksida" },
+            { "id": "b", "label": "Oksigen" },
+            { "id": "c", "label": "Asap" },
+            { "id": "d", "label": "Nitrogen cair" }
+          ],
+          "correctAnswer": "b",
+          "explanation": "Tumbuhan hijau menghasilkan oksigen (O₂) yang membuat udara segar untuk bernapas."
+        },
+        {
+          "id": "g4-ipas-1-p3",
+          "type": "true-false",
+          "prompt": "Benar atau Salah: Penyerbukan adalah peristiwa jatuhnya serbuk sari di atas kepala putik.",
+          "options": [
+            { "id": "true", "label": "Benar", "emoji": "✅" },
+            { "id": "false", "label": "Salah", "emoji": "❌" }
+          ],
+          "correctAnswer": "true",
+          "explanation": "Benar! Serbuk sari berasal dari benang sari (alat jantan) menuju kepala putik (alat betina)."
+        },
+        {
+          "id": "g4-ipas-1-p4",
+          "type": "image-based",
+          "prompt": "Mengapa kelopak bunga banyak yang berwarna cerah dan menghasilkan nektar manis?",
+          "visual": {
+            "type": "scene-card",
+            "emoji": "🌻🦋",
+            "title": "Bunga Mekar Berwarna Cerah"
+          },
+          "options": [
+            { "id": "a", "label": "Untuk menarik serangga agar membantu penyerbukan" },
+            { "id": "b", "label": "Untuk menakut-nakuti matahari" },
+            { "id": "c", "label": "Agar daun berubah menjadi akar" },
+            { "id": "d", "label": "Supaya tidak perlu disiram" }
+          ],
+          "correctAnswer": "a",
+          "explanation": "Warna cerah dan nektar menarik lebah atau kupu-kupu sehingga membantu memindahkan serbuk sari."
+        },
+        {
+          "id": "g4-ipas-1-p5",
+          "type": "multiple-choice",
+          "prompt": "Bagian tumbuhan yang berfungsi mengangkut air dari akar menuju daun adalah...",
+          "options": [
+            { "id": "a", "label": "Batang" },
+            { "id": "b", "label": "Mahkota bunga" },
+            { "id": "c", "label": "Biji" },
+            { "id": "d", "label": "Duri" }
+          ],
+          "correctAnswer": "a",
+          "explanation": "Batang memiliki pembuluh pengangkut yang menyalurkan air ke daun dan hasil makanan ke seluruh tumbuhan."
+        }
+      ],
+      "challengeQuestions": [
+        {
+          "id": "g4-ipas-1-c1",
+          "type": "multiple-choice",
+          "prompt": "Sebuah daun hijau ditutup sebagian dengan kertas timah hitam selama 3 hari terkena matahari. Bagian daun yang tertutup kertas itu tidak menghasilkan pati/karbohidrat karena...",
+          "options": [
+            { "id": "a", "label": "Bagian itu tidak menerima cahaya matahari untuk berfotosintesis" },
+            { "id": "b", "label": "Akar berhenti menyerap air" },
+            { "id": "c", "label": "Daun berubah menjadi bunga" },
+            { "id": "d", "label": "Udara di luar terlalu sejuk" }
+          ],
+          "correctAnswer": "a",
+          "explanation": "Cahaya matahari adalah syarat mutlak fotosintesis; bagian yang tertutup tidak bisa melakukan fotosintesis."
+        },
+        {
+          "id": "g4-ipas-1-c2",
+          "type": "multiple-choice",
+          "prompt": "Mengapa menanam banyak pohon di kota besar sangat bermanfaat bagi kesehatan warga?",
+          "options": [
+            { "id": "a", "label": "Pohon menyerap karbon dioksida dan menghasilkan oksigen segar" },
+            { "id": "b", "label": "Pohon membuat jalanan semakin macet" },
+            { "id": "c", "label": "Pohon menghalangi turunnya hujan" },
+            { "id": "d", "label": "Pohon menghasilkan asap kendaraan" }
+          ],
+          "correctAnswer": "a",
+          "explanation": "Tumbuhan hijau menyerap gas CO₂ dari udara dan melepaskan oksigen sekaligus menyejukkan lingkungan."
+        },
+        {
+          "id": "g4-ipas-1-c3",
+          "type": "true-false",
+          "prompt": "Benar atau Salah: Cadangan makanan hasil fotosintesis pada singkong disimpan di dalam akar (umbi akar).",
+          "options": [
+            { "id": "true", "label": "Benar", "emoji": "✅" },
+            { "id": "false", "label": "Salah", "emoji": "❌" }
+          ],
+          "correctAnswer": "true",
+          "explanation": "Benar! Singkong dan wortel menyimpan cadangan makanan di umbi akar, sedangkan kentang di umbi batang."
+        }
+      ],
+      "rewards": {
+        "xp": 75,
+        "badgeId": "g4-ipas-explorer-1",
+        "badgeName": "Ahli Fotosintesis"
+      }
+    },
+    {
+      "id": "g4-ipas-forces-motion",
+      "subjectId": "ipas",
+      "order": 2,
+      "icon": "🧲",
+      "title": "Gaya dan Pengaruhnya terhadap Gerak",
+      "englishTitle": "Forces & Motion",
+      "description": "Mengenal gaya otot, gaya gesek, gaya gravitasi, dan gaya magnet beserta pengaruhnya pada benda.",
+      "estimatedMinutes": 10,
+      "learningObjectives": [
+        "Menyebutkan jenis-jenis gaya: otot, gesek, gravitasi, dan magnet.",
+        "Menjelaskan pengaruh gaya terhadap arah, kecepatan, dan bentuk benda."
+      ],
+      "introduction": "Mengapa bola yang dilempar ke atas selalu jatuh kembali ke tanah? Ayo pelajari berbagai gaya di alam!",
+      "learningContent": [
+        {
+          "title": "Apa yang Dapat Dilakukan Gaya?",
+          "text": "Gaya adalah tarikan atau dorongan. Gaya dapat membuat benda diam menjadi bergerak, benda bergerak berhenti, mengubah arah gerak, atau mengubah bentuk benda!",
+          "visual": {
+            "type": "comparison-cards",
+            "cards": [
+              { "emoji": "⚽", "label": "Menggerakkan Bola" },
+              { "emoji": "🛑", "label": "Menghentikan Sepeda" },
+              { "emoji": "🏺", "label": "Mengubah Bentuk Plastisin" }
+            ],
+            "caption": "Setiap dorongan atau tarikan mengubah keadaan atau bentuk benda."
+          },
+          "vocabulary": [
+            { "id": "Gaya", "en": "Force" },
+            { "id": "Gaya Gesek", "en": "Friction" }
+          ],
+          "tip": "Mendorong meja dan menarik pintu adalah contoh gaya otot!"
+        },
+        {
+          "title": "Gaya Gravitasi, Gesek, dan Magnet",
+          "text": "Gravitasi menarik benda ke pusat bumi. Gaya gesek memperlambat benda yang bergesekan (seperti rem sepeda). Gaya magnet menarik benda logam tertentu seperti besi dan baja!",
+          "visual": {
+            "type": "comparison-cards",
+            "cards": [
+              { "emoji": "🍎", "label": "Gravitasi (Jatuh ke Bawah)", "english": "Gravity" },
+              { "emoji": "👟", "label": "Gaya Gesek (Alas Sepatu)", "english": "Friction" },
+              { "emoji": "🧲", "label": "Magnet (Menarik Besi)", "english": "Magnetism" }
+            ],
+            "caption": "Sol sepatu bergerigi memperbesar gaya gesek agar kita tidak terpeleset!"
+          },
+          "vocabulary": [
+            { "id": "Gravitasi", "en": "Gravity" },
+            { "id": "Magnet", "en": "Magnet" }
+          ],
+          "tip": "Kutub magnet yang sama saling tolak-menolak, sedangkan kutub berbeda saling tarik-menarik!"
+        }
+      ],
+      "interactiveActivity": {
+        "type": "match-pairs",
+        "title": "Pasangkan Peristiwa dengan Jenis Gayanya!",
+        "instructions": "Ketuk peristiwa di kiri lalu cocokkan dengan gaya yang bekerja di kanan!",
+        "pairs": [
+          { "left": "Buah mangga jatuh ke tanah", "leftEmoji": "🥭", "right": "Gaya Gravitasi", "rightEmoji": "🌍" },
+          { "left": "Paku menempel di ujung magnet", "leftEmoji": "📌", "right": "Gaya Magnet", "rightEmoji": "🧲" },
+          { "left": "Rem menghentikan laju sepeda", "leftEmoji": "🚲", "right": "Gaya Gesek", "rightEmoji": "🛑" },
+          { "left": "Mendorong gerobak", "leftEmoji": "🛒", "right": "Gaya Otot", "rightEmoji": "💪" }
+        ],
+        "successMessage": "Keren! Kamu mengenali semua jenis gaya dalam kehidupan sehari-hari!"
+      },
+      "practiceQuestions": [
+        {
+          "id": "g4-ipas-2-p1",
+          "type": "multiple-choice",
+          "prompt": "Gaya yang menyebabkan benda-benda di bumi selalu jatuh mengarah ke bawah adalah...",
+          "options": [
+            { "id": "a", "label": "Gaya magnet" },
+            { "id": "b", "label": "Gaya gravitasi bumi" },
+            { "id": "c", "label": "Gaya pegas" },
+            { "id": "d", "label": "Gaya listrik" }
+          ],
+          "correctAnswer": "b",
+          "explanation": "Gravitasi bumi menarik seluruh benda menuju ke pusat bumi (ke bawah)."
+        },
+        {
+          "id": "g4-ipas-2-p2",
+          "type": "multiple-choice",
+          "prompt": "Benda di bawah ini yang DAPAT ditarik kuat oleh magnet adalah...",
+          "options": [
+            { "id": "a", "label": "Penghapus karet" },
+            { "id": "b", "label": "Klip kertas dari besi" },
+            { "id": "c", "label": "Penggaris plastik" },
+            { "id": "d", "label": "Potongan kertas" }
+          ],
+          "correctAnswer": "b",
+          "explanation": "Magnet menarik benda-benda magnetis berbahan logam seperti besi dan baja."
+        },
+        {
+          "id": "g4-ipas-2-p3",
+          "type": "true-false",
+          "prompt": "Benar atau Salah: Ketika kita menekan plastisin hingga berubah menjadi bentuk binatang, itu membuktikan gaya dapat mengubah bentuk benda.",
+          "options": [
+            { "id": "true", "label": "Benar", "emoji": "✅" },
+            { "id": "false", "label": "Salah", "emoji": "❌" }
+          ],
+          "correctAnswer": "true",
+          "explanation": "Benar! Tekanan otot tangan mengubah bentuk plastisin."
+        },
+        {
+          "id": "g4-ipas-2-p4",
+          "type": "image-based",
+          "prompt": "Mengapa telapak sepatu olahraga dibuat bergerigi atau beralur?",
+          "visual": {
+            "type": "scene-card",
+            "emoji": "👟",
+            "title": "Alas Sepatu Beralur"
+          },
+          "options": [
+            { "id": "a", "label": "Memperbesar gaya gesek agar tidak mudah terpeleset" },
+            { "id": "b", "label": "Menghilangkan gaya gravitasi" },
+            { "id": "c", "label": "Membuat sepatu bisa terbang" },
+            { "id": "d", "label": "Agar sepatu menarik paku" }
+          ],
+          "correctAnswer": "a",
+          "explanation": "Permukaan kasar dan beralur memperbesar gaya gesek dengan lantai sehingga tidak licin."
+        },
+        {
+          "id": "g4-ipas-2-p5",
+          "type": "multiple-choice",
+          "prompt": "Penjaga gawang menangkap bola yang ditendang ke gawang. Peristiwa ini menunjukkan gaya dapat...",
+          "options": [
+            { "id": "a", "label": "Membuat benda bergerak menjadi diam/berhenti" },
+            { "id": "b", "label": "Membuat bola hilang" },
+            { "id": "c", "label": "Menghasilkan panas matahari" },
+            { "id": "d", "label": "Mengubah bola menjadi batu" }
+          ],
+          "correctAnswer": "a",
+          "explanation": "Tangkapan kiper memberikan gaya berlawanan arah sehingga bola yang melaju kencang berhenti."
+        }
+      ],
+      "challengeQuestions": [
+        {
+          "id": "g4-ipas-2-c1",
+          "type": "multiple-choice",
+          "prompt": "Beno mendorong kotak mainan di atas lantai keramik licin dan di atas karpet berbulu. Di mana kotak lebih mudah meluncur?",
+          "options": [
+            { "id": "a", "label": "Di atas keramik licin, karena gaya geseknya lebih kecil" },
+            { "id": "b", "label": "Di atas karpet berbulu, karena lebih kasar" },
+            { "id": "c", "label": "Sama saja di kedua tempat" },
+            { "id": "d", "label": "Tidak bisa bergerak di keramik" }
+          ],
+          "correctAnswer": "a",
+          "explanation": "Permukaan halus memiliki gaya gesek lebih kecil sehingga benda lebih mudah bergeser."
+        },
+        {
+          "id": "g4-ipas-2-c2",
+          "type": "multiple-choice",
+          "prompt": "Jika dua magnet didekatkan dengan kutub Utara bertemu kutub Utara, apa yang terjadi?",
+          "options": [
+            { "id": "a", "label": "Saling tarik-menarik erat" },
+            { "id": "b", "label": "Saling tolak-menolak" },
+            { "id": "c", "label": "Magnet kehilangan sifatnya" },
+            { "id": "d", "label": "Berubah menjadi plastik" }
+          ],
+          "correctAnswer": "b",
+          "explanation": "Kutub magnet yang senama (Utara-Utara atau Selatan-Selatan) akan saling tolak-menolak."
+        },
+        {
+          "id": "g4-ipas-2-c3",
+          "type": "true-false",
+          "prompt": "Benar atau Salah: Pemberian minyak pelumas (oli) pada rantai sepeda bertujuan untuk memperkecil gaya gesek agar kayuhan ringan.",
+          "options": [
+            { "id": "true", "label": "Benar", "emoji": "✅" },
+            { "id": "false", "label": "Salah", "emoji": "❌" }
+          ],
+          "correctAnswer": "true",
+          "explanation": "Benar! Pelumas melicinkan rantai agar gesekan berkurang dan rantai tidak cepat aus."
+        }
+      ],
+      "rewards": {
+        "xp": 75,
+        "badgeId": "g4-ipas-explorer-2",
+        "badgeName": "Fisikawan Cilik"
+      }
+    },
+    {
+      "id": "g4-ipas-cultural-diversity",
+      "subjectId": "ipas",
+      "order": 3,
+      "icon": "🎭",
+      "title": "Keragaman Budaya dan Kearifan Lokal",
+      "englishTitle": "Cultural Diversity",
+      "description": "Mengenal kekayaan budaya Indonesia (rumah adat, tarian, alat musik, bahasa) dan semboyan Bhinneka Tunggal Ika.",
+      "estimatedMinutes": 9,
+      "learningObjectives": [
+        "Mengenal contoh keragaman budaya dari berbagai daerah di Indonesia.",
+        "Menunjukkan sikap menghargai keragaman sesuai semboyan Bhinneka Tunggal Ika."
+      ],
+      "introduction": "Dari Sabang sampai Merauke, Indonesia kaya akan tarian, alat musik, dan rumah adat yang indah! Yuk kita kenali!",
+      "learningContent": [
+        {
+          "title": "Kekayaan Budaya Nusantara",
+          "text": "Indonesia terdiri dari ribuan pulau dan ratusan suku bangsa. Setiap daerah punya ciri khas seperti rumah adat (Rumah Gadang, Tongkonan, Honai), tarian (Tari Saman, Tari Pendet), dan alat musik (Angklung, Gamelan, Sasando).",
+          "visual": {
+            "type": "comparison-cards",
+            "cards": [
+              { "emoji": "🎵", "label": "Angklung (Jawa Barat)" },
+              { "emoji": "🏠", "label": "Rumah Gadang (Sumbar)" },
+              { "emoji": "💃", "label": "Tari Saman (Aceh)" }
+            ],
+            "caption": "Keragaman budaya adalah kekayaan bangsa yang harus kita lestarikan!"
+          },
+          "vocabulary": [
+            { "id": "Budaya", "en": "Culture" },
+            { "id": "Keragaman", "en": "Diversity" }
+          ],
+          "tip": "Kita dapat bangga pada budaya daerah sendiri sekaligus menghormati budaya daerah lain!"
+        },
+        {
+          "title": "Makna Bhinneka Tunggal Ika",
+          "text": "Semboyan negara Indonesia adalah 'Bhinneka Tunggal Ika' yang artinya 'Berbeda-beda tetapi tetap satu jua'. Perbedaan bukan alasan untuk bertengkar, melainkan kekuatan untuk bersatu!",
+          "visual": {
+            "type": "scene-card",
+            "emoji": "🇮🇩🤝",
+            "title": "Bhinneka Tunggal Ika",
+            "subtitle": "Berbeda bahasa daerah, suku, dan adat istiadat, namun tetap satu bangsa Indonesia!"
+          },
+          "vocabulary": [
+            { "id": "Persatuan", "en": "Unity" },
+            { "id": "Toleransi", "en": "Tolerance" }
+          ],
+          "tip": "Bahasa Indonesia adalah bahasa persatuan yang menyatukan seluruh rakyat Indonesia!"
+        }
+      ],
+      "interactiveActivity": {
+        "type": "match-pairs",
+        "title": "Cocokkan Budaya dengan Daerah Asalnya!",
+        "instructions": "Ketuk warisan budaya di kiri, lalu pasangkan dengan daerah asalnya di kanan!",
+        "pairs": [
+          { "left": "Alat musik Angklung", "leftEmoji": "🎋", "right": "Jawa Barat", "rightEmoji": "🏔️" },
+          { "left": "Tari Kecak & Pendet", "leftEmoji": "💃", "right": "Bali", "rightEmoji": "🏝️" },
+          { "left": "Rumah Gadang", "leftEmoji": "🏠", "right": "Sumatera Barat", "rightEmoji": "🌴" },
+          { "left": "Tari Saman", "leftEmoji": "👏", "right": "Aceh", "rightEmoji": "🕌" }
+        ],
+        "successMessage": "Hebat! Kamu mengenal kekayaan budaya dari berbagai daerah Indonesia!"
+      },
+      "practiceQuestions": [
+        {
+          "id": "g4-ipas-3-p1",
+          "type": "multiple-choice",
+          "prompt": "Arti dari semboyan bangsa Indonesia 'Bhinneka Tunggal Ika' adalah...",
+          "options": [
+            { "id": "a", "label": "Semua harus sama persis" },
+            { "id": "b", "label": "Berbeda-beda tetapi tetap satu jua" },
+            { "id": "c", "label": "Satu bahasa daerah saja" },
+            { "id": "d", "label": "Bersaing antar daerah" }
+          ],
+          "correctAnswer": "b",
+          "explanation": "Bhinneka Tunggal Ika menegaskan bahwa meski beragam suku dan budaya, kita tetap satu bangsa Indonesia."
+        },
+        {
+          "id": "g4-ipas-3-p2",
+          "type": "multiple-choice",
+          "prompt": "Alat musik tradisional dari bambu yang dimainkan dengan cara digoyangkan dan berasal dari Jawa Barat adalah...",
+          "options": [
+            { "id": "a", "label": "Sasando" },
+            { "id": "b", "label": "Angklung" },
+            { "id": "c", "label": "Tifa" },
+            { "id": "d", "label": "Kolintang" }
+          ],
+          "correctAnswer": "b",
+          "explanation": "Angklung adalah alat musik bambu khas Jawa Barat yang telah diakui UNESCO sebagai warisan dunia."
+        },
+        {
+          "id": "g4-ipas-3-p3",
+          "type": "true-false",
+          "prompt": "Benar atau Salah: Bahasa Indonesia berfungsi sebagai bahasa persatuan saat warga dari berbagai daerah berkomunikasi.",
+          "options": [
+            { "id": "true", "label": "Benar", "emoji": "✅" },
+            { "id": "false", "label": "Salah", "emoji": "❌" }
+          ],
+          "correctAnswer": "true",
+          "explanation": "Benar! Bahasa Indonesia memudahkan komunikasi antar warga dari suku dan bahasa daerah berbeda."
+        },
+        {
+          "id": "g4-ipas-3-p4",
+          "type": "multiple-choice",
+          "prompt": "Salah satu cara siswa melestarikan budaya Indonesia di sekolah adalah...",
+          "options": [
+            { "id": "a", "label": "Malu memakai pakaian batik" },
+            { "id": "b", "label": "Ikut berlatih tari daerah atau memainkan alat musik tradisional" },
+            { "id": "c", "label": "Mengejek logat bicara teman" },
+            { "id": "d", "label": "Melupakan lagu daerah" }
+          ],
+          "correctAnswer": "b",
+          "explanation": "Mempelajari dan mempraktikkan seni daerah menjaga budaya Nusantara tetap hidup."
+        },
+        {
+          "id": "g4-ipas-3-p5",
+          "type": "image-based",
+          "prompt": "Saat temanmu membawa makanan khas daerahnya yang belum pernah kamu cicipi, sikapmu yang baik adalah...",
+          "visual": {
+            "type": "scene-card",
+            "emoji": "🍛🤝",
+            "title": "Berbagi Makanan Tradisional"
+          },
+          "options": [
+            { "id": "a", "label": "Menghargainya dengan sopan dan mengucapkan terima kasih" },
+            { "id": "b", "label": "Mengatakan makanannya aneh di depan semua orang" },
+            { "id": "c", "label": "Membuang makanannya" },
+            { "id": "d", "label": "Menertawakan asal daerahnya" }
+          ],
+          "correctAnswer": "a",
+          "explanation": "Menghargai kuliner dan budaya daerah teman mencerminkan sikap toleransi."
+        }
+      ],
+      "challengeQuestions": [
+        {
+          "id": "g4-ipas-3-c1",
+          "type": "multiple-choice",
+          "prompt": "Mengapa bentuk rumah adat di Indonesia berbeda-beda (misalnya rumah panggung di Kalimantan atau Honai di Papua)?",
+          "options": [
+            { "id": "a", "label": "Menyesuaikan kondisi alam, iklim, dan bahan bangunan setempat" },
+            { "id": "b", "label": "Karena tukangnya lupa bentuk rumah lain" },
+            { "id": "c", "label": "Karena semua daerah punya cuaca yang sama persis" },
+            { "id": "d", "label": "Hanya untuk hiasan sementara" }
+          ],
+          "correctAnswer": "a",
+          "explanation": "Kearifan lokal menyesuaikan bangunan dengan alam: rumah panggung melindungi dari banjir/hewan liar, Honai menjaga kehangatan di pegunungan Papua."
+        },
+        {
+          "id": "g4-ipas-3-c2",
+          "type": "multiple-choice",
+          "prompt": "Jika kelasmu terdiri dari teman-teman dengan latar belakang suku berbeda, cara menjaga kekompakan saat tugas kelompok adalah...",
+          "options": [
+            { "id": "a", "label": "Hanya mau bekerja dengan teman satu suku" },
+            { "id": "b", "label": "Membagi tugas secara adil dan saling mendengarkan pendapat" },
+            { "id": "c", "label": "Memaksakan pendapat sendiri" },
+            { "id": "d", "label": "Tidak mau berdiskusi" }
+          ],
+          "correctAnswer": "b",
+          "explanation": "Keadilan dan saling menghargai pendapat membuat kerja kelompok berhasil."
+        },
+        {
+          "id": "g4-ipas-3-c3",
+          "type": "true-false",
+          "prompt": "Benar atau Salah: Mempelajari budaya daerah lain akan menghilangkan rasa cinta terhadap daerah asal kita sendiri.",
+          "options": [
+            { "id": "true", "label": "Benar", "emoji": "✅" },
+            { "id": "false", "label": "Salah", "emoji": "❌" }
+          ],
+          "correctAnswer": "false",
+          "explanation": "Salah! Mengenal budaya daerah lain justru memperluas wawasan dan memperkuat persatuan bangsa."
+        }
+      ],
+      "rewards": {
+        "xp": 70,
+        "badgeId": "g4-ipas-explorer-3",
+        "badgeName": "Duta Budaya"
+      }
+    }
+  ]
+}

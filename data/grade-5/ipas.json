@@ -1,0 +1,552 @@
+{
+  "gradeId": "grade-5",
+  "subjectId": "ipas",
+  "subjectName": "IPAS",
+  "topics": [
+    {
+      "id": "g5-ipas-human-systems",
+      "subjectId": "ipas",
+      "order": 1,
+      "icon": "🫁",
+      "title": "Sistem Pernapasan dan Pencernaan Manusia",
+      "englishTitle": "Respiratory & Digestive Systems",
+      "description": "Mengenal organ pernapasan (paru-paru) dan organ pencernaan (lambung, usus) serta cara menjaganya tetap sehat.",
+      "estimatedMinutes": 11,
+      "learningObjectives": [
+        "Mengurutkan jalannya udara pada organ pernapasan manusia.",
+        "Menjelaskan fungsi utama organ pencernaan dari mulut hingga usus."
+      ],
+      "introduction": "Ke mana perginya udara saat kita menarik napas dan makanan setelah kita telan? Ayo jelajahi bagian dalam tubuh kita!",
+      "learningContent": [
+        {
+          "title": "Organ Pernapasan Manusia",
+          "text": "Saat kita menghirup udara (oksigen), udara masuk melalui Hidung → Tenggorokan (Trakea) → Bronkus → Paru-paru (Alveolus), tempat oksigen ditukar dengan karbon dioksida!",
+          "visual": {
+            "type": "comparison-cards",
+            "cards": [
+              { "emoji": "👃", "label": "Hidung (Menyaring Debu)" },
+              { "emoji": "🌬️", "label": "Trakea (Saluran Napas)" },
+              { "emoji": "🫁", "label": "Paru-paru (Pertukaran Gas)" }
+            ],
+            "caption": "Bulu hidung dan lendir menyaring debu serta menghangatkan udara yang masuk!"
+          },
+          "vocabulary": [
+            { "id": "Paru-paru", "en": "Lungs" },
+            { "id": "Pernapasan", "en": "Respiration" }
+          ],
+          "tip": "Hindari asap rokok dan debu kotor agar paru-parumu tetap bersih dan sehat!"
+        },
+        {
+          "title": "Perjalanan Makanan di Sistem Pencernaan",
+          "text": "Makanan dikunyah di Mulut → didorong lewat Kerongkongan → dicerna secara kimiawi oleh asam di Lambung → sari makanannya diserap di Usus Halus → sisa air diserap di Usus Besar!",
+          "visual": {
+            "type": "comparison-cards",
+            "cards": [
+              { "emoji": "👄", "label": "Mulut (Mengunyah)" },
+              { "emoji": "🥣", "label": "Lambung (Melumatkan)" },
+              { "emoji": "🌀", "label": "Usus Halus (Menyerap Sari)" }
+            ],
+            "caption": "Mengunyah makanan dengan baik meringankan kerja lambung!"
+          },
+          "vocabulary": [
+            { "id": "Lambung", "en": "Stomach" },
+            { "id": "Pencernaan", "en": "Digestion" }
+          ],
+          "tip": "Makan buah, sayur berserat, dan cukup minum air putih melancarkan pencernaan!"
+        }
+      ],
+      "interactiveActivity": {
+        "type": "sequence-builder",
+        "title": "Urutkan Jalur Pencernaan Makanan!",
+        "instructions": "Susun organ pencernaan berikut secara berurutan dari masuknya makanan hingga penyerapan sari makanan!",
+        "tiles": [
+          "Usus Halus",
+          "Kerongkongan",
+          "Lambung",
+          "Mulut"
+        ],
+        "targetSequence": [
+          "Mulut",
+          "Kerongkongan",
+          "Lambung",
+          "Usus Halus"
+        ],
+        "joinWith": " → ",
+        "successMessage": "Tepat sekali! Urutan jalur pencernaan: Mulut → Kerongkongan → Lambung → Usus Halus!"
+      },
+      "practiceQuestions": [
+        {
+          "id": "g5-ipas-1-p1",
+          "type": "multiple-choice",
+          "prompt": "Organ pernapasan utama tempat terjadinya pertukaran oksigen dan karbon dioksida adalah...",
+          "options": [
+            { "id": "a", "label": "Lambung" },
+            { "id": "b", "label": "Paru-paru" },
+            { "id": "c", "label": "Usus besar" },
+            { "id": "d", "label": "Kerongkongan" }
+          ],
+          "correctAnswer": "b",
+          "explanation": "Di dalam gelembung halus paru-paru (alveolus), oksigen diserap ke darah dan karbon dioksida dilepaskan."
+        },
+        {
+          "id": "g5-ipas-1-p2",
+          "type": "multiple-choice",
+          "prompt": "Organ pencernaan yang berfungsi menyerap sari-sari makanan ke dalam darah adalah...",
+          "options": [
+            { "id": "a", "label": "Kerongkongan" },
+            { "id": "b", "label": "Usus halus" },
+            { "id": "c", "label": "Trakea" },
+            { "id": "d", "label": "Hidung" }
+          ],
+          "correctAnswer": "b",
+          "explanation": "Sari-sari nutrisi hasil pencernaan diserap oleh dinding usus halus untuk diedarkan ke seluruh tubuh."
+        },
+        {
+          "id": "g5-ipas-1-p3",
+          "type": "true-false",
+          "prompt": "Benar atau Salah: Rambut-rambut halus di dalam hidung membantu menyaring debu dan kotoran dari udara yang kita hirup.",
+          "options": [
+            { "id": "true", "label": "Benar", "emoji": "✅" },
+            { "id": "false", "label": "Salah", "emoji": "❌" }
+          ],
+          "correctAnswer": "true",
+          "explanation": "Benar! Itu sebabnya bernapas lewat hidung lebih sehat daripada lewat mulut."
+        },
+        {
+          "id": "g5-ipas-1-p4",
+          "type": "multiple-choice",
+          "prompt": "Asam lambung dan enzim di dalam lambung berfungsi untuk...",
+          "options": [
+            { "id": "a", "label": "Memompa udara keluar hidung" },
+            { "id": "b", "label": "Membunuh kuman di makanan dan mencerna protein" },
+            { "id": "c", "label": "Melihat warna makanan" },
+            { "id": "d", "label": "Menyerap oksigen" }
+          ],
+          "correctAnswer": "b",
+          "explanation": "Lambung menghasilkan asam lambung untuk membunuh kuman dan enzim untuk memecah makanan."
+        },
+        {
+          "id": "g5-ipas-1-p5",
+          "type": "multiple-choice",
+          "prompt": "Makanan kaya serat seperti pepaya, bayam, dan pisang sangat baik untuk...",
+          "options": [
+            { "id": "a", "label": "Mencegah sembelit dan menyehatkan pencernaan" },
+            { "id": "b", "label": "Membuat suara jadi keras" },
+            { "id": "c", "label": "Menghentikan kerja paru-paru" },
+            { "id": "d", "label": "Membuat gigi berlubang" }
+          ],
+          "correctAnswer": "a",
+          "explanation": "Serat dan air membantu usus besar bekerja lancar sehingga terhindar dari sembelit."
+        }
+      ],
+      "challengeQuestions": [
+        {
+          "id": "g5-ipas-1-c1",
+          "type": "multiple-choice",
+          "prompt": "Saat kita berlari kencang, napas kita menjadi lebih cepat dan dalam. Mengapa tubuh melakukan hal itu?",
+          "options": [
+            { "id": "a", "label": "Karena otot membutuhkan lebih banyak oksigen untuk menghasilkan energi" },
+            { "id": "b", "label": "Karena lambung sedang penuh makanan" },
+            { "id": "c", "label": "Karena paru-paru mengecil saat berlari" },
+            { "id": "d", "label": "Supaya tubuh tidak berkeringat" }
+          ],
+          "correctAnswer": "a",
+          "explanation": "Saat berolahraga, sel otot bekerja keras dan butuh pasokan oksigen lebih banyak dari paru-paru."
+        },
+        {
+          "id": "g5-ipas-1-c2",
+          "type": "multiple-choice",
+          "prompt": "Mengapa kita dianjurkan tidak berbicara atau tertawa terbahak-bahak saat sedang mengunyah dan menelan makanan?",
+          "options": [
+            { "id": "a", "label": "Agar makanan tidak masuk ke saluran napas dan menyebabkan tersedak" },
+            { "id": "b", "label": "Supaya rasa makanan hilang" },
+            { "id": "c", "label": "Agar lambung tidak bekerja" },
+            { "id": "d", "label": "Karena gigi tidak bisa mengunyah" }
+          ],
+          "correctAnswer": "a",
+          "explanation": "Di tenggorokan ada katup pemisah saluran napas dan makanan; berbicara saat menelan bisa membuat makanan salah masuk ke saluran napas (tersedak)."
+        },
+        {
+          "id": "g5-ipas-1-c3",
+          "type": "true-false",
+          "prompt": "Benar atau Salah: Di dalam mulut terjadi pencernaan mekanik oleh gigi dan pencernaan kimiawi oleh enzim air liur.",
+          "options": [
+            { "id": "true", "label": "Benar", "emoji": "✅" },
+            { "id": "false", "label": "Salah", "emoji": "❌" }
+          ],
+          "correctAnswer": "true",
+          "explanation": "Benar! Gigi menghancurkan makanan secara fisik, sedangkan air liur mengandung enzim amilase untuk memecah zat tepung."
+        }
+      ],
+      "rewards": {
+        "xp": 80,
+        "badgeId": "g5-ipas-explorer-1",
+        "badgeName": "Dokter Cilik"
+      }
+    },
+    {
+      "id": "g5-ipas-ecosystem-foodchain",
+      "subjectId": "ipas",
+      "order": 2,
+      "icon": "🌾",
+      "title": "Ekosistem dan Rantai Makanan",
+      "englishTitle": "Ecosystems & Food Chains",
+      "description": "Memahami hubungan timbal balik antara produsen, konsumen, dan pengurai dalam rantai makanan.",
+      "estimatedMinutes": 10,
+      "learningObjectives": [
+        "Menjelaskan peran produsen, konsumen, dan pengurai dalam ekosistem.",
+        "Memprediksi dampak jika salah satu anggota rantai makanan berkurang drastis."
+      ],
+      "introduction": "Mengapa jika ular di sawah diburu habis, jumlah tikus justru meledak dan merusak padi? Ayo pelajari rantai makanan!",
+      "learningContent": [
+        {
+          "title": "Komponen Rantai Makanan",
+          "text": "Rantai makanan adalah urutan makan dan dimakan antar makhluk hidup. Tumbuhan hijau adalah Produsen (membuat makanan sendiri), hewan pemakan adalah Konsumen, dan bakteri/jamur adalah Pengurai yang menyuburkan tanah kembali!",
+          "visual": {
+            "type": "comparison-cards",
+            "cards": [
+              { "emoji": "🌾", "label": "Padi (Produsen)" },
+              { "emoji": "🐁", "label": "Tikus (Konsumen 1)" },
+              { "emoji": "🐍", "label": "Ular (Konsumen 2)" },
+              { "emoji": "🦅", "label": "Elang (Konsumen Puncak)" }
+            ],
+            "caption": "Ketika elang mati, tubuhnya diuraikan oleh jamur & bakteri menjadi nutrisi tanah bagi padi!"
+          },
+          "vocabulary": [
+            { "id": "Rantai Makanan", "en": "Food Chain" },
+            { "id": "Produsen", "en": "Producer" },
+            { "id": "Pengurai", "en": "Decomposer" }
+          ],
+          "tip": "Setiap rantai makanan di darat selalu dimulai dari tumbuhan hijau sebagai produsen!"
+        },
+        {
+          "title": "Keseimbangan Ekosistem",
+          "text": "Semua makhluk hidup dalam ekosistem saling bergantung. Jika satu populasi punah atau diburu berlebihan, keseimbangan ekosistem terganggu dan merugikan makhluk lain.",
+          "visual": {
+            "type": "scene-card",
+            "emoji": "⚖️🌿🦉",
+            "title": "Menjaga Keseimbangan Alam",
+            "subtitle": "Burung hantu dan ular membantu petani mengendalikan hama tikus secara alami!"
+          },
+          "vocabulary": [
+            { "id": "Ekosistem", "en": "Ecosystem" },
+            { "id": "Konsumen", "en": "Consumer" }
+          ],
+          "tip": "Melindungi hewan liar di habitatnya membantu menjaga keseimbangan rantai makanan!"
+        }
+      ],
+      "interactiveActivity": {
+        "type": "sequence-builder",
+        "title": "Susun Rantai Makanan di Sawah!",
+        "instructions": "Urutkan aliran energi rantai makanan dari Produsen hingga Konsumen Puncak!",
+        "tiles": [
+          "🦅 Elang",
+          "🐍 Ular",
+          "🌾 Tanaman Padi",
+          "🐁 Tikus"
+        ],
+        "targetSequence": [
+          "🌾 Tanaman Padi",
+          "🐁 Tikus",
+          "🐍 Ular",
+          "🦅 Elang"
+        ],
+        "joinWith": " → ",
+        "successMessage": "Tepat sekali! Padi dimakan tikus, tikus dimakan ular, dan ular dimakan elang!"
+      },
+      "practiceQuestions": [
+        {
+          "id": "g5-ipas-2-p1",
+          "type": "multiple-choice",
+          "prompt": "Dalam suatu rantai makanan, tumbuhan hijau selalu berperan sebagai...",
+          "options": [
+            { "id": "a", "label": "Produsen" },
+            { "id": "b", "label": "Konsumen tingkat II" },
+            { "id": "c", "label": "Pengurai" },
+            { "id": "d", "label": "Pemangsa puncak" }
+          ],
+          "correctAnswer": "a",
+          "explanation": "Tumbuhan hijau disebut produsen karena mampu memproduksi makanannya sendiri lewat fotosintesis."
+        },
+        {
+          "id": "g5-ipas-2-p2",
+          "type": "multiple-choice",
+          "prompt": "Contoh makhluk hidup yang berperan sebagai PENGURAI (dekomposer) adalah...",
+          "options": [
+            { "id": "a", "label": "Jamur dan bakteri pembusuk" },
+            { "id": "b", "label": "Singa dan harimau" },
+            { "id": "c", "label": "Rumput dan jagung" },
+            { "id": "d", "label": "Belalang dan ulat" }
+          ],
+          "correctAnswer": "a",
+          "explanation": "Jamur dan bakteri menguraikan sisa makhluk hidup yang mati menjadi zat hara penyubur tanah."
+        },
+        {
+          "id": "g5-ipas-2-p3",
+          "type": "true-false",
+          "prompt": "Benar atau Salah: Hewan herbivor (pemakan tumbuhan) merupakan konsumen tingkat I dalam rantai makanan.",
+          "options": [
+            { "id": "true", "label": "Benar", "emoji": "✅" },
+            { "id": "false", "label": "Salah", "emoji": "❌" }
+          ],
+          "correctAnswer": "true",
+          "explanation": "Benar! Konsumen tingkat I adalah hewan yang memakan produsen (tumbuhan) secara langsung."
+        },
+        {
+          "id": "g5-ipas-2-p4",
+          "type": "image-based",
+          "prompt": "Perhatikan rantai makanan kolam: Alga → Ikan Kecil → Bangau. Siapakah konsumen tingkat II?",
+          "visual": {
+            "type": "comparison-cards",
+            "cards": [
+              { "emoji": "🌿", "label": "Alga" },
+              { "emoji": "🐟", "label": "Ikan Kecil" },
+              { "emoji": "🦩", "label": "Burung Bangau" }
+            ]
+          },
+          "options": [
+            { "id": "a", "label": "Alga" },
+            { "id": "b", "label": "Ikan Kecil" },
+            { "id": "c", "label": "Burung Bangau" },
+            { "id": "d", "label": "Air kolam" }
+          ],
+          "correctAnswer": "c",
+          "explanation": "Alga (produsen) → Ikan kecil (konsumen I) → Burung bangau (konsumen II)."
+        },
+        {
+          "id": "g5-ipas-2-p5",
+          "type": "multiple-choice",
+          "prompt": "Gabungan dari beberapa rantai makanan yang saling berhubungan di dalam suatu ekosistem disebut...",
+          "options": [
+            { "id": "a", "label": "Jaring-jaring makanan" },
+            { "id": "b", "label": "Piramida batu" },
+            { "id": "c", "label": "Siklus air" },
+            { "id": "d", "label": "Simbiosis tunggal" }
+          ],
+          "correctAnswer": "a",
+          "explanation": "Di alam nyata, satu jenis makhluk hidup bisa memakan atau dimakan beberapa spesies, membentuk jaring-jaring makanan."
+        }
+      ],
+      "challengeQuestions": [
+        {
+          "id": "g5-ipas-2-c1",
+          "type": "multiple-choice",
+          "prompt": "Pada rantai makanan sawah: Padi → Belalang → Katak → Ular. Jika semua katak ditangkap habis, dampak yang paling mungkin terjadi adalah...",
+          "options": [
+            { "id": "a", "label": "Jumlah belalang meningkat pesat dan merusak padi, sedangkan ular kekurangan makanan" },
+            { "id": "b", "label": "Tanaman padi langsung tumbuh sangat subur" },
+            { "id": "c", "label": "Jumlah ular bertambah dua kali lipat" },
+            { "id": "d", "label": "Belalang menghilang bersama ular" }
+          ],
+          "correctAnswer": "a",
+          "explanation": "Tanpa pemangsanya (katak), belalang membludak dan merusak padi, sementara ular kehilangan mangsa utamanya."
+        },
+        {
+          "id": "g5-ipas-2-c2",
+          "type": "multiple-choice",
+          "prompt": "Hubungan antara bunga dan kupu-kupu di mana kupu-kupu mendapat nektar dan bunga terbantu penyerbukannya disebut simbiosis...",
+          "options": [
+            { "id": "a", "label": "Mutualisme (saling menguntungkan)" },
+            { "id": "b", "label": "Parasitisme" },
+            { "id": "c", "label": "Komensalisme" },
+            { "id": "d", "label": "Persaingan" }
+          ],
+          "correctAnswer": "a",
+          "explanation": "Keduanya sama-sama mendapat manfaat: kupu-kupu kenyang dan bunga bisa berkembang biak."
+        },
+        {
+          "id": "g5-ipas-2-c3",
+          "type": "true-false",
+          "prompt": "Benar atau Salah: Sumber energi awal bagi seluruh rantai makanan di permukaan bumi berasal dari cahaya matahari.",
+          "options": [
+            { "id": "true", "label": "Benar", "emoji": "✅" },
+            { "id": "false", "label": "Salah", "emoji": "❌" }
+          ],
+          "correctAnswer": "true",
+          "explanation": "Benar! Matahari memberi energi bagi tumbuhan hijau untuk berfotosintesis, lalu energi mengalir ke konsumen."
+        }
+      ],
+      "rewards": {
+        "xp": 80,
+        "badgeId": "g5-ipas-explorer-2",
+        "badgeName": "Penjaga Ekosistem"
+      }
+    },
+    {
+      "id": "g5-ipas-solar-system",
+      "subjectId": "ipas",
+      "order": 3,
+      "icon": "🪐",
+      "title": "Tata Surya dan Gerak Bumi",
+      "englishTitle": "Solar System & Earth",
+      "description": "Mengenal matahari dan 8 planet tata surya serta akibat rotasi dan revolusi bumi.",
+      "estimatedMinutes": 10,
+      "learningObjectives": [
+        "Mengurutkan 8 planet di tata surya dari yang terdekat hingga terjauh dari matahari.",
+        "Membedakan akibat rotasi bumi (siang-malam) dan revolusi bumi (pergantian musim/tahun)."
+      ],
+      "introduction": "Mengapa di Indonesia sedang siang saat di belahan bumi lain malam? Yuk terbang ke luar angkasa bersama Kiko!",
+      "learningContent": [
+        {
+          "title": "Susunan Tata Surya Kita",
+          "text": "Matahari adalah bintang pusat tata surya. Ada 8 planet yang mengelilinginya secara berurutan: Merkurius, Venus, Bumi, Mars, Jupiter, Saturnus, Uranus, dan Neptunus!",
+          "visual": {
+            "type": "comparison-cards",
+            "cards": [
+              { "emoji": "☀️", "label": "Matahari (Pusat)" },
+              { "emoji": "🌍", "label": "Bumi (Planet ke-3)" },
+              { "emoji": "🟠", "label": "Jupiter (Terbesar)" },
+              { "emoji": "🪐", "label": "Saturnus (Bercincin Indah)" }
+            ],
+            "caption": "Urutan: Me-Ve-Bu-Ma-Ju-Sa-U-Nep!"
+          },
+          "vocabulary": [
+            { "id": "Tata Surya", "en": "Solar System" },
+            { "id": "Planet", "en": "Planet" }
+          ],
+          "tip": "Hafalkan jembatan keledai: Me-Ve-Bu-Ma-Ju-Sa-U-Nep!"
+        },
+        {
+          "title": "Rotasi dan Revolusi Bumi",
+          "text": "Rotasi adalah perputaran bumi pada porosnya (24 jam) yang menyebabkan siang dan malam. Revolusi adalah perputaran bumi mengelilingi matahari (365¼ hari / 1 tahun) yang menyebabkan pergantian musim!",
+          "visual": {
+            "type": "comparison-cards",
+            "cards": [
+              { "emoji": "🌗", "label": "Rotasi = Siang & Malam (24 jam)" },
+              { "emoji": "🗓️", "label": "Revolusi = Tahun & Musim (1 tahun)" }
+            ],
+            "caption": "Bulan adalah satelit alami yang mengelilingi Bumi!"
+          },
+          "vocabulary": [
+            { "id": "Rotasi", "en": "Rotation" },
+            { "id": "Revolusi", "en": "Revolution / Orbit" }
+          ],
+          "tip": "Rotasi = berputar di tempat (siang-malam); Revolusi = berkeliling matahari (1 tahun)!"
+        }
+      ],
+      "interactiveActivity": {
+        "type": "sequence-builder",
+        "title": "Urutkan 4 Planet Terdalam Tata Surya!",
+        "instructions": "Susun 4 planet pertama dari yang paling dekat dengan Matahari!",
+        "tiles": ["🔴 Mars", "🌍 Bumi", "🟡 Venus", "🪨 Merkurius"],
+        "targetSequence": ["🪨 Merkurius", "🟡 Venus", "🌍 Bumi", "🔴 Mars"],
+        "joinWith": " → ",
+        "successMessage": "Keren! Urutan planet dalam: Merkurius → Venus → Bumi → Mars!"
+      },
+      "practiceQuestions": [
+        {
+          "id": "g5-ipas-3-p1",
+          "type": "multiple-choice",
+          "prompt": "Planet terbesar dalam sistem tata surya kita adalah...",
+          "options": [
+            { "id": "a", "label": "Bumi" },
+            { "id": "b", "label": "Mars" },
+            { "id": "c", "label": "Jupiter" },
+            { "id": "d", "label": "Merkurius" }
+          ],
+          "correctAnswer": "c",
+          "explanation": "Jupiter adalah planet raksasa gas terbesar di tata surya."
+        },
+        {
+          "id": "g5-ipas-3-p2",
+          "type": "multiple-choice",
+          "prompt": "Terjadinya siang dan malam di bumi disebabkan oleh...",
+          "options": [
+            { "id": "a", "label": "Rotasi bumi pada porosnya" },
+            { "id": "b", "label": "Revolusi bulan" },
+            { "id": "c", "label": "Bintang jatuh" },
+            { "id": "d", "label": "Gerhana matahari" }
+          ],
+          "correctAnswer": "a",
+          "explanation": "Saat bumi berotasi, sisi yang menghadap matahari mengalami siang, sedangkan sisi sebaliknya mengalami malam."
+        },
+        {
+          "id": "g5-ipas-3-p3",
+          "type": "true-false",
+          "prompt": "Benar atau Salah: Bumi merupakan planet urutan ketiga terdekat dari Matahari.",
+          "options": [
+            { "id": "true", "label": "Benar", "emoji": "✅" },
+            { "id": "false", "label": "Salah", "emoji": "❌" }
+          ],
+          "correctAnswer": "true",
+          "explanation": "Benar! Urutan dari matahari: (1) Merkurius, (2) Venus, (3) Bumi."
+        },
+        {
+          "id": "g5-ipas-3-p4",
+          "type": "image-based",
+          "prompt": "Planet manakah yang terkenal memiliki sistem cincin es dan debu yang sangat indah dan jelas?",
+          "visual": {
+            "type": "scene-card",
+            "emoji": "🪐",
+            "title": "Planet Bercincin"
+          },
+          "options": [
+            { "id": "a", "label": "Saturnus" },
+            { "id": "b", "label": "Mars" },
+            { "id": "c", "label": "Merkurius" },
+            { "id": "d", "label": "Venus" }
+          ],
+          "correctAnswer": "a",
+          "explanation": "Saturnus terkenal dengan cincin lebar dan terang dari bongkahan es dan batu."
+        },
+        {
+          "id": "g5-ipas-3-p5",
+          "type": "multiple-choice",
+          "prompt": "Waktu yang dibutuhkan bumi untuk menyelesaikan satu kali revolusi mengelilingi matahari adalah sekitar...",
+          "options": [
+            { "id": "a", "label": "24 jam" },
+            { "id": "b", "label": "30 hari" },
+            { "id": "c", "label": "365¼ hari (1 tahun)" },
+            { "id": "d", "label": "7 hari" }
+          ],
+          "correctAnswer": "c",
+          "explanation": "Satu kali revolusi bumi menjadi dasar kalender Masehi selama 1 tahun (365¼ hari)."
+        }
+      ],
+      "challengeQuestions": [
+        {
+          "id": "g5-ipas-3-c1",
+          "type": "multiple-choice",
+          "prompt": "Mengapa Merkurius yang paling dekat dengan Matahari bukan merupakan planet terpanas, melainkan Venus (planet kedua)?",
+          "options": [
+            { "id": "a", "label": "Atmosfer Venus sangat tebal oleh gas karbon dioksida yang memerangkap panas" },
+            { "id": "b", "label": "Merkurius tertutup lautan air dingin" },
+            { "id": "c", "label": "Venus berada lebih dekat ke matahari daripada Merkurius" },
+            { "id": "d", "label": "Merkurius selalu gelap selamanya" }
+          ],
+          "correctAnswer": "a",
+          "explanation": "Atmosfer tebal Venus menimbulkan efek rumah kaca ekstrem yang menahan panas matahari."
+        },
+        {
+          "id": "g5-ipas-3-c2",
+          "type": "multiple-choice",
+          "prompt": "Ketika kita melihat matahari seolah bergerak dari timur ke barat setiap hari, hal itu disebut gerak semu harian matahari akibat...",
+          "options": [
+            { "id": "a", "label": "Bumi berotasi dari arah barat ke timur" },
+            { "id": "b", "label": "Matahari mengelilingi bumi setiap hari" },
+            { "id": "c", "label": "Bulan mendorong matahari" },
+            { "id": "d", "label": "Bumi berhenti berputar" }
+          ],
+          "correctAnswer": "a",
+          "explanation": "Karena bumi berputar dari barat ke timur, kita melihat matahari seolah terbit di timur dan tenggelam di barat."
+        },
+        {
+          "id": "g5-ipas-3-c3",
+          "type": "true-false",
+          "prompt": "Benar atau Salah: Matahari termasuk bintang karena mampu memancarkan cahayanya sendiri, sedangkan planet hanya memantulkan cahaya matahari.",
+          "options": [
+            { "id": "true", "label": "Benar", "emoji": "✅" },
+            { "id": "false", "label": "Salah", "emoji": "❌" }
+          ],
+          "correctAnswer": "true",
+          "explanation": "Benar! Matahari adalah bintang sejati yang memancarkan cahaya dan panas sendiri."
+        }
+      ],
+      "rewards": {
+        "xp": 80,
+        "badgeId": "g5-ipas-explorer-3",
+        "badgeName": "Astronot EduQuest"
+      }
+    }
+  ]
+}

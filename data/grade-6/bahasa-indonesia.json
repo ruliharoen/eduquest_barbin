@@ -1,0 +1,537 @@
+{
+  "gradeId": "grade-6",
+  "subjectId": "bahasa-indonesia",
+  "subjectName": "Bahasa Indonesia",
+  "topics": [
+    {
+      "id": "g6-bi-fact-opinion",
+      "subjectId": "bahasa-indonesia",
+      "order": 1,
+      "icon": "🧐",
+      "title": "Membedakan Fakta, Opini, dan Persuasi",
+      "englishTitle": "Fact, Opinion & Persuasion",
+      "description": "Menilai informasi secara kritis dengan membedakan kalimat fakta, opini, dan ajakan persuasif.",
+      "estimatedMinutes": 10,
+      "learningObjectives": [
+        "Membedakan kalimat fakta yang teruji dengan kalimat opini (pendapat).",
+        "Mengenali ciri bahasa persuasif pada poster atau artikel."
+      ],
+      "introduction": "Di internet banyak berita dan iklan! Bagaimana cara membedakan mana yang fakta dan mana yang pendapat? Yuk berlatih!",
+      "learningContent": [
+        {
+          "title": "Fakta vs Opini",
+          "text": "Fakta adalah pernyataan yang benar-benar terjadi dan dapat dibuktikan dengan angka, waktu, atau pengamatan. Opini adalah pendapat, perasaan, atau penilaian seseorang yang bisa berbeda antar orang!",
+          "visual": {
+            "type": "comparison-cards",
+            "cards": [
+              { "emoji": "📊", "label": "Fakta: Jakarta ibu kota Indonesia (Terbukti)" },
+              { "emoji": "💭", "label": "Opini: Menurutku bakso itu paling lezat (Pendapat)" }
+            ],
+            "caption": "Kata seperti 'menurutku', 'sebaiknya', 'sangat indah', atau 'paling enak' sering menandai opini!"
+          },
+          "vocabulary": [
+            { "id": "Fakta", "en": "Fact" },
+            { "id": "Opini", "en": "Opinion" }
+          ],
+          "tip": "Tanyakan pada kalimatnya: 'Bisakah hal ini dibuktikan benar atau salahnya oleh semua orang?' Jika ya, berarti fakta!"
+        },
+        {
+          "title": "Kalimat Persuasi yang Mengajak",
+          "text": "Teks persuasi bertujuan meyakinkan dan mengajak pembaca melakukan hal baik. Biasanya memakai kata ajakan seperti 'ayo', 'mari', atau 'sebaiknya', dilengkapi alasan yang masuk akal!",
+          "visual": {
+            "type": "scene-card",
+            "emoji": "📢🌱",
+            "title": "Mari Kurangi Plastik Sekali Pakai demi Bumi Kita!",
+            "subtitle": "Persuasi yang baik selalu memakai bahasa sopan dan alasan yang jelas."
+          },
+          "vocabulary": [
+            { "id": "Persuasi", "en": "Persuasion" },
+            { "id": "Ajakan", "en": "Call to Action" }
+          ],
+          "tip": "Poster kesehatan dan lingkungan sering menggunakan kalimat persuasi singkat dan menarik!"
+        }
+      ],
+      "interactiveActivity": {
+        "type": "classify-bins",
+        "title": "Pilah Kalimat Fakta vs Opini!",
+        "instructions": "Tentukan apakah pernyataan berikut termasuk Fakta atau Opini!",
+        "bins": [
+          { "id": "fakta", "label": "Kalimat Fakta", "emoji": "📊" },
+          { "id": "opini", "label": "Kalimat Opini", "emoji": "💭" }
+        ],
+        "items": [
+          { "emoji": "🇮🇩", "label": "Indonesia merdeka pada tanggal 17 Agustus 1945.", "binId": "fakta", "feedback": "Benar! Itu fakta sejarah dengan tanggal yang pasti." },
+          { "emoji": "🎨", "label": "Lukisan pemandangan ini jauh lebih indah daripada foto.", "binId": "opini", "feedback": "Tepat! Penilaian 'lebih indah' adalah pendapat pribadi (opini)." },
+          { "emoji": "💧", "label": "Air mendidih pada suhu 100 derajat Celsius di permukaan laut.", "binId": "fakta", "feedback": "Hebat! Itu fakta ilmiah yang dapat diukur dengan termometer." },
+          { "emoji": "⚽", "label": "Menurutku olahraga sepak bola adalah permainan paling seru.", "binId": "opini", "feedback": "Betul! Kata 'menurutku' dan 'paling seru' adalah opini." }
+        ],
+        "successMessage": "Keren! Kamu pembaca kritis yang bisa membedakan fakta dan opini!"
+      },
+      "practiceQuestions": [
+        {
+          "id": "g6-bi-1-p1",
+          "type": "multiple-choice",
+          "prompt": "Manakah kalimat berikut yang merupakan FAKTA?",
+          "options": [
+            { "id": "a", "label": "Es krim cokelat adalah makanan terenak di dunia." },
+            { "id": "b", "label": "Dalam satu minggu terdapat tujuh hari." },
+            { "id": "c", "label": "Liburan ke pantai pasti lebih seru daripada ke gunung." },
+            { "id": "d", "label": "Sepertinya sore nanti akan sangat membosankan." }
+          ],
+          "correctAnswer": "b",
+          "explanation": "Satu minggu terdiri dari 7 hari adalah fakta pasti yang disepakati semua orang."
+        },
+        {
+          "id": "g6-bi-1-p2",
+          "type": "multiple-choice",
+          "prompt": "Kata kunci yang sering muncul dalam kalimat OPINI adalah...",
+          "options": [
+            { "id": "a", "label": "Tanggal 10 November 1945" },
+            { "id": "b", "label": "Menurut saya / sebaiknya / sangat indah" },
+            { "id": "c", "label": "Sebanyak 250 siswa" },
+            { "id": "d", "label": "Diukur sepanjang 12 meter" }
+          ],
+          "correctAnswer": "b",
+          "explanation": "Kata sifat subjektif ('indah') atau penanda pendapat ('menurut saya', 'sebaiknya') menandai opini."
+        },
+        {
+          "id": "g6-bi-1-p3",
+          "type": "true-false",
+          "prompt": "Benar atau Salah: Teks persuasi bertujuan mengajak dan membujuk pembaca agar mengikuti ajakan penulis.",
+          "options": [
+            { "id": "true", "label": "Benar", "emoji": "✅" },
+            { "id": "false", "label": "Salah", "emoji": "❌" }
+          ],
+          "correctAnswer": "true",
+          "explanation": "Benar! Persuasi adalah karangan atau kalimat yang bersifat mengajak."
+        },
+        {
+          "id": "g6-bi-1-p4",
+          "type": "image-based",
+          "prompt": "Kalimat manakah yang paling cocok menjadi slogan poster PERSUASI di sekolah?",
+          "visual": {
+            "type": "scene-card",
+            "emoji": "♻️🏫",
+            "title": "Poster Kebersihan Sekolah"
+          },
+          "options": [
+            { "id": "a", "label": "Kemarin ada sampah daun di taman." },
+            { "id": "b", "label": "Ayo pilah sampahmu, wujudkan sekolah bersih dan sehat!" },
+            { "id": "c", "label": "Tempat sampah itu berwarna hijau dan kuning." },
+            { "id": "d", "label": "Sekolah memiliki 6 ruang kelas." }
+          ],
+          "correctAnswer": "b",
+          "explanation": "Kalimat dengan kata 'Ayo' mengajak siswa langsung melakukan aksi menjaga kebersihan."
+        },
+        {
+          "id": "g6-bi-1-p5",
+          "type": "multiple-choice",
+          "prompt": "Ketika membaca berita di media sosial, sikap terbaik agar tidak tertipu berita palsu (hoaks) adalah...",
+          "options": [
+            { "id": "a", "label": "Langsung menyebarkan tanpa membaca isinya" },
+            { "id": "b", "label": "Memeriksa kebenaran fakta dan sumber beritanya terlebih dahulu" },
+            { "id": "c", "label": "Mempercayai judul yang heboh saja" },
+            { "id": "d", "label": "Menghapus semua buku pelajaran" }
+          ],
+          "correctAnswer": "b",
+          "explanation": "Saring sebelum sharing! Selalu cek fakta dan sumber terpercaya sebelum mempercayai atau membagikan informasi."
+        }
+      ],
+      "challengeQuestions": [
+        {
+          "id": "g6-bi-1-c1",
+          "type": "multiple-choice",
+          "prompt": "Perhatikan paragraf: '(1) Gunung Bromo terletak di Jawa Timur. (2) Ketinggiannya sekitar 2.329 meter di atas permukaan laut. (3) Pemandangan matahari terbit di sana sangat menakjubkan.' Kalimat yang berisi OPINI adalah nomor...",
+          "options": [
+            { "id": "a", "label": "Kalimat (1)" },
+            { "id": "b", "label": "Kalimat (2)" },
+            { "id": "c", "label": "Kalimat (3)" },
+            { "id": "d", "label": "Kalimat (1) dan (2)" }
+          ],
+          "correctAnswer": "c",
+          "explanation": "Kalimat (1) dan (2) adalah fakta geografis, sedangkan (3) 'sangat menakjubkan' adalah penilaian perasaan (opini)."
+        },
+        {
+          "id": "g6-bi-1-c2",
+          "type": "multiple-choice",
+          "prompt": "Agar kalimat ajakan persuasi semakin meyakinkan pembaca, penulis sebaiknya menyertakan...",
+          "options": [
+            { "id": "a", "label": "Fakta dan alasan logis yang mendukung ajakan" },
+            { "id": "b", "label": "Ancaman yang menakutkan" },
+            { "id": "c", "label": "Tulisan tanpa tanda baca" },
+            { "id": "d", "label": "Cerita khayalan yang tidak nyambung" }
+          ],
+          "correctAnswer": "a",
+          "explanation": "Persuasi menjadi kuat ketika didukung fakta nyata dan alasan masuk akal."
+        },
+        {
+          "id": "g6-bi-1-c3",
+          "type": "true-false",
+          "prompt": "Benar atau Salah: Opini seseorang belum tentu salah, tetapi kebenarannya bersifat subjektif (berbeda tiap orang).",
+          "options": [
+            { "id": "true", "label": "Benar", "emoji": "✅" },
+            { "id": "false", "label": "Salah", "emoji": "❌" }
+          ],
+          "correctAnswer": "true",
+          "explanation": "Benar! Opini adalah pandangan pribadi yang boleh berbeda selama disampaikan dengan sopan."
+        }
+      ],
+      "rewards": {
+        "xp": 80,
+        "badgeId": "g6-bi-explorer-1",
+        "badgeName": "Pemikir Kritis"
+      }
+    },
+    {
+      "id": "g6-bi-speeches",
+      "subjectId": "bahasa-indonesia",
+      "order": 2,
+      "icon": "🎤",
+      "title": "Teks Pidato dan Presentasi",
+      "englishTitle": "Speeches & Presentations",
+      "description": "Menyusun struktur teks pidato yang runtut serta berlatih menyampaikan pesan di depan umum dengan percaya diri.",
+      "estimatedMinutes": 10,
+      "learningObjectives": [
+        "Mengurutkan bagian teks pidato (salam pembuka, pendahuluan, isi, penutup).",
+        "Memilih bahasa sapaan yang santun dan persuasif dalam pidato."
+      ],
+      "introduction": "Siap tampil berpidato di acara sekolah atau perpisahan kelas 6? Yuk pelajari kerangka pidato yang memukau!",
+      "learningContent": [
+        {
+          "title": "Kerangka Teks Pidato",
+          "text": "Pidato yang baik memiliki 4 bagian urut: (1) Salam Pembuka & Sapaan Hormat, (2) Pendahuluan (ucapan syukur & topik), (3) Isi Pidato (pesan utama/ajakan), dan (4) Penutup (simpulan, permintaan maaf, terima kasih, salam penutup).",
+          "visual": {
+            "type": "comparison-cards",
+            "cards": [
+              { "emoji": "1️⃣", "label": "Salam & Sapaan" },
+              { "emoji": "2️⃣", "label": "Pendahuluan" },
+              { "emoji": "3️⃣", "label": "Isi Pidato" },
+              { "emoji": "4️⃣", "label": "Penutup" }
+            ],
+            "caption": "Saat menyapa pendengar, sapa mulai dari yang paling dihormati (Kepala Sekolah, Guru, lalu teman-teman)!"
+          },
+          "vocabulary": [
+            { "id": "Pidato", "en": "Speech" },
+            { "id": "Orator", "en": "Speaker" }
+          ],
+          "tip": "Saat berpidato, tatap hadirin dengan ramah dan atur intonasi suara agar terdengar jelas!"
+        },
+        {
+          "title": "Bahasa yang Efektif dan Santun",
+          "text": "Hindari kalimat bertele-tele atau tidak baku. Gunakan kata sapaan tepat seperti 'Hadirin sekalian' atau 'Teman-teman yang berbahagia'.",
+          "visual": {
+            "type": "scene-card",
+            "emoji": "🎤👏",
+            "title": "Berbicara Jelas, Tenang, dan Percaya Diri",
+            "subtitle": "Lafal yang jelas dan jeda napas yang teratur membuat pidatomu mudah diikuti!"
+          },
+          "vocabulary": [
+            { "id": "Intonasi", "en": "Intonation" },
+            { "id": "Hadirin", "en": "Audience" }
+          ],
+          "tip": "Siapkan kartu catatan kecil berisi poin-poin penting jika berpidato tanpa menghafal seluruh naskah!"
+        }
+      ],
+      "interactiveActivity": {
+        "type": "sequence-builder",
+        "title": "Susun Kerangka Teks Pidato!",
+        "instructions": "Urutkan bagian naskah pidato berikut dari pembukaan hingga penutup!",
+        "tiles": [
+          "4. Demikian yang dapat saya sampaikan. Terima kasih.",
+          "2. Pada kesempatan ini, saya ingin mengajak kita menjaga kebersihan.",
+          "1. Selamat pagi Bapak/Ibu Guru dan teman-teman semua.",
+          "3. Mari kita biasakan membuang sampah pada tempatnya setiap hari."
+        ],
+        "targetSequence": [
+          "1. Selamat pagi Bapak/Ibu Guru dan teman-teman semua.",
+          "2. Pada kesempatan ini, saya ingin mengajak kita menjaga kebersihan.",
+          "3. Mari kita biasakan membuang sampah pada tempatnya setiap hari.",
+          "4. Demikian yang dapat saya sampaikan. Terima kasih."
+        ],
+        "joinWith": " ",
+        "successMessage": "Luar biasa! Susunan pidatomu sangat rapi dan siap dibawakan!"
+      },
+      "practiceQuestions": [
+        {
+          "id": "g6-bi-2-p1",
+          "type": "multiple-choice",
+          "prompt": "Bagian pidato yang memuat pesan utama atau ajakan yang ingin disampaikan orator disebut...",
+          "options": [
+            { "id": "a", "label": "Salam pembuka" },
+            { "id": "b", "label": "Isi pidato" },
+            { "id": "c", "label": "Salam penutup" },
+            { "id": "d", "label": "Daftar pustaka" }
+          ],
+          "correctAnswer": "b",
+          "explanation": "Isi pidato adalah bagian inti yang membahas topik dan pesan utama kepada pendengar."
+        },
+        {
+          "id": "g6-bi-2-p2",
+          "type": "multiple-choice",
+          "prompt": "Urutan sapaan pembuka pidato di sekolah yang PALING tepat dan santun adalah...",
+          "options": [
+            { "id": "a", "label": "Teman-teman, Bapak Kepala Sekolah, dan Ibu Guru" },
+            { "id": "b", "label": "Yang terhormat Bapak Kepala Sekolah, Bapak/Ibu Guru, dan teman-teman yang saya banggakan" },
+            { "id": "c", "label": "Hei kalian semua yang duduk di sini" },
+            { "id": "d", "label": "Adik kelas dan siapa saja yang hadir" }
+          ],
+          "correctAnswer": "b",
+          "explanation": "Dalam sapaan pidato resmi, sebutkan pihak dengan jabatan/usia lebih tinggi terlebih dahulu secara hormat."
+        },
+        {
+          "id": "g6-bi-2-p3",
+          "type": "true-false",
+          "prompt": "Benar atau Salah: Pada bagian penutup pidato biasanya terdapat simpulan singkat, permohonan maaf atas kekurangan, dan ucapan terima kasih.",
+          "options": [
+            { "id": "true", "label": "Benar", "emoji": "✅" },
+            { "id": "false", "label": "Salah", "emoji": "❌" }
+          ],
+          "correctAnswer": "true",
+          "explanation": "Benar! Itu adalah struktur penutup pidato yang santun dan lengkap."
+        },
+        {
+          "id": "g6-bi-2-p4",
+          "type": "multiple-choice",
+          "prompt": "Kalimat berikut yang tepat untuk memperbaiki 'Kepada hadirin semuanya yang hadir dipersilakan berdiri' agar efektif adalah...",
+          "options": [
+            { "id": "a", "label": "Hadirin sekalian dipersilakan berdiri." },
+            { "id": "b", "label": "Para hadirin-hadirin semua silakan berdiri." },
+            { "id": "c", "label": "Semua hadirin yang ada di tempat hadir silakan berdiri." },
+            { "id": "d", "label": "Kepada seluruhnya hadirin berdiri." }
+          ],
+          "correctAnswer": "a",
+          "explanation": "'Hadirin' sudah bermakna jamak (orang yang hadir), sehingga tidak perlu diulang dengan 'semuanya' atau 'para hadirin'."
+        },
+        {
+          "id": "g6-bi-2-p5",
+          "type": "multiple-choice",
+          "prompt": "Agar pendengar tidak bosan saat kita berpidato, teknik penyampaian yang baik adalah...",
+          "options": [
+            { "id": "a", "label": "Menunduk terus membaca kertas tanpa menatap pendengar" },
+            { "id": "b", "label": "Menggunakan intonasi bervariasi, suara jelas, dan kontak mata ramah" },
+            { "id": "c", "label": "Berbicara secepat mungkin tanpa jeda" },
+            { "id": "d", "label": "Berbisik pelan di mikrofon" }
+          ],
+          "correctAnswer": "b",
+          "explanation": "Kontak mata, intonasi yang tepat, dan artikulasi jelas membuat pidato hidup dan menarik."
+        }
+      ],
+      "challengeQuestions": [
+        {
+          "id": "g6-bi-2-c1",
+          "type": "multiple-choice",
+          "prompt": "Bacalah kutipan pidato: 'Oleh karena itu, marilah kita manfaatkan waktu belajar di kelas 6 ini sebaik-baiknya sebelum melangkah ke jenjang SMP.' Kutipan ini termasuk bagian...",
+          "options": [
+            { "id": "a", "label": "Salam pembuka" },
+            { "id": "b", "label": "Ajakan / bagian akhir isi pidato" },
+            { "id": "c", "label": "Sapaan tamu undangan" },
+            { "id": "d", "label": "Judul naskah" }
+          ],
+          "correctAnswer": "b",
+          "explanation": "Kata 'Oleh karena itu, marilah...' merangkum gagasan isi dan mengajak pendengar bertindak."
+        },
+        {
+          "id": "g6-bi-2-c2",
+          "type": "multiple-choice",
+          "prompt": "Jika acara pidatomu bertema 'Hari Pahlawan', pesan yang paling sesuai untuk disampaikan kepada teman sebaya adalah...",
+          "options": [
+            { "id": "a", "label": "Mengisi kemerdekaan dengan rajin belajar, jujur, dan saling menghormati" },
+            { "id": "b", "label": "Bermalas-malasan di rumah sepanjang minggu" },
+            { "id": "c", "label": "Menjelaskan cara membuat kue bolu" },
+            { "id": "d", "label": "Meminta libur sekolah sebulan" }
+          ],
+          "correctAnswer": "a",
+          "explanation": "Tema Hari Pahlawan mengajak generasi muda meneruskan perjuangan pahlawan melalui sikap belajar dan karakter baik."
+        },
+        {
+          "id": "g6-bi-2-c3",
+          "type": "true-false",
+          "prompt": "Benar atau Salah: Bahasa dalam pidato perpisahan sekolah sebaiknya memakai kata baku yang santun.",
+          "options": [
+            { "id": "true", "label": "Benar", "emoji": "✅" },
+            { "id": "false", "label": "Salah", "emoji": "❌" }
+          ],
+          "correctAnswer": "true",
+          "explanation": "Benar! Acara sekolah adalah situasi resmi sehingga menggunakan bahasa Indonesia yang baik dan santun."
+        }
+      ],
+      "rewards": {
+        "xp": 80,
+        "badgeId": "g6-bi-explorer-2",
+        "badgeName": "Orator Cilik"
+      }
+    },
+    {
+      "id": "g6-bi-literature-elements",
+      "subjectId": "bahasa-indonesia",
+      "order": 3,
+      "icon": "📚",
+      "title": "Unsur Intrinsik Cerita Fiksi",
+      "englishTitle": "Story Elements",
+      "description": "Menganalisis tema, tokoh & watak, latar (tempat/waktu/suasana), alur, dan amanat dalam cerita fiksi.",
+      "estimatedMinutes": 10,
+      "learningObjectives": [
+        "Mengidentifikasi unsur intrinsik cerita: tema, tokoh, latar, alur, dan amanat.",
+        "Menyimpulkan watak tokoh berdasarkan tindakan dan dialognya dalam cerita."
+      ],
+      "introduction": "Setiap cerpen atau novel dibangun dari beberapa unsur penting di dalamnya. Yuk bedah bersama Kiko!",
+      "learningContent": [
+        {
+          "title": "Lima Unsur Intrinsik Utama Cerita",
+          "text": "Unsur intrinsik adalah unsur pembangun dari dalam cerita: Tema (ide dasar cerita), Tokoh & Watak (pelaku dan sifatnya), Latar (tempat, waktu, suasana), Alur (urutan peristiwa), dan Amanat (pesan moral).",
+          "visual": {
+            "type": "comparison-cards",
+            "cards": [
+              { "emoji": "💡", "label": "Tema (Ide Dasar)", "english": "Theme" },
+              { "emoji": "🧑", "label": "Tokoh & Watak", "english": "Characters" },
+              { "emoji": "🏞️", "label": "Latar (Tempat/Waktu)", "english": "Setting" },
+              { "emoji": "🔄", "label": "Alur (Jalan Cerita)", "english": "Plot" }
+            ],
+            "caption": "Ditambah Amanat (pesan kebaikan) yang ingin disampaikan pengarang!"
+          },
+          "vocabulary": [
+            { "id": "Latar", "en": "Setting" },
+            { "id": "Alur", "en": "Plot" }
+          ],
+          "tip": "Protagonis adalah tokoh utama berwatak baik; antagonis adalah tokoh penentangnya!"
+        },
+        {
+          "title": "Mengenali Watak dan Latar Suasana",
+          "text": "Watak tokoh bisa terlihat dari perilakunya (misal: selalu membantu teman berarti dermawan/peduli). Latar suasana menggambarkan perasaan adegan (tegang, gembira, atau mengharukan).",
+          "visual": {
+            "type": "scene-card",
+            "emoji": "📖✨",
+            "title": "Contoh Latar: 'Senja itu, angin berembus sejuk di dermaga kecil.'",
+            "subtitle": "Waktu: senja | Tempat: dermaga kecil | Suasana: tenang dan sejuk."
+          },
+          "vocabulary": [
+            { "id": "Protagonis", "en": "Protagonist" },
+            { "id": "Watak", "en": "Character Trait" }
+          ],
+          "tip": "Bedakan Tema (singkat, misal 'Persahabatan') dengan Amanat (kalimat nasihat lengkap)!"
+        }
+      ],
+      "interactiveActivity": {
+        "type": "match-pairs",
+        "title": "Cocokkan Unsur Intrinsik Cerita!",
+        "instructions": "Ketuk nama unsur cerita di kiri, lalu pasangkan dengan penjelasannya di kanan!",
+        "pairs": [
+          { "left": "Tema", "leftEmoji": "💡", "right": "Gagasan pokok yang mendasari cerita", "rightEmoji": "🎯" },
+          { "left": "Latar", "leftEmoji": "🏞️", "right": "Tempat, waktu, dan suasana kejadian", "rightEmoji": "🕒" },
+          { "left": "Alur", "leftEmoji": "🔄", "right": "Rangkaian urutan peristiwa cerita", "rightEmoji": "📖" },
+          { "left": "Amanat", "leftEmoji": "💛", "right": "Pesan moral bagi pembaca", "rightEmoji": "🏆" }
+        ],
+        "successMessage": "Hebat! Kamu memahami semua unsur intrinsik cerita fiksi!"
+      },
+      "practiceQuestions": [
+        {
+          "id": "g6-bi-3-p1",
+          "type": "multiple-choice",
+          "prompt": "Unsur cerita yang menjelaskan di mana, kapan, dan bagaimana suasana peristiwa terjadi disebut...",
+          "options": [
+            { "id": "a", "label": "Alur" },
+            { "id": "b", "label": "Latar" },
+            { "id": "c", "label": "Tema" },
+            { "id": "d", "label": "Amanat" }
+          ],
+          "correctAnswer": "b",
+          "explanation": "Latar mencakup latar tempat, latar waktu, dan latar suasana."
+        },
+        {
+          "id": "g6-bi-3-p2",
+          "type": "multiple-choice",
+          "prompt": "Bacalah kutipan: 'Meskipun lomba melukis tinggal besok, Dita tetap menolong adiknya merapikan buku sebelum berlatih.' Watak Dita adalah...",
+          "options": [
+            { "id": "a", "label": "Egois" },
+            { "id": "b", "label": "Penyayang dan bertanggung jawab" },
+            { "id": "c", "label": "Pemalas" },
+            { "id": "d", "label": "Ceroboh" }
+          ],
+          "correctAnswer": "b",
+          "explanation": "Dita tetap peduli membantu adiknya dan tetap berlatih mempersiapkan lomba."
+        },
+        {
+          "id": "g6-bi-3-p3",
+          "type": "true-false",
+          "prompt": "Benar atau Salah: Tokoh utama yang berwatak baik dan menjadi pusat simpati pembaca dalam cerita disebut protagonis.",
+          "options": [
+            { "id": "true", "label": "Benar", "emoji": "✅" },
+            { "id": "false", "label": "Salah", "emoji": "❌" }
+          ],
+          "correctAnswer": "true",
+          "explanation": "Benar! Protagonis adalah tokoh utama penggerak cerita yang umumnya berkarakter baik."
+        },
+        {
+          "id": "g6-bi-3-p4",
+          "type": "multiple-choice",
+          "prompt": "Rangkaian peristiwa yang diceritakan secara urut dari awal mula, konflik, hingga penyelesaian disebut...",
+          "options": [
+            { "id": "a", "label": "Alur maju" },
+            { "id": "b", "label": "Latar waktu" },
+            { "id": "c", "label": "Sudut pandang" },
+            { "id": "d", "label": "Judul" }
+          ],
+          "correctAnswer": "a",
+          "explanation": "Alur maju menceritakan kejadian secara berurutan dari awal hingga akhir."
+        },
+        {
+          "id": "g6-bi-3-p5",
+          "type": "multiple-choice",
+          "prompt": "Bacalah kalimat berikut: 'Pukul enam pagi, pasar desa sudah ramai oleh suara tawar-menawar pedagang.' Latar WAKTU pada kalimat itu adalah...",
+          "options": [
+            { "id": "a", "label": "Pasar desa" },
+            { "id": "b", "label": "Pukul enam pagi" },
+            { "id": "c", "label": "Pedagang sayur" },
+            { "id": "d", "label": "Tawar-menawar" }
+          ],
+          "correctAnswer": "b",
+          "explanation": "'Pukul enam pagi' menunjukkan waktu kejadian, sedangkan 'pasar desa' adalah latar tempat."
+        }
+      ],
+      "challengeQuestions": [
+        {
+          "id": "g6-bi-3-c1",
+          "type": "multiple-choice",
+          "prompt": "Sebuah cerpen menceritakan seorang anak desa yang menabung sisa uang jajan sedikit demi sedikit hingga akhirnya berhasil membeli kamus impiannya. Tema yang paling tepat adalah...",
+          "options": [
+            { "id": "a", "label": "Kegigihan dan hemat untuk meraih cita-cita" },
+            { "id": "b", "label": "Petualangan di luar angkasa" },
+            { "id": "c", "label": "Persaingan antar kota" },
+            { "id": "d", "label": "Keindahan laut Indonesia" }
+          ],
+          "correctAnswer": "a",
+          "explanation": "Inti cerita berfokus pada sikap hemat dan tekun menabung demi tujuan belajar."
+        },
+        {
+          "id": "g6-bi-3-c2",
+          "type": "multiple-choice",
+          "prompt": "Puncak ketegangan atau masalah terberat yang dialami tokoh dalam alur cerita disebut...",
+          "options": [
+            { "id": "a", "label": "Pengenalan" },
+            { "id": "b", "label": "Klimaks" },
+            { "id": "c", "label": "Penyelesaian" },
+            { "id": "d", "label": "Judul" }
+          ],
+          "correctAnswer": "b",
+          "explanation": "Klimaks adalah puncak konflik sebelum cerita menuju penyelesaian (resolusi)."
+        },
+        {
+          "id": "g6-bi-3-c3",
+          "type": "true-false",
+          "prompt": "Benar atau Salah: Amanat cerita fiksi bisa disampaikan secara langsung (tersurat) maupun disimpulkan sendiri dari akhir nasib tokohnya (tersirat).",
+          "options": [
+            { "id": "true", "label": "Benar", "emoji": "✅" },
+            { "id": "false", "label": "Salah", "emoji": "❌" }
+          ],
+          "correctAnswer": "true",
+          "explanation": "Benar! Ada pengarang yang menuliskan pesan moral langsung, ada pula yang membiarkan pembaca menyimpulkannya."
+        }
+      ],
+      "rewards": {
+        "xp": 80,
+        "badgeId": "g6-bi-explorer-3",
+        "badgeName": "Kritikus Sastra Cilik"
+      }
+    }
+  ]
+}

@@ -1,0 +1,517 @@
+{
+  "gradeId": "grade-5",
+  "subjectId": "mathematics",
+  "subjectName": "Matematika",
+  "topics": [
+    {
+      "id": "g5-math-fraction-operations",
+      "subjectId": "mathematics",
+      "order": 1,
+      "icon": "💯",
+      "title": "Operasi Hitung Pecahan dan Persen",
+      "englishTitle": "Fractions & Percentages",
+      "description": "Menjumlahkan dan mengurangkan pecahan berbeda penyebut serta menghitung persen dalam kehidupan sehari-hari.",
+      "estimatedMinutes": 11,
+      "learningObjectives": [
+        "Menyamakan penyebut untuk menjumlahkan dan mengurangkan pecahan.",
+        "Mengubah pecahan sederhana menjadi persen dan menghitung diskon."
+      ],
+      "introduction": "Bagaimana menghitung diskon 25% atau menjumlahkan 1/2 + 1/3? Ayo pelajari operasi pecahan dan persen!",
+      "learningContent": [
+        {
+          "title": "Menjumlahkan Pecahan Berbeda Penyebut",
+          "text": "Jika penyebutnya berbeda, samakan dahulu menggunakan KPK! Contoh: 1/2 + 1/3 → KPK dari 2 dan 3 adalah 6, sehingga 3/6 + 2/6 = 5/6.",
+          "visual": {
+            "type": "scene-card",
+            "emoji": "🧮✨",
+            "title": "1/2 + 1/3 = 3/6 + 2/6 = 5/6",
+            "subtitle": "Jangan pernah langsung menjumlahkan penyebutnya! Samakan penyebut terlebih dahulu."
+          },
+          "vocabulary": [
+            { "id": "Penyebut Sama", "en": "Common Denominator" },
+            { "id": "Persentase", "en": "Percentage" }
+          ],
+          "tip": "Gunakan KPK kedua penyebut agar angka hitungannya tetap kecil dan mudah!"
+        },
+        {
+          "title": "Mengenal Persen (%)",
+          "text": "Persen artinya 'per seratus'. Jadi 25% berarti 25/100 (= 1/4) dan 50% berarti 50/100 (= 1/2). Jika buku seharga Rp40.000 diskon 50%, kamu cukup bayar setengahnya, yaitu Rp20.000!",
+          "visual": {
+            "type": "comparison-cards",
+            "cards": [
+              { "emoji": "🌓", "label": "50% = 50/100 = 1/2" },
+              { "emoji": "🍕", "label": "25% = 25/100 = 1/4" },
+              { "emoji": "💯", "label": "100% = 1 Utuh" }
+            ],
+            "caption": "Persen sangat sering dipakai untuk diskon belanja dan nilai ujian!"
+          },
+          "vocabulary": [
+            { "id": "Diskon", "en": "Discount" },
+            { "id": "Persen", "en": "Percent" }
+          ],
+          "tip": "Untuk mencari 10% dari suatu harga, cukup bagi harga tersebut dengan 10!"
+        }
+      ],
+      "interactiveActivity": {
+        "type": "match-pairs",
+        "title": "Cocokkan Pecahan dan Persennya!",
+        "instructions": "Ketuk pecahan di kiri, lalu pasangkan dengan nilai persen yang tepat di kanan!",
+        "pairs": [
+          { "left": "1/2", "leftEmoji": "🌗", "right": "50%", "rightEmoji": "💯" },
+          { "left": "1/4", "leftEmoji": "🍕", "right": "25%", "rightEmoji": "✨" },
+          { "left": "3/4", "leftEmoji": "🥧", "right": "75%", "rightEmoji": "🌟" },
+          { "left": "1/5", "leftEmoji": "🍰", "right": "20%", "rightEmoji": "🏆" }
+        ],
+        "successMessage": "Hebat! Kamu lancar mengubah pecahan menjadi persen!"
+      },
+      "practiceQuestions": [
+        {
+          "id": "g5-math-1-p1",
+          "type": "multiple-choice",
+          "prompt": "Hasil dari 1/2 + 1/4 adalah...",
+          "options": [
+            { "id": "a", "label": "2/6" },
+            { "id": "b", "label": "3/4" },
+            { "id": "c", "label": "2/4" },
+            { "id": "d", "label": "1/6" }
+          ],
+          "correctAnswer": "b",
+          "explanation": "Samakan penyebut menjadi 4: 1/2 = 2/4. Lalu 2/4 + 1/4 = 3/4."
+        },
+        {
+          "id": "g5-math-1-p2",
+          "type": "multiple-choice",
+          "prompt": "Bentuk persen dari pecahan 3/10 adalah...",
+          "options": [
+            { "id": "a", "label": "3%" },
+            { "id": "b", "label": "13%" },
+            { "id": "c", "label": "30%" },
+            { "id": "d", "label": "300%" }
+          ],
+          "correctAnswer": "c",
+          "explanation": "Kalikan pembilang dan penyebut dengan 10: 3/10 = 30/100 = 30%."
+        },
+        {
+          "id": "g5-math-1-p3",
+          "type": "true-false",
+          "prompt": "Benar atau Salah: Hasil dari 3/4 − 1/2 adalah 1/4.",
+          "options": [
+            { "id": "true", "label": "Benar", "emoji": "✅" },
+            { "id": "false", "label": "Salah", "emoji": "❌" }
+          ],
+          "correctAnswer": "true",
+          "explanation": "Benar! 1/2 = 2/4, sehingga 3/4 − 2/4 = 1/4."
+        },
+        {
+          "id": "g5-math-1-p4",
+          "type": "multiple-choice",
+          "prompt": "Harga sebuah tas adalah Rp100.000. Jika ada diskon 20%, berapa rupiah potongan harganya?",
+          "options": [
+            { "id": "a", "label": "Rp10.000" },
+            { "id": "b", "label": "Rp20.000" },
+            { "id": "c", "label": "Rp80.000" },
+            { "id": "d", "label": "Rp25.000" }
+          ],
+          "correctAnswer": "b",
+          "explanation": "20% × Rp100.000 = (20/100) × 100.000 = Rp20.000."
+        },
+        {
+          "id": "g5-math-1-p5",
+          "type": "multiple-choice",
+          "prompt": "Hasil perkalian pecahan 2/3 × 3/4 dalam bentuk paling sederhana adalah...",
+          "options": [
+            { "id": "a", "label": "1/2" },
+            { "id": "b", "label": "5/7" },
+            { "id": "c", "label": "6/7" },
+            { "id": "d", "label": "2/4" }
+          ],
+          "correctAnswer": "a",
+          "explanation": "(2×3)/(3×4) = 6/12, disederhanakan dengan membagi 6 menjadi 1/2."
+        }
+      ],
+      "challengeQuestions": [
+        {
+          "id": "g5-math-1-c1",
+          "type": "multiple-choice",
+          "prompt": "Ibu membeli 3/4 kg gula dan memakai 1/3 kg untuk membuat kue. Berapa kg sisa gula Ibu?",
+          "options": [
+            { "id": "a", "label": "5/12 kg" },
+            { "id": "b", "label": "2/1 kg" },
+            { "id": "c", "label": "1/4 kg" },
+            { "id": "d", "label": "7/12 kg" }
+          ],
+          "correctAnswer": "a",
+          "explanation": "KPK dari 4 dan 3 adalah 12. 3/4 = 9/12 dan 1/3 = 4/12. Maka 9/12 − 4/12 = 5/12 kg."
+        },
+        {
+          "id": "g5-math-1-c2",
+          "type": "multiple-choice",
+          "prompt": "Dari 40 siswa di kelas 5, sebanyak 10 siswa memakai kacamata. Berapa persen siswa yang memakai kacamata?",
+          "options": [
+            { "id": "a", "label": "10%" },
+            { "id": "b", "label": "25%" },
+            { "id": "c", "label": "40%" },
+            { "id": "d", "label": "50%" }
+          ],
+          "correctAnswer": "b",
+          "explanation": "10/40 = 1/4 = 25/100 = 25%."
+        },
+        {
+          "id": "g5-math-1-c3",
+          "type": "true-false",
+          "prompt": "Benar atau Salah: Harga sepatu Rp200.000 setelah diskon 25% yang harus dibayar adalah Rp150.000.",
+          "options": [
+            { "id": "true", "label": "Benar", "emoji": "✅" },
+            { "id": "false", "label": "Salah", "emoji": "❌" }
+          ],
+          "correctAnswer": "true",
+          "explanation": "Benar! Diskon = 25% × 200.000 = Rp50.000, sehingga harga bayar = 200.000 − 50.000 = Rp150.000."
+        }
+      ],
+      "rewards": {
+        "xp": 80,
+        "badgeId": "g5-math-explorer-1",
+        "badgeName": "Maestro Pecahan"
+      }
+    },
+    {
+      "id": "g5-math-volume-3d",
+      "subjectId": "mathematics",
+      "order": 2,
+      "icon": "🧊",
+      "title": "Volume Kubus dan Balok",
+      "englishTitle": "Volume of Cubes & Cuboids",
+      "description": "Menghitung isi (volume) bangun ruang kubus dan balok dalam satuan kubik dan liter.",
+      "estimatedMinutes": 10,
+      "learningObjectives": [
+        "Menghitung volume kubus dengan rumus sisi × sisi × sisi.",
+        "Menghitung volume balok dengan rumus panjang × lebar × tinggi."
+      ],
+      "introduction": "Berapa liter air yang dapat ditampung akuarium berbentuk balok? Ayo hitung volume bangun ruang!",
+      "learningContent": [
+        {
+          "title": "Volume Kubus",
+          "text": "Kubus memiliki 6 sisi persegi yang semua rusuknya sama panjang (s). Volume kubus = s × s × s (atau s³). Satuan volume menggunakan kubik, seperti cm³ atau m³!",
+          "visual": {
+            "type": "scene-card",
+            "emoji": "🧊",
+            "title": "Kubus Rusuk 4 cm → Volume = 4 × 4 × 4 = 64 cm³",
+            "subtitle": "Semua panjang, lebar, dan tinggi kubus berukuran sama!"
+          },
+          "vocabulary": [
+            { "id": "Volume", "en": "Volume" },
+            { "id": "Kubus", "en": "Cube" }
+          ],
+          "tip": "1 dm³ sama dengan 1 liter (1.000 cm³ = 1 liter)!"
+        },
+        {
+          "title": "Volume Balok",
+          "text": "Balok memiliki ukuran panjang (p), lebar (l), dan tinggi (t). Volume balok = p × l × t!",
+          "visual": {
+            "type": "scene-card",
+            "emoji": "📦",
+            "title": "Balok 5 cm × 3 cm × 2 cm = 30 cm³",
+            "subtitle": "Kalikan luas alas (p × l) dengan tingginya (t)!"
+          },
+          "vocabulary": [
+            { "id": "Balok", "en": "Cuboid" },
+            { "id": "Rusuk", "en": "Edge" }
+          ],
+          "tip": "Pastikan semua satuan (cm atau m) sudah sama sebelum mengalikan!"
+        }
+      ],
+      "interactiveActivity": {
+        "type": "match-pairs",
+        "title": "Hitung & Cocokkan Volume Bangun Ruang!",
+        "instructions": "Pasangkan ukuran bangun ruang di kiri dengan volumenya di kanan!",
+        "pairs": [
+          { "left": "Kubus rusuk 3 cm", "leftEmoji": "🧊", "right": "27 cm³", "rightEmoji": "✨" },
+          { "left": "Kubus rusuk 5 cm", "leftEmoji": "🧊", "right": "125 cm³", "rightEmoji": "🌟" },
+          { "left": "Balok 4 × 3 × 2 cm", "leftEmoji": "📦", "right": "24 cm³", "rightEmoji": "🎉" },
+          { "left": "Balok 10 × 2 × 5 cm", "leftEmoji": "📦", "right": "100 cm³", "rightEmoji": "🏆" }
+        ],
+        "successMessage": "Hebat! Kamu cepat dan tepat menghitung volume kubus dan balok!"
+      },
+      "practiceQuestions": [
+        {
+          "id": "g5-math-2-p1",
+          "type": "multiple-choice",
+          "prompt": "Sebuah kotak mainan berbentuk kubus dengan panjang rusuk 6 cm. Berapakah volumenya?",
+          "options": [
+            { "id": "a", "label": "18 cm³" },
+            { "id": "b", "label": "36 cm³" },
+            { "id": "c", "label": "216 cm³" },
+            { "id": "d", "label": "108 cm³" }
+          ],
+          "correctAnswer": "c",
+          "explanation": "Volume kubus = 6 × 6 × 6 = 216 cm³."
+        },
+        {
+          "id": "g5-math-2-p2",
+          "type": "multiple-choice",
+          "prompt": "Sebuah kardus berbentuk balok berukuran panjang 10 cm, lebar 4 cm, dan tinggi 5 cm. Volumenya adalah...",
+          "options": [
+            { "id": "a", "label": "19 cm³" },
+            { "id": "b", "label": "100 cm³" },
+            { "id": "c", "label": "200 cm³" },
+            { "id": "d", "label": "400 cm³" }
+          ],
+          "correctAnswer": "c",
+          "explanation": "Volume balok = p × l × t = 10 × 4 × 5 = 200 cm³."
+        },
+        {
+          "id": "g5-math-2-p3",
+          "type": "true-false",
+          "prompt": "Benar atau Salah: Sebuah bangun ruang kubus memiliki 6 sisi yang semuanya berbentuk persegi sama besar.",
+          "options": [
+            { "id": "true", "label": "Benar", "emoji": "✅" },
+            { "id": "false", "label": "Salah", "emoji": "❌" }
+          ],
+          "correctAnswer": "true",
+          "explanation": "Benar! Kubus memiliki 6 sisi persegi kongruen, 12 rusuk sama panjang, dan 8 titik sudut."
+        },
+        {
+          "id": "g5-math-2-p4",
+          "type": "multiple-choice",
+          "prompt": "1 liter air sama volumenya dengan...",
+          "options": [
+            { "id": "a", "label": "100 cm³" },
+            { "id": "b", "label": "1.000 cm³ (1 dm³)" },
+            { "id": "c", "label": "10 cm³" },
+            { "id": "d", "label": "1 m³" }
+          ],
+          "correctAnswer": "b",
+          "explanation": "1 liter = 1 dm³ = 1.000 cm³."
+        },
+        {
+          "id": "g5-math-2-p5",
+          "type": "multiple-choice",
+          "prompt": "Jika 2³ = 8 dan 4³ = 64, maka nilai dari 10³ adalah...",
+          "options": [
+            { "id": "a", "label": "30" },
+            { "id": "b", "label": "100" },
+            { "id": "c", "label": "1.000" },
+            { "id": "d", "label": "10.000" }
+          ],
+          "correctAnswer": "c",
+          "explanation": "10³ = 10 × 10 × 10 = 1.000."
+        }
+      ],
+      "challengeQuestions": [
+        {
+          "id": "g5-math-2-c1",
+          "type": "multiple-choice",
+          "prompt": "Sebuah akuarium balok memiliki panjang 50 cm, lebar 20 cm, dan tinggi 30 cm. Berapa LITER air jika akuarium diisi penuh?",
+          "options": [
+            { "id": "a", "label": "3 liter" },
+            { "id": "b", "label": "30 liter" },
+            { "id": "c", "label": "300 liter" },
+            { "id": "d", "label": "30.000 liter" }
+          ],
+          "correctAnswer": "b",
+          "explanation": "Volume = 50 × 20 × 30 = 30.000 cm³. Karena 1.000 cm³ = 1 liter, maka 30.000 ÷ 1.000 = 30 liter."
+        },
+        {
+          "id": "g5-math-2-c2",
+          "type": "multiple-choice",
+          "prompt": "Volume sebuah balok adalah 120 cm³. Jika panjangnya 6 cm dan lebarnya 4 cm, berapakah tingginya?",
+          "options": [
+            { "id": "a", "label": "4 cm" },
+            { "id": "b", "label": "5 cm" },
+            { "id": "c", "label": "6 cm" },
+            { "id": "d", "label": "10 cm" }
+          ],
+          "correctAnswer": "b",
+          "explanation": "Tinggi = Volume ÷ (panjang × lebar) = 120 ÷ (6 × 4) = 120 ÷ 24 = 5 cm."
+        },
+        {
+          "id": "g5-math-2-c3",
+          "type": "true-false",
+          "prompt": "Benar atau Salah: Jika panjang rusuk sebuah kubus diperbesar menjadi 2 kali lipat, volumenya menjadi 8 kali lipat.",
+          "options": [
+            { "id": "true", "label": "Benar", "emoji": "✅" },
+            { "id": "false", "label": "Salah", "emoji": "❌" }
+          ],
+          "correctAnswer": "true",
+          "explanation": "Benar! Karena volume = s × s × s, maka 2 × 2 × 2 = 8 kali lipat!"
+        }
+      ],
+      "rewards": {
+        "xp": 80,
+        "badgeId": "g5-math-explorer-2",
+        "badgeName": "Insinyur Ruang"
+      }
+    },
+    {
+      "id": "g5-math-speed-distance",
+      "subjectId": "mathematics",
+      "order": 3,
+      "icon": "🚲",
+      "title": "Kecepatan, Jarak, dan Waktu",
+      "englishTitle": "Speed, Distance & Time",
+      "description": "Memahami hubungan antara jarak tempuh, waktu tempuh, dan kecepatan rata-rata.",
+      "estimatedMinutes": 10,
+      "learningObjectives": [
+        "Menggunakan segitiga rumus Jarak (J), Kecepatan (K), dan Waktu (W).",
+        "Menyelesaikan soal cerita kecepatan dalam km/jam."
+      ],
+      "introduction": "Jika sepeda melaju 15 km/jam selama 2 jam, seberapa jauh jarak yang ditempuh? Ayo hitung bersama!",
+      "learningContent": [
+        {
+          "title": "Segitiga Ajaib J-K-W",
+          "text": "Jarak (J), Kecepatan (K), dan Waktu (W) saling berhubungan: Jarak = Kecepatan × Waktu, Kecepatan = Jarak ÷ Waktu, dan Waktu = Jarak ÷ Kecepatan!",
+          "visual": {
+            "type": "comparison-cards",
+            "cards": [
+              { "emoji": "🛣️", "label": "J = K × W (Jarak)" },
+              { "emoji": "🚀", "label": "K = J ÷ W (Kecepatan)" },
+              { "emoji": "⏱️", "label": "W = J ÷ K (Waktu)" }
+            ],
+            "caption": "Jarak di atas (dibagi), sedangkan K dan W di bawah (dikali)!"
+          },
+          "vocabulary": [
+            { "id": "Kecepatan", "en": "Speed" },
+            { "id": "Jarak", "en": "Distance" }
+          ],
+          "tip": "Pastikan satuan waktu di kecepatan (jam/menit) cocok dengan satuan waktu soal!"
+        },
+        {
+          "title": "Contoh Soal Perjalanan",
+          "text": "Bus melaju dengan kecepatan 60 km/jam selama 3 jam. Maka jarak yang ditempuh bus adalah 60 × 3 = 180 km!",
+          "visual": {
+            "type": "scene-card",
+            "emoji": "🚌💨",
+            "title": "60 km/jam × 3 jam = 180 km",
+            "subtitle": "Artinya setiap 1 jam, bus berpindah sejauh 60 kilometer."
+          },
+          "vocabulary": [
+            { "id": "Waktu Tempuh", "en": "Travel Time" },
+            { "id": "Rata-rata", "en": "Average" }
+          ],
+          "tip": "1 jam = 60 menit, jadi 30 menit = 0,5 (1/2) jam!"
+        }
+      ],
+      "interactiveActivity": {
+        "type": "match-pairs",
+        "title": "Cocokkan Soal Perjalanan!",
+        "instructions": "Ketuk data perjalanan di kiri dan pasangkan dengan jawabannya di kanan!",
+        "pairs": [
+          { "left": "K = 50 km/jam, W = 2 jam", "leftEmoji": "🚗", "right": "Jarak = 100 km", "rightEmoji": "🛣️" },
+          { "left": "J = 120 km, W = 2 jam", "leftEmoji": "🚆", "right": "Kecepatan = 60 km/jam", "rightEmoji": "🚀" },
+          { "left": "J = 40 km, K = 20 km/jam", "leftEmoji": "🚲", "right": "Waktu = 2 jam", "rightEmoji": "⏱️" },
+          { "left": "K = 80 km/jam, W = 1/2 jam", "leftEmoji": "🚌", "right": "Jarak = 40 km", "rightEmoji": "🏆" }
+        ],
+        "successMessage": "Keren! Kamu menguasai hubungan Jarak, Kecepatan, dan Waktu!"
+      },
+      "practiceQuestions": [
+        {
+          "id": "g5-math-3-p1",
+          "type": "multiple-choice",
+          "prompt": "Sebuah mobil melaju dengan kecepatan 70 km/jam selama 2 jam. Berapakah jarak yang ditempuh?",
+          "options": [
+            { "id": "a", "label": "35 km" },
+            { "id": "b", "label": "72 km" },
+            { "id": "c", "label": "140 km" },
+            { "id": "d", "label": "210 km" }
+          ],
+          "correctAnswer": "c",
+          "explanation": "Jarak = Kecepatan × Waktu = 70 × 2 = 140 km."
+        },
+        {
+          "id": "g5-math-3-p2",
+          "type": "multiple-choice",
+          "prompt": "Jarak rumah Dito ke sekolah 12 km. Jika Dito bersepeda selama 1 jam, kecepatan rata-rata Dito adalah...",
+          "options": [
+            { "id": "a", "label": "6 km/jam" },
+            { "id": "b", "label": "12 km/jam" },
+            { "id": "c", "label": "24 km/jam" },
+            { "id": "d", "label": "10 km/jam" }
+          ],
+          "correctAnswer": "b",
+          "explanation": "Kecepatan = Jarak ÷ Waktu = 12 km ÷ 1 jam = 12 km/jam."
+        },
+        {
+          "id": "g5-math-3-p3",
+          "type": "true-false",
+          "prompt": "Benar atau Salah: Waktu tempuh dihitung dengan membagi Jarak dengan Kecepatan.",
+          "options": [
+            { "id": "true", "label": "Benar", "emoji": "✅" },
+            { "id": "false", "label": "Salah", "emoji": "❌" }
+          ],
+          "correctAnswer": "true",
+          "explanation": "Benar! Waktu = Jarak ÷ Kecepatan."
+        },
+        {
+          "id": "g5-math-3-p4",
+          "type": "multiple-choice",
+          "prompt": "Sebuah kereta menempuh jarak 180 km dengan kecepatan 90 km/jam. Berapa jam waktu perjalanannya?",
+          "options": [
+            { "id": "a", "label": "1 jam" },
+            { "id": "b", "label": "2 jam" },
+            { "id": "c", "label": "3 jam" },
+            { "id": "d", "label": "4 jam" }
+          ],
+          "correctAnswer": "b",
+          "explanation": "Waktu = 180 ÷ 90 = 2 jam."
+        },
+        {
+          "id": "g5-math-3-p5",
+          "type": "multiple-choice",
+          "prompt": "1 km sama panjangnya dengan...",
+          "options": [
+            { "id": "a", "label": "100 meter" },
+            { "id": "b", "label": "1.000 meter" },
+            { "id": "c", "label": "10 meter" },
+            { "id": "d", "label": "10.000 meter" }
+          ],
+          "correctAnswer": "b",
+          "explanation": "1 kilometer (km) = 1.000 meter (m)."
+        }
+      ],
+      "challengeQuestions": [
+        {
+          "id": "g5-math-3-c1",
+          "type": "multiple-choice",
+          "prompt": "Ayah berangkat pukul 07.00 menuju kota sejauh 100 km dengan kecepatan rata-rata 50 km/jam. Pukul berapakah Ayah tiba?",
+          "options": [
+            { "id": "a", "label": "Pukul 08.00" },
+            { "id": "b", "label": "Pukul 09.00" },
+            { "id": "c", "label": "Pukul 10.00" },
+            { "id": "d", "label": "Pukul 08.30" }
+          ],
+          "correctAnswer": "b",
+          "explanation": "Waktu tempuh = 100 ÷ 50 = 2 jam. Berangkat pukul 07.00 + 2 jam = pukul 09.00."
+        },
+        {
+          "id": "g5-math-3-c2",
+          "type": "multiple-choice",
+          "prompt": "Sari berjalan kaki selama 30 menit (1/2 jam) dengan kecepatan 4 km/jam. Berapa km jarak yang ditempuh Sari?",
+          "options": [
+            { "id": "a", "label": "2 km" },
+            { "id": "b", "label": "4 km" },
+            { "id": "c", "label": "8 km" },
+            { "id": "d", "label": "1 km" }
+          ],
+          "correctAnswer": "a",
+          "explanation": "Jarak = 4 km/jam × 1/2 jam = 2 km."
+        },
+        {
+          "id": "g5-math-3-c3",
+          "type": "true-false",
+          "prompt": "Benar atau Salah: Untuk jarak yang sama, semakin tinggi kecepatan kendaraan, waktu tempuhnya akan semakin singkat.",
+          "options": [
+            { "id": "true", "label": "Benar", "emoji": "✅" },
+            { "id": "false", "label": "Salah", "emoji": "❌" }
+          ],
+          "correctAnswer": "true",
+          "explanation": "Benar! Melaju lebih cepat membuat kita tiba lebih cepat (waktu lebih singkat)."
+        }
+      ],
+      "rewards": {
+        "xp": 80,
+        "badgeId": "g5-math-explorer-3",
+        "badgeName": "Navigator Kecepatan"
+      }
+    }
+  ]
+}

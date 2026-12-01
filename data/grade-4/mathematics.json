@@ -1,0 +1,555 @@
+{
+  "gradeId": "grade-4",
+  "subjectId": "mathematics",
+  "subjectName": "Matematika",
+  "topics": [
+    {
+      "id": "g4-math-factors-multiples",
+      "subjectId": "mathematics",
+      "order": 1,
+      "icon": "🔢",
+      "title": "Faktor dan Kelipatan Bilangan",
+      "englishTitle": "Factors & Multiples",
+      "description": "Menemukan faktor pembagi bilangan, kelipatan berulang, serta mengenal bilangan prima.",
+      "estimatedMinutes": 10,
+      "learningObjectives": [
+        "Menentukan kelipatan dan faktor dari suatu bilangan.",
+        "Mengenal bilangan prima sederhana seperti 2, 3, 5, dan 7."
+      ],
+      "introduction": "Bagaimana cara membagi 12 kue ke kotak dengan jumlah sama tanpa sisa? Yuk pelajari faktor dan kelipatan!",
+      "learningContent": [
+        {
+          "title": "Kelipatan: Lompatan Perkalian Bilangan",
+          "text": "Kelipatan suatu bilangan adalah hasil kali bilangan tersebut dengan 1, 2, 3, 4, dan seterusnya. Contohnya kelipatan 4 adalah: 4, 8, 12, 16, 20, ...",
+          "visual": {
+            "type": "comparison-cards",
+            "cards": [
+              { "emoji": "1️⃣", "label": "4 × 1 = 4" },
+              { "emoji": "2️⃣", "label": "4 × 2 = 8" },
+              { "emoji": "3️⃣", "label": "4 × 3 = 12" },
+              { "emoji": "4️⃣", "label": "4 × 4 = 16" }
+            ],
+            "caption": "Melompat 4 langkah setiap kali: 4, 8, 12, 16!"
+          },
+          "vocabulary": [
+            { "id": "Kelipatan", "en": "Multiple" },
+            { "id": "Faktor", "en": "Factor" }
+          ],
+          "tip": "Kelipatan suatu bilangan selalu lebih besar atau sama dengan bilangan itu sendiri!"
+        },
+        {
+          "title": "Faktor dan Bilangan Prima",
+          "text": "Faktor adalah bilangan yang dapat membagi habis suatu bilangan tanpa sisa. Contoh: faktor dari 6 adalah 1, 2, 3, dan 6. Bilangan yang hanya punya 2 faktor (1 dan dirinya sendiri) disebut bilangan prima (seperti 2, 3, 5, 7)!",
+          "visual": {
+            "type": "scene-card",
+            "emoji": "💎🔢",
+            "title": "Faktor dari 12: 1, 2, 3, 4, 6, 12",
+            "subtitle": "Karena 1×12=12, 2×6=12, dan 3×4=12!"
+          },
+          "vocabulary": [
+            { "id": "Bilangan Prima", "en": "Prime Number" },
+            { "id": "Habis Dibagi", "en": "Divisible" }
+          ],
+          "tip": "Angka 1 bukan bilangan prima karena hanya punya satu faktor, dan 2 adalah satu-satunya bilangan prima genap!"
+        }
+      ],
+      "interactiveActivity": {
+        "type": "classify-bins",
+        "title": "Pilah Faktor dari 12!",
+        "instructions": "Tentukan apakah bilangan berikut merupakan Faktor dari 12 (membagi habis 12) atau Bukan Faktor dari 12!",
+        "bins": [
+          { "id": "faktor", "label": "Faktor dari 12", "emoji": "✅" },
+          { "id": "bukan", "label": "Bukan Faktor 12", "emoji": "❌" }
+        ],
+        "items": [
+          { "emoji": "3️⃣", "label": "Angka 3", "binId": "faktor", "feedback": "Benar! 12 ÷ 3 = 4 tanpa sisa." },
+          { "emoji": "5️⃣", "label": "Angka 5", "binId": "bukan", "feedback": "Tepat! 12 dibagi 5 masih bersisa 2." },
+          { "emoji": "4️⃣", "label": "Angka 4", "binId": "faktor", "feedback": "Hebat! 12 ÷ 4 = 3 tanpa sisa." },
+          { "emoji": "7️⃣", "label": "Angka 7", "binId": "bukan", "feedback": "Benar! 7 tidak dapat membagi habis 12." }
+        ],
+        "successMessage": "Keren! Kamu memahami konsep faktor bilangan dengan tepat!"
+      },
+      "practiceQuestions": [
+        {
+          "id": "g4-math-1-p1",
+          "type": "multiple-choice",
+          "prompt": "Lima bilangan pertama kelipatan 6 adalah...",
+          "options": [
+            { "id": "a", "label": "6, 12, 18, 24, 30" },
+            { "id": "b", "label": "6, 10, 14, 18, 22" },
+            { "id": "c", "label": "1, 2, 3, 6, 12" },
+            { "id": "d", "label": "6, 12, 16, 24, 36" }
+          ],
+          "correctAnswer": "a",
+          "explanation": "6×1=6, 6×2=12, 6×3=18, 6×4=24, 6×5=30."
+        },
+        {
+          "id": "g4-math-1-p2",
+          "type": "multiple-choice",
+          "prompt": "Semua faktor dari bilangan 10 adalah...",
+          "options": [
+            { "id": "a", "label": "1, 2, 5, 10" },
+            { "id": "b", "label": "1, 3, 5, 10" },
+            { "id": "c", "label": "2, 4, 5, 10" },
+            { "id": "d", "label": "10, 20, 30" }
+          ],
+          "correctAnswer": "a",
+          "explanation": "10 habis dibagi oleh 1, 2, 5, dan 10 (1×10=10 dan 2×5=10)."
+        },
+        {
+          "id": "g4-math-1-p3",
+          "type": "true-false",
+          "prompt": "Benar atau Salah: Bilangan 7 termasuk bilangan prima.",
+          "options": [
+            { "id": "true", "label": "Benar", "emoji": "✅" },
+            { "id": "false", "label": "Salah", "emoji": "❌" }
+          ],
+          "correctAnswer": "true",
+          "explanation": "Benar! Bilangan 7 hanya habis dibagi oleh 1 dan 7."
+        },
+        {
+          "id": "g4-math-1-p4",
+          "type": "multiple-choice",
+          "prompt": "Bilangan kelipatan persekutuan terkecil (KPK) dari 3 dan 4 adalah...",
+          "options": [
+            { "id": "a", "label": "7" },
+            { "id": "b", "label": "12" },
+            { "id": "c", "label": "24" },
+            { "id": "d", "label": "6" }
+          ],
+          "correctAnswer": "b",
+          "explanation": "Kelipatan 3: 3, 6, 9, 12... Kelipatan 4: 4, 8, 12... Bilangan sama paling kecil adalah 12."
+        },
+        {
+          "id": "g4-math-1-p5",
+          "type": "image-based",
+          "prompt": "Manakah yang merupakan bilangan prima genap satu-satunya?",
+          "visual": {
+            "type": "comparison-cards",
+            "cards": [
+              { "emoji": "2️⃣", "label": "2" },
+              { "emoji": "4️⃣", "label": "4" },
+              { "emoji": "6️⃣", "label": "6" },
+              { "emoji": "9️⃣", "label": "9" }
+            ]
+          },
+          "options": [
+            { "id": "a", "label": "2" },
+            { "id": "b", "label": "4" },
+            { "id": "c", "label": "6" },
+            { "id": "d", "label": "9" }
+          ],
+          "correctAnswer": "a",
+          "explanation": "2 hanya memiliki dua faktor (1 dan 2), sedangkan 4 dan 6 punya lebih dari dua faktor."
+        }
+      ],
+      "challengeQuestions": [
+        {
+          "id": "g4-math-1-c1",
+          "type": "multiple-choice",
+          "prompt": "Lampu A menyala setiap 4 detik dan lampu B menyala setiap 6 detik. Jika menyala bersamaan pada detik ke-0, pada detik ke berapa keduanya menyala bersamaan lagi?",
+          "options": [
+            { "id": "a", "label": "Detik ke-10" },
+            { "id": "b", "label": "Detik ke-12" },
+            { "id": "c", "label": "Detik ke-16" },
+            { "id": "d", "label": "Detik ke-24" }
+          ],
+          "correctAnswer": "b",
+          "explanation": "Kelipatan 4 (4, 8, 12...) dan kelipatan 6 (6, 12...) bertemu pertama kali di angka 12 (KPK dari 4 dan 6)."
+        },
+        {
+          "id": "g4-math-1-c2",
+          "type": "multiple-choice",
+          "prompt": "Faktor Persekutuan Terbesar (FPB) dari 12 dan 18 adalah...",
+          "options": [
+            { "id": "a", "label": "2" },
+            { "id": "b", "label": "3" },
+            { "id": "c", "label": "6" },
+            { "id": "d", "label": "9" }
+          ],
+          "correctAnswer": "c",
+          "explanation": "Faktor 12: 1,2,3,4,6,12. Faktor 18: 1,2,3,6,9,18. Faktor sama yang paling besar adalah 6."
+        },
+        {
+          "id": "g4-math-1-c3",
+          "type": "true-false",
+          "prompt": "Benar atau Salah: Bilangan 15 merupakan bilangan prima karena merupakan bilangan ganjil.",
+          "options": [
+            { "id": "true", "label": "Benar", "emoji": "✅" },
+            { "id": "false", "label": "Salah", "emoji": "❌" }
+          ],
+          "correctAnswer": "false",
+          "explanation": "Salah! Tidak semua bilangan ganjil itu prima; 15 bisa dibagi 3 dan 5 (faktornya 1, 3, 5, 15)."
+        }
+      ],
+      "rewards": {
+        "xp": 75,
+        "badgeId": "g4-math-explorer-1",
+        "badgeName": "Pemburu Faktor"
+      }
+    },
+    {
+      "id": "g4-math-equivalent-fractions",
+      "subjectId": "mathematics",
+      "order": 2,
+      "icon": "➗",
+      "title": "Pecahan Senilai dan Desimal Dasar",
+      "englishTitle": "Equivalent Fractions & Decimals",
+      "description": "Menentukan pecahan senilai serta mengubah pecahan persepuluhan menjadi bilangan desimal.",
+      "estimatedMinutes": 10,
+      "learningObjectives": [
+        "Menemukan pecahan senilai dengan mengalikan atau membagi pembilang dan penyebut.",
+        "Mengenal penulisan desimal sederhana seperti 0,5 dan 0,25."
+      ],
+      "introduction": "Tahukah kamu bahwa 1/2 piza sama banyaknya dengan 2/4 piza? Ayo pelajari pecahan senilai dan desimal!",
+      "learningContent": [
+        {
+          "title": "Pecahan Senilai",
+          "text": "Pecahan senilai memiliki nilai yang sama meskipun angkanya berbeda. Caranya: kalikan atau bagilah pembilang dan penyebut dengan angka yang sama (bukan 0)!",
+          "visual": {
+            "type": "comparison-cards",
+            "cards": [
+              { "emoji": "🍕", "label": "1/2 = (1×2)/(2×2) = 2/4" },
+              { "emoji": "🍫", "label": "1/2 = (1×3)/(2×3) = 3/6" }
+            ],
+            "caption": "1/2, 2/4, dan 3/6 bernilai sama besar (setengah bagian)!"
+          },
+          "vocabulary": [
+            { "id": "Pecahan Senilai", "en": "Equivalent Fractions" },
+            { "id": "Sederhana", "en": "Simplified" }
+          ],
+          "tip": "Membagi pembilang dan penyebut dengan FPB-nya menghasilkan pecahan paling sederhana!"
+        },
+        {
+          "title": "Mengenal Bilangan Desimal",
+          "text": "Pecahan dengan penyebut 10 atau 100 dapat ditulis sebagai bilangan berkoma (desimal). Contoh: 3/10 = 0,3 dan 5/10 = 0,5 (sama dengan 1/2).",
+          "visual": {
+            "type": "comparison-cards",
+            "cards": [
+              { "emoji": "🔟", "label": "1/10 = 0,1", "english": "One Tenth" },
+              { "emoji": "🌓", "label": "5/10 = 1/2 = 0,5", "english": "Zero Point Five" },
+              { "emoji": "💯", "label": "25/100 = 1/4 = 0,25", "english": "One Quarter" }
+            ],
+            "caption": "Satu angka di belakang koma berarti per sepuluh (/10)."
+          },
+          "vocabulary": [
+            { "id": "Desimal", "en": "Decimal" },
+            { "id": "Persen", "en": "Percent" }
+          ],
+          "tip": "Pada 0,7 ada 1 angka di belakang koma, jadi pecahannya adalah 7/10!"
+        }
+      ],
+      "interactiveActivity": {
+        "type": "match-pairs",
+        "title": "Cocokkan Pecahan Senilai & Desimal!",
+        "instructions": "Pasangkan pecahan di kiri dengan bentuk senilai atau desimalnya di kanan!",
+        "pairs": [
+          { "left": "1/2", "leftEmoji": "🌗", "right": "0,5", "rightEmoji": "✨" },
+          { "left": "3/10", "leftEmoji": "🔟", "right": "0,3", "rightEmoji": "🌟" },
+          { "left": "2/3", "leftEmoji": "🍰", "right": "4/6", "rightEmoji": "🎉" },
+          { "left": "1/4", "leftEmoji": "🍕", "right": "0,25", "rightEmoji": "🏆" }
+        ],
+        "successMessage": "Mantap! Kamu mahir menghubungkan pecahan senilai dan desimal!"
+      },
+      "practiceQuestions": [
+        {
+          "id": "g4-math-2-p1",
+          "type": "multiple-choice",
+          "prompt": "Pecahan yang SENILAI dengan 2/5 adalah...",
+          "options": [
+            { "id": "a", "label": "4/10" },
+            { "id": "b", "label": "4/5" },
+            { "id": "c", "label": "2/10" },
+            { "id": "d", "label": "5/2" }
+          ],
+          "correctAnswer": "a",
+          "explanation": "Pembilang dan penyebut dikali 2: (2×2)/(5×2) = 4/10."
+        },
+        {
+          "id": "g4-math-2-p2",
+          "type": "multiple-choice",
+          "prompt": "Bentuk desimal dari pecahan 7/10 adalah...",
+          "options": [
+            { "id": "a", "label": "0,07" },
+            { "id": "b", "label": "0,7" },
+            { "id": "c", "label": "7,1" },
+            { "id": "d", "label": "1,7" }
+          ],
+          "correctAnswer": "b",
+          "explanation": "7 per sepuluh memiliki satu angka di belakang koma, ditulis 0,7."
+        },
+        {
+          "id": "g4-math-2-p3",
+          "type": "true-false",
+          "prompt": "Benar atau Salah: Pecahan 6/8 dapat disederhanakan menjadi 3/4.",
+          "options": [
+            { "id": "true", "label": "Benar", "emoji": "✅" },
+            { "id": "false", "label": "Salah", "emoji": "❌" }
+          ],
+          "correctAnswer": "true",
+          "explanation": "Benar! Pembilang dan penyebut sama-sama dibagi 2: (6÷2)/(8÷2) = 3/4."
+        },
+        {
+          "id": "g4-math-2-p4",
+          "type": "multiple-choice",
+          "prompt": "Bentuk pecahan paling sederhana dari 0,5 adalah...",
+          "options": [
+            { "id": "a", "label": "1/5" },
+            { "id": "b", "label": "1/2" },
+            { "id": "c", "label": "2/5" },
+            { "id": "d", "label": "5/100" }
+          ],
+          "correctAnswer": "b",
+          "explanation": "0,5 = 5/10, disederhanakan dengan dibagi 5 menjadi 1/2."
+        },
+        {
+          "id": "g4-math-2-p5",
+          "type": "image-based",
+          "prompt": "Ani meminum 0,4 liter air, sedangkan Budi meminum 0,6 liter air. Siapakah yang minum lebih banyak?",
+          "visual": {
+            "type": "comparison-cards",
+            "cards": [
+              { "emoji": "👧", "label": "Ani: 0,4 liter" },
+              { "emoji": "👦", "label": "Budi: 0,6 liter" }
+            ]
+          },
+          "options": [
+            { "id": "a", "label": "Ani" },
+            { "id": "b", "label": "Budi" },
+            { "id": "c", "label": "Sama banyak" },
+            { "id": "d", "label": "Tidak bisa dibandingkan" }
+          ],
+          "correctAnswer": "b",
+          "explanation": "0,6 (6/10) lebih besar daripada 0,4 (4/10)."
+        }
+      ],
+      "challengeQuestions": [
+        {
+          "id": "g4-math-2-c1",
+          "type": "multiple-choice",
+          "prompt": "Agar pecahan 3/4 = .../12 menjadi benar, angka yang mengisi titik-titik adalah...",
+          "options": [
+            { "id": "a", "label": "6" },
+            { "id": "b", "label": "9" },
+            { "id": "c", "label": "8" },
+            { "id": "d", "label": "12" }
+          ],
+          "correctAnswer": "b",
+          "explanation": "Penyebut 4 menjadi 12 karena dikali 3. Maka pembilang juga dikali 3: 3 × 3 = 9, jadi 9/12."
+        },
+        {
+          "id": "g4-math-2-c2",
+          "type": "multiple-choice",
+          "prompt": "Panjang pita merah 0,7 m dan pita putih 0,3 m. Berapa total panjang kedua pita tersebut?",
+          "options": [
+            { "id": "a", "label": "0,10 m" },
+            { "id": "b", "label": "1,0 m" },
+            { "id": "c", "label": "0,4 m" },
+            { "id": "d", "label": "1,3 m" }
+          ],
+          "correctAnswer": "b",
+          "explanation": "0,7 + 0,3 = 7/10 + 3/10 = 10/10 = 1,0 meter!"
+        },
+        {
+          "id": "g4-math-2-c3",
+          "type": "true-false",
+          "prompt": "Benar atau Salah: 0,8 nilainya lebih besar daripada 3/4 (0,75).",
+          "options": [
+            { "id": "true", "label": "Benar", "emoji": "✅" },
+            { "id": "false", "label": "Salah", "emoji": "❌" }
+          ],
+          "correctAnswer": "true",
+          "explanation": "Benar! 0,8 sama dengan 0,80 atau 80/100, lebih besar daripada 75/100 (0,75)."
+        }
+      ],
+      "rewards": {
+        "xp": 75,
+        "badgeId": "g4-math-explorer-2",
+        "badgeName": "Master Desimal"
+      }
+    },
+    {
+      "id": "g4-math-angles-shapes",
+      "subjectId": "mathematics",
+      "order": 3,
+      "icon": "📐",
+      "title": "Sudut dan Jenis Bangun Datar",
+      "englishTitle": "Angles & Polygons",
+      "description": "Mengenal sudut siku-siku, lancip, dan tumpul serta sifat bangun datar segibanyak.",
+      "estimatedMinutes": 9,
+      "learningObjectives": [
+        "Membedakan sudut siku-siku (90°), sudut lancip (<90°), dan sudut tumpul (>90°).",
+        "Mengidentifikasi bangun datar berdasarkan besar sudut dan panjang sisinya."
+      ],
+      "introduction": "Perhatikan pojok buku dan jarum jam! Keduanya membentuk sudut dengan ukuran berbeda. Ayo pelajari jenis sudut!",
+      "learningContent": [
+        {
+          "title": "Tiga Jenis Sudut Utama",
+          "text": "Sudut diukur dalam satuan derajat (°). Sudut siku-siku besarnya tepat 90° (seperti pojok buku). Sudut lancip kurang dari 90° (runcing), dan sudut tumpul lebih dari 90° hingga kurang dari 180° (terbuka lebar).",
+          "visual": {
+            "type": "comparison-cards",
+            "cards": [
+              { "emoji": "📐", "label": "Siku-siku (= 90°)", "english": "Right Angle" },
+              { "emoji": "🍕", "label": "Lancip (< 90°)", "english": "Acute Angle" },
+              { "emoji": "📖", "label": "Tumpul (> 90°)", "english": "Obtuse Angle" }
+            ],
+            "caption": "Alat untuk mengukur besar sudut secara tepat disebut busur derajat!"
+          },
+          "vocabulary": [
+            { "id": "Sudut Siku-siku", "en": "Right Angle" },
+            { "id": "Busur Derajat", "en": "Protractor" }
+          ],
+          "tip": "Bandingkan sudut dengan pojok kertas buku: lebih sempit = lancip, sama pas = siku-siku, lebih lebar = tumpul!"
+        },
+        {
+          "title": "Jumlah Sudut dalam Segitiga dan Segiempat",
+          "text": "Setiap segitiga memiliki 3 sudut yang jika dijumlahkan selalu tepat 180°. Setiap segiempat (persegi, persegi panjang) memiliki 4 sudut yang jumlahnya 360°.",
+          "visual": {
+            "type": "shapes-svg",
+            "shapes": [
+              { "shape": "triangle", "label": "Segitiga (Total 180°)" },
+              { "shape": "square", "label": "Persegi (4 × 90° = 360°)" }
+            ],
+            "caption": "Persegi dan persegi panjang memiliki keempat sudut berupa siku-siku (90°)."
+          },
+          "vocabulary": [
+            { "id": "Sudut Lancip", "en": "Acute Angle" },
+            { "id": "Sudut Tumpul", "en": "Obtuse Angle" }
+          ],
+          "tip": "Jarum jam pukul 03.00 membentuk sudut siku-siku tepat 90°!"
+        }
+      ],
+      "interactiveActivity": {
+        "type": "classify-bins",
+        "title": "Klasifikasikan Besar Sudut!",
+        "instructions": "Masukkan setiap ukuran sudut ke kelompok Lancip, Siku-siku, atau Tumpul!",
+        "bins": [
+          { "id": "lancip", "label": "Lancip (< 90°)", "emoji": "🔺" },
+          { "id": "siku", "label": "Siku-siku (= 90°)", "emoji": "📐" },
+          { "id": "tumpul", "label": "Tumpul (> 90°)", "emoji": "📖" }
+        ],
+        "items": [
+          { "emoji": "🕒", "label": "Sudut 90°", "binId": "siku", "feedback": "Tepat! Tepat 90° adalah sudut siku-siku." },
+          { "emoji": "🍕", "label": "Sudut 45°", "binId": "lancip", "feedback": "Benar! 45° lebih kecil dari 90°, jadi sudut lancip." },
+          { "emoji": "🕰️", "label": "Sudut 120°", "binId": "tumpul", "feedback": "Hebat! 120° lebih besar dari 90°, jadi sudut tumpul." },
+          { "emoji": "✂️", "label": "Sudut 65°", "binId": "lancip", "feedback": "Bagus! 65° kurang dari 90° sehingga termasuk sudut lancip." }
+        ],
+        "successMessage": "Luar biasa! Kamu mahir membedakan sudut lancip, siku-siku, dan tumpul!"
+      },
+      "practiceQuestions": [
+        {
+          "id": "g4-math-3-p1",
+          "type": "multiple-choice",
+          "prompt": "Alat ukur matematika yang digunakan untuk mengukur besar sudut dalam derajat adalah...",
+          "options": [
+            { "id": "a", "label": "Jangka" },
+            { "id": "b", "label": "Busur derajat" },
+            { "id": "c", "label": "Meteran gulung" },
+            { "id": "d", "label": "Timbangan" }
+          ],
+          "correctAnswer": "b",
+          "explanation": "Busur derajat berbentuk setengah lingkaran berskala 0° hingga 180° untuk mengukur sudut."
+        },
+        {
+          "id": "g4-math-3-p2",
+          "type": "multiple-choice",
+          "prompt": "Sudut yang besarnya 135° termasuk jenis sudut...",
+          "options": [
+            { "id": "a", "label": "Lancip" },
+            { "id": "b", "label": "Siku-siku" },
+            { "id": "c", "label": "Tumpul" },
+            { "id": "d", "label": "Nol" }
+          ],
+          "correctAnswer": "c",
+          "explanation": "Karena 135° berada di antara 90° dan 180°, sudut tersebut adalah sudut tumpul."
+        },
+        {
+          "id": "g4-math-3-p3",
+          "type": "true-false",
+          "prompt": "Benar atau Salah: Keempat sudut pada bangun persegi panjang masing-masing besarnya 90° (siku-siku).",
+          "options": [
+            { "id": "true", "label": "Benar", "emoji": "✅" },
+            { "id": "false", "label": "Salah", "emoji": "❌" }
+          ],
+          "correctAnswer": "true",
+          "explanation": "Benar! Semua sudut pojok persegi dan persegi panjang adalah siku-siku (90°)."
+        },
+        {
+          "id": "g4-math-3-p4",
+          "type": "image-based",
+          "prompt": "Pada pukul 03.00 tepat, kedua jarum jam dinding membentuk sudut...",
+          "visual": {
+            "type": "scene-card",
+            "emoji": "🕒",
+            "title": "Pukul 03.00"
+          },
+          "options": [
+            { "id": "a", "label": "Lancip" },
+            { "id": "b", "label": "Siku-siku (90°)" },
+            { "id": "c", "label": "Tumpul" },
+            { "id": "d", "label": "Lurus (180°)" }
+          ],
+          "correctAnswer": "b",
+          "explanation": "Satu lingkaran jam (360°) terbagi 12 angka (30° per angka). Dari 12 ke 3 berjarak 3 × 30° = 90° (siku-siku)."
+        },
+        {
+          "id": "g4-math-3-p5",
+          "type": "multiple-choice",
+          "prompt": "Jumlah seluruh sudut dalam sebuah segitiga sama sisi adalah...",
+          "options": [
+            { "id": "a", "label": "90°" },
+            { "id": "b", "label": "180°" },
+            { "id": "c", "label": "270°" },
+            { "id": "d", "label": "360°" }
+          ],
+          "correctAnswer": "b",
+          "explanation": "Setiap segitiga memiliki jumlah ketiga sudut sebesar 180° (pada segitiga sama sisi: 60° + 60° + 60°)."
+        }
+      ],
+      "challengeQuestions": [
+        {
+          "id": "g4-math-3-c1",
+          "type": "multiple-choice",
+          "prompt": "Sebuah segitiga siku-siku memiliki satu sudut 90° dan satu sudut 30°. Berapa besar sudut ketiganya?",
+          "options": [
+            { "id": "a", "label": "45°" },
+            { "id": "b", "label": "60°" },
+            { "id": "c", "label": "90°" },
+            { "id": "d", "label": "120°" }
+          ],
+          "correctAnswer": "b",
+          "explanation": "Jumlah sudut segitiga = 180°. Maka sudut ketiga = 180° − 90° − 30° = 60°."
+        },
+        {
+          "id": "g4-math-3-c2",
+          "type": "multiple-choice",
+          "prompt": "Pada pukul 02.00 tepat, besar sudut terkecil yang dibentuk oleh jarum pendek dan jarum panjang jam adalah...",
+          "options": [
+            { "id": "a", "label": "30°" },
+            { "id": "b", "label": "60°" },
+            { "id": "c", "label": "90°" },
+            { "id": "d", "label": "120°" }
+          ],
+          "correctAnswer": "b",
+          "explanation": "Setiap perpindahan 1 angka pada jam bernilai 360° ÷ 12 = 30°. Dari 12 ke 2 = 2 × 30° = 60° (lancip)."
+        },
+        {
+          "id": "g4-math-3-c3",
+          "type": "true-false",
+          "prompt": "Benar atau Salah: Satu sudut lurus besarnya 180°, sama dengan gabungan dua sudut siku-siku.",
+          "options": [
+            { "id": "true", "label": "Benar", "emoji": "✅" },
+            { "id": "false", "label": "Salah", "emoji": "❌" }
+          ],
+          "correctAnswer": "true",
+          "explanation": "Benar! 90° + 90° = 180°."
+        }
+      ],
+      "rewards": {
+        "xp": 75,
+        "badgeId": "g4-math-explorer-3",
+        "badgeName": "Ahli Sudut"
+      }
+    }
+  ]
+}

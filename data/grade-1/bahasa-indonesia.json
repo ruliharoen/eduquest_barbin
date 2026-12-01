@@ -1,0 +1,545 @@
+{
+  "gradeId": "grade-1",
+  "subjectId": "bahasa-indonesia",
+  "subjectName": "Bahasa Indonesia",
+  "topics": [
+    {
+      "id": "g1-bi-letters-sounds",
+      "subjectId": "bahasa-indonesia",
+      "order": 1,
+      "icon": "🔤",
+      "title": "Huruf dan Bunyi",
+      "englishTitle": "Letters & Sounds",
+      "description": "Mengenal huruf vokal (a, i, u, e, o), huruf konsonan, serta bunyi awal kata.",
+      "estimatedMinutes": 8,
+      "learningObjectives": [
+        "Membedakan huruf vokal dan konsonan dengan tepat.",
+        "Menemukan bunyi huruf awal dari nama benda di sekitar."
+      ],
+      "introduction": "Setiap kata dimulai dari bunyi huruf yang seru. Ayo kenali huruf vokal dan konsonan bersama Kiko!",
+      "learningContent": [
+        {
+          "title": "Lima Huruf Vokal Sahabat Kita",
+          "text": "Huruf vokal adalah huruf yang mengeluarkan bunyi terbuka dengan jelas: A, I, U, E, dan O.",
+          "visual": {
+            "type": "comparison-cards",
+            "cards": [
+              { "emoji": "🅰️", "label": "A - Apel", "english": "Apple" },
+              { "emoji": "🐟", "label": "I - Ikan", "english": "Fish" },
+              { "emoji": "🐍", "label": "U - Ular", "english": "Snake" },
+              { "emoji": "🦅", "label": "E - Elang", "english": "Eagle" },
+              { "emoji": "🍊", "label": "O - Obat", "english": "Medicine" }
+            ],
+            "caption": "Ingat lima huruf vokal: A, I, U, E, O!"
+          },
+          "vocabulary": [
+            { "id": "Huruf Vokal", "en": "Vowels" },
+            { "id": "Huruf", "en": "Letters" }
+          ],
+          "tip": "Ucapkan A - I - U - E - O sambil tersenyum agar mudah diingat!"
+        },
+        {
+          "title": "Huruf Konsonan dan Bunyi Awal",
+          "text": "Selain a, i, u, e, o, huruf lainnya disebut huruf konsonan, seperti B, C, D, M, S, dan K. Saat digabung dengan vokal, mereka membentuk bunyi suku kata!",
+          "visual": {
+            "type": "comparison-cards",
+            "cards": [
+              { "emoji": "⚽", "label": "B - Bola", "english": "Ball" },
+              { "emoji": "🐱", "label": "K - Kucing", "english": "Cat" },
+              { "emoji": "📖", "label": "B - Buku", "english": "Book" },
+              { "emoji": "☀️", "label": "M - Matahari", "english": "Sun" }
+            ],
+            "caption": "Perhatikan huruf pertama saat kamu menyebutkan nama gambar!"
+          },
+          "vocabulary": [
+            { "id": "Konsonan", "en": "Consonants" },
+            { "id": "Bunyi", "en": "Sounds" }
+          ],
+          "tip": "Dengarkan bunyi paling depan ketika kamu mengucapkan satu kata."
+        }
+      ],
+      "interactiveActivity": {
+        "type": "classify-bins",
+        "title": "Pilah Huruf Vokal dan Konsonan!",
+        "instructions": "Masukkan setiap kartu huruf ke kotak Vokal atau Konsonan yang tepat!",
+        "bins": [
+          { "id": "vokal", "label": "Huruf Vokal (a,i,u,e,o)", "emoji": "🎵" },
+          { "id": "konsonan", "label": "Huruf Konsonan", "emoji": "🔤" }
+        ],
+        "items": [
+          { "emoji": "🅰️", "label": "Huruf A", "binId": "vokal", "feedback": "Tepat! A adalah huruf vokal." },
+          { "emoji": "🅱️", "label": "Huruf B", "binId": "konsonan", "feedback": "Benar! B adalah huruf konsonan." },
+          { "emoji": "ℹ️", "label": "Huruf I", "binId": "vokal", "feedback": "Bagus! I termasuk huruf vokal." },
+          { "emoji": "🇲", "label": "Huruf M", "binId": "konsonan", "feedback": "Hebat! M adalah huruf konsonan." },
+          { "emoji": "🅾️", "label": "Huruf O", "binId": "vokal", "feedback": "Sempurna! O adalah huruf vokal." }
+        ],
+        "successMessage": "Keren! Kamu sudah bisa membedakan huruf vokal dan huruf konsonan!"
+      },
+      "practiceQuestions": [
+        {
+          "id": "g1-bi-1-p1",
+          "type": "multiple-choice",
+          "prompt": "Manakah kelompok yang semuanya merupakan huruf VOKAL?",
+          "englishHint": "Which are all vowels?",
+          "options": [
+            { "id": "a", "label": "a, b, c, d, e" },
+            { "id": "b", "label": "a, i, u, e, o" },
+            { "id": "c", "label": "b, c, d, f, g" },
+            { "id": "d", "label": "m, n, o, p, q" }
+          ],
+          "correctAnswer": "b",
+          "explanation": "Huruf vokal dalam abjad ada lima, yaitu a, i, u, e, dan o."
+        },
+        {
+          "id": "g1-bi-1-p2",
+          "type": "image-based",
+          "prompt": "Gambar apakah ini, dan huruf apakah yang menjadi bunyi awalnya?",
+          "visual": {
+            "type": "scene-card",
+            "emoji": "🍌",
+            "title": "Buah apakah ini?",
+            "subtitle": "Sebutkan namanya pelan-pelan!"
+          },
+          "options": [
+            { "id": "a", "label": "Huruf B" },
+            { "id": "b", "label": "Huruf P" },
+            { "id": "c", "label": "Huruf S" },
+            { "id": "d", "label": "Huruf A" }
+          ],
+          "correctAnswer": "b",
+          "explanation": "Kata 'pisang' dimulai dengan bunyi huruf P."
+        },
+        {
+          "id": "g1-bi-1-p3",
+          "type": "true-false",
+          "prompt": "Benar atau Salah: Huruf K pada kata 'kucing' adalah huruf konsonan.",
+          "options": [
+            { "id": "true", "label": "Benar", "emoji": "✅" },
+            { "id": "false", "label": "Salah", "emoji": "❌" }
+          ],
+          "correctAnswer": "true",
+          "explanation": "Benar! K bukan bagian dari a, i, u, e, o, sehingga K termasuk huruf konsonan."
+        },
+        {
+          "id": "g1-bi-1-p4",
+          "type": "image-based",
+          "prompt": "Pilih gambar benda yang namanya diawali dengan huruf M!",
+          "options": [
+            { "id": "a", "label": "Topi", "emoji": "👒" },
+            { "id": "b", "label": "Meja", "emoji": "🪑" },
+            { "id": "c", "label": "Bola", "emoji": "⚽" },
+            { "id": "d", "label": "Ikan", "emoji": "🐟" }
+          ],
+          "correctAnswer": "b",
+          "explanation": "Kata 'meja' dimulai dengan huruf M, sedangkan topi (T), bola (B), dan ikan (I)."
+        },
+        {
+          "id": "g1-bi-1-p5",
+          "type": "multiple-choice",
+          "prompt": "Pada kata 'BUKU', ada huruf vokal apa saja?",
+          "options": [
+            { "id": "a", "label": "Huruf B dan K" },
+            { "id": "b", "label": "Huruf U saja" },
+            { "id": "c", "label": "Huruf A dan I" },
+            { "id": "d", "label": "Huruf O dan E" }
+          ],
+          "correctAnswer": "b",
+          "explanation": "Kata B-U-K-U memiliki dua huruf konsonan (B, K) dan huruf vokal U."
+        }
+      ],
+      "challengeQuestions": [
+        {
+          "id": "g1-bi-1-c1",
+          "type": "multiple-choice",
+          "prompt": "Kata manakah yang diawali huruf vokal dan diakhiri huruf vokal juga?",
+          "options": [
+            { "id": "a", "label": "Apel" },
+            { "id": "b", "label": "Ibu" },
+            { "id": "c", "label": "Rumah" },
+            { "id": "d", "label": "Pensil" }
+          ],
+          "correctAnswer": "b",
+          "explanation": "Kata 'Ibu' diawali huruf vokal I dan diakhiri huruf vokal U."
+        },
+        {
+          "id": "g1-bi-1-c2",
+          "type": "multiple-choice",
+          "prompt": "Dua hewan yang sama-sama diawali bunyi suku kata 'KA' adalah...",
+          "options": [
+            { "id": "a", "label": "Kambing dan Katak" },
+            { "id": "b", "label": "Kucing dan Kelinci" },
+            { "id": "c", "label": "Bebek dan Burung" },
+            { "id": "d", "label": "Ikan dan Sapi" }
+          ],
+          "correctAnswer": "a",
+          "explanation": "Kam-bing dan Ka-tak sama-sama berbunyi awal 'ka'!"
+        },
+        {
+          "id": "g1-bi-1-c3",
+          "type": "true-false",
+          "prompt": "Benar atau Salah: Kata 'bola' dan 'baju' memiliki huruf awal yang sama, tetapi bunyi vokal pertamanya berbeda.",
+          "options": [
+            { "id": "true", "label": "Benar", "emoji": "✅" },
+            { "id": "false", "label": "Salah", "emoji": "❌" }
+          ],
+          "correctAnswer": "true",
+          "explanation": "Benar! Keduanya diawali huruf B, namun 'bola' memakai vokal O (bo) dan 'baju' memakai vokal A (ba)."
+        }
+      ],
+      "rewards": {
+        "xp": 50,
+        "badgeId": "bi-explorer-1",
+        "badgeName": "Sahabat Huruf"
+      }
+    },
+    {
+      "id": "g1-bi-words-sentences",
+      "subjectId": "bahasa-indonesia",
+      "order": 2,
+      "icon": "💬",
+      "title": "Membaca Kata dan Kalimat Sederhana",
+      "englishTitle": "Reading Words & Sentences",
+      "description": "Merangkai suku kata menjadi kata bermakna dan membaca kalimat pendek sehari-hari.",
+      "estimatedMinutes": 10,
+      "learningObjectives": [
+        "Menggabungkan suku kata sederhana menjadi kata yang utuh.",
+        "Memahami makna kalimat pendek dengan bantuan gambar."
+      ],
+      "introduction": "Dari suku kata 'bu-ku' menjadi 'buku'! Ayo susun kata dan baca kalimat pertamamu.",
+      "learningContent": [
+        {
+          "title": "Merangkai Suku Kata Menjadi Kata",
+          "text": "Satu kata bisa dibagi menjadi bagian kecil bernama suku kata. Jika digabungkan dan dibaca sambung, terbentuklah kata yang bermakna!",
+          "visual": {
+            "type": "comparison-cards",
+            "cards": [
+              { "emoji": "📖", "label": "bu + ku = buku", "english": "Book" },
+              { "emoji": "⚽", "label": "bo + la = bola", "english": "Ball" },
+              { "emoji": "🥛", "label": "su + su = susu", "english": "Milk" },
+              { "emoji": "👟", "label": "se + pa + tu = sepatu", "english": "Shoes" }
+            ],
+            "caption": "Baca perlahan suku kata demi suku kata, lalu gabungkan!"
+          },
+          "vocabulary": [
+            { "id": "Kata", "en": "Word" },
+            { "id": "Suku Kata", "en": "Syllable" }
+          ],
+          "tip": "Tepuk tangan setiap kali mengucapkan satu suku kata: bu (tepuk) - ku (tepuk)!"
+        },
+        {
+          "title": "Membaca Kalimat Pendek dengan Jelas",
+          "text": "Beberapa kata yang disusun rapi membentuk kalimat. Kalimat berita biasanya diakhiri tanda titik (.).",
+          "visual": {
+            "type": "scene-card",
+            "emoji": "👦📚",
+            "title": "Adi membaca buku.",
+            "subtitle": "Siapa yang membaca? Adi. Apa yang dibaca? Buku."
+          },
+          "vocabulary": [
+            { "id": "Kalimat", "en": "Sentence" },
+            { "id": "Membaca", "en": "Reading" }
+          ],
+          "tip": "Kalimat sederhana mudah dipahami jika kamu mencari siapa pelakunya dan apa yang dilakukan!"
+        }
+      ],
+      "interactiveActivity": {
+        "type": "sequence-builder",
+        "title": "Susun Kalimat Rapi!",
+        "instructions": "Ketuk kartu kata di bawah ini secara berurutan menjadi kalimat: \"Ibu beli buku\"",
+        "tiles": ["buku", "Ibu", "beli"],
+        "targetSequence": ["Ibu", "beli", "buku"],
+        "joinWith": " ",
+        "successMessage": "Hebat! Kamu berhasil menyusun kalimat 'Ibu beli buku' dengan benar!"
+      },
+      "practiceQuestions": [
+        {
+          "id": "g1-bi-2-p1",
+          "type": "multiple-choice",
+          "prompt": "Gabungan suku kata 'me' dan 'ja' membentuk kata...",
+          "englishHint": "Combine the syllables!",
+          "options": [
+            { "id": "a", "label": "jame" },
+            { "id": "b", "label": "meja" },
+            { "id": "c", "label": "maja" },
+            { "id": "d", "label": "jeja" }
+          ],
+          "correctAnswer": "b",
+          "explanation": "Suku kata 'me' + 'ja' dibaca menjadi kata 'meja'."
+        },
+        {
+          "id": "g1-bi-2-p2",
+          "type": "image-based",
+          "prompt": "Kalimat manakah yang paling sesuai dengan gambar berikut?",
+          "visual": {
+            "type": "scene-card",
+            "emoji": "👧💧🌸",
+            "title": "Sari di taman"
+          },
+          "options": [
+            { "id": "a", "label": "Sari menyiram bunga." },
+            { "id": "b", "label": "Sari tidur di kasur." },
+            { "id": "c", "label": "Sari naik sepeda." },
+            { "id": "d", "label": "Sari menggambar ikan." }
+          ],
+          "correctAnswer": "a",
+          "explanation": "Pada gambar terlihat anak perempuan dengan air dan bunga, yang artinya 'Sari menyiram bunga.'"
+        },
+        {
+          "id": "g1-bi-2-p3",
+          "type": "true-false",
+          "prompt": "Benar atau Salah: Kata 'roti' terdiri dari dua suku kata, yaitu 'ro' dan 'ti'.",
+          "options": [
+            { "id": "true", "label": "Benar", "emoji": "✅" },
+            { "id": "false", "label": "Salah", "emoji": "❌" }
+          ],
+          "correctAnswer": "true",
+          "explanation": "Benar! Ketika kita tepuk tangan: ro (1) - ti (2), ada dua suku kata."
+        },
+        {
+          "id": "g1-bi-2-p4",
+          "type": "multiple-choice",
+          "prompt": "Lengkapi kalimat berikut: 'Kakak minum ... hangat di pagi hari.'",
+          "options": [
+            { "id": "a", "label": "sepatu" },
+            { "id": "b", "label": "susu" },
+            { "id": "c", "label": "kursi" },
+            { "id": "d", "label": "buku" }
+          ],
+          "correctAnswer": "b",
+          "explanation": "Kata yang bisa diminum dan bermakna tepat untuk kalimat itu adalah 'susu'."
+        },
+        {
+          "id": "g1-bi-2-p5",
+          "type": "multiple-choice",
+          "prompt": "Susunan kalimat yang benar dari kata: 'main - Bima - bola' adalah...",
+          "options": [
+            { "id": "a", "label": "Bola main Bima." },
+            { "id": "b", "label": "Main Bima bola." },
+            { "id": "c", "label": "Bima main bola." },
+            { "id": "d", "label": "Bima bola main." }
+          ],
+          "correctAnswer": "c",
+          "explanation": "Urutan yang bermakna jelas adalah pelaku dulu ('Bima'), lalu kegiatan ('main bola')."
+        }
+      ],
+      "challengeQuestions": [
+        {
+          "id": "g1-bi-2-c1",
+          "type": "multiple-choice",
+          "prompt": "Bacalah kalimat ini: 'Rina memakai topi merah ke pantai.' Warna apakah topi Rina?",
+          "options": [
+            { "id": "a", "label": "Biru" },
+            { "id": "b", "label": "Merah" },
+            { "id": "c", "label": "Kuning" },
+            { "id": "d", "label": "Putih" }
+          ],
+          "correctAnswer": "b",
+          "explanation": "Dalam kalimat disebutkan dengan jelas 'topi merah', sehingga warna topinya adalah merah."
+        },
+        {
+          "id": "g1-bi-2-c2",
+          "type": "multiple-choice",
+          "prompt": "Kata manakah yang memiliki TIGA suku kata?",
+          "options": [
+            { "id": "a", "label": "Mata" },
+            { "id": "b", "label": "Topi" },
+            { "id": "c", "label": "Celana" },
+            { "id": "d", "label": "Batu" }
+          ],
+          "correctAnswer": "c",
+          "explanation": "Ce-la-na terdiri dari 3 suku kata, sedangkan mata, topi, dan batu masing-masing 2 suku kata."
+        },
+        {
+          "id": "g1-bi-2-c3",
+          "type": "true-false",
+          "prompt": "Benar atau Salah: Kalimat 'Adik makan nasi.' dan 'Nasi makan adik.' memiliki arti yang sama.",
+          "options": [
+            { "id": "true", "label": "Benar", "emoji": "✅" },
+            { "id": "false", "label": "Salah", "emoji": "❌" }
+          ],
+          "correctAnswer": "false",
+          "explanation": "Salah! Urutan kata sangat penting. Adik yang makan nasi, bukan nasi yang makan adik."
+        }
+      ],
+      "rewards": {
+        "xp": 60,
+        "badgeId": "bi-explorer-2",
+        "badgeName": "Pembaca Hebat"
+      }
+    },
+    {
+      "id": "g1-bi-short-stories",
+      "subjectId": "bahasa-indonesia",
+      "order": 3,
+      "icon": "📚",
+      "title": "Memahami Cerita Pendek",
+      "englishTitle": "Understanding Short Stories",
+      "description": "Membaca cerita bergambar singkat dan menjawab siapa, di mana, dan apa yang terjadi.",
+      "estimatedMinutes": 10,
+      "learningObjectives": [
+        "Menyebutkan tokoh dan tempat dalam cerita pendek.",
+        "Menceritakan kembali pesan sederhana dari bacaan."
+      ],
+      "introduction": "Mari membaca kisah kecil tentang persahabatan di taman dan temukan jawabannya!",
+      "learningContent": [
+        {
+          "title": "Mengenal Tokoh dan Tempat Cerita",
+          "text": "Setiap cerita memiliki tokoh (siapa yang ada di cerita) dan tempat kejadian (di mana ceritanya berlangsung).",
+          "visual": {
+            "type": "scene-card",
+            "emoji": "🐱🌳👧",
+            "title": "Kisah Lala dan Mimi di Taman",
+            "subtitle": "Pagi hari, Lala membawa bola ke taman. Di sana ia bertemu anak kucing lucu bernama Mimi. Mereka bermain bersama dengan gembira!"
+          },
+          "vocabulary": [
+            { "id": "Tokoh", "en": "Character" },
+            { "id": "Cerita", "en": "Story" }
+          ],
+          "tip": "Tanyakan pada dirimu: Siapa namanya? Di mana tempatnya? Apa yang mereka lakukan?"
+        },
+        {
+          "title": "Menemukan Pesan Baik dari Cerita",
+          "text": "Setelah membaca cerita sampai selesai, kita bisa menemukan pesan baik atau hal yang bisa kita contoh dalam kehidupan sehari-hari.",
+          "visual": {
+            "type": "scene-card",
+            "emoji": "🤝💛",
+            "title": "Lanjutan Kisah Lala",
+            "subtitle": "Saat hari mulai siang, Lala memberi Mimi semangkuk air minum dan merapikan mainannya sebelum pulang ke rumah."
+          },
+          "vocabulary": [
+            { "id": "Pesan Cerita", "en": "Moral / Message" },
+            { "id": "Merapikan", "en": "Tidy up" }
+          ],
+          "tip": "Perbuatan baik tokoh di cerita sering menjadi pesan utama cerita tersebut!"
+        }
+      ],
+      "interactiveActivity": {
+        "type": "match-pairs",
+        "title": "Cocokkan Detail Kisah Lala!",
+        "instructions": "Pasangkan pertanyaan cerita di kiri dengan jawaban yang tepat di kanan!",
+        "pairs": [
+          { "left": "Tokoh anak perempuan", "leftEmoji": "👧", "right": "Lala", "rightEmoji": "✨" },
+          { "left": "Nama anak kucing", "leftEmoji": "🐱", "right": "Mimi", "rightEmoji": "🐾" },
+          { "left": "Tempat mereka bermain", "leftEmoji": "🌳", "right": "Taman", "rightEmoji": "🌼" },
+          { "left": "Waktu Lala pulang", "leftEmoji": "☀️", "right": "Siang hari", "rightEmoji": "🏠" }
+        ],
+        "successMessage": "Hebat! Kamu mengingat semua bagian penting dari cerita Lala!"
+      },
+      "practiceQuestions": [
+        {
+          "id": "g1-bi-3-p1",
+          "type": "multiple-choice",
+          "prompt": "Berdasarkan cerita Lala di taman, siapakah nama anak kucing yang ditemui Lala?",
+          "englishHint": "Who is the kitten?",
+          "options": [
+            { "id": "a", "label": "Kiko" },
+            { "id": "b", "label": "Mimi" },
+            { "id": "c", "label": "Boby" },
+            { "id": "d", "label": "Lili" }
+          ],
+          "correctAnswer": "b",
+          "explanation": "Dalam cerita dijelaskan bahwa Lala bertemu anak kucing lucu bernama Mimi."
+        },
+        {
+          "id": "g1-bi-3-p2",
+          "type": "multiple-choice",
+          "prompt": "Mainan apa yang dibawa Lala saat pergi ke taman?",
+          "options": [
+            { "id": "a", "label": "Layang-layang" },
+            { "id": "b", "label": "Boneka" },
+            { "id": "c", "label": "Bola" },
+            { "id": "d", "label": "Mobil-mobilan" }
+          ],
+          "correctAnswer": "c",
+          "explanation": "Pada pagi hari, Lala membawa bola ke taman."
+        },
+        {
+          "id": "g1-bi-3-p3",
+          "type": "true-false",
+          "prompt": "Benar atau Salah: Lala meninggalkan bolanya berserakan di taman saat pulang.",
+          "options": [
+            { "id": "true", "label": "Benar", "emoji": "✅" },
+            { "id": "false", "label": "Salah", "emoji": "❌" }
+          ],
+          "correctAnswer": "false",
+          "explanation": "Salah! Lala anak yang tertib; ia merapikan mainannya sebelum pulang ke rumah."
+        },
+        {
+          "id": "g1-bi-3-p4",
+          "type": "image-based",
+          "prompt": "Bacalah cerita baru ini: 'Tono menolong temannya yang terjatuh dari sepeda.' Sikap baik apa yang ditunjukkan Tono?",
+          "visual": {
+            "type": "scene-card",
+            "emoji": "🚲🤝😊",
+            "title": "Tono anak yang peduli"
+          },
+          "options": [
+            { "id": "a", "label": "Suka menolong teman" },
+            { "id": "b", "label": "Malas belajar" },
+            { "id": "c", "label": "Suka marah" },
+            { "id": "d", "label": "Takut bersepeda" }
+          ],
+          "correctAnswer": "a",
+          "explanation": "Membantu teman yang terjatuh menunjukkan sikap suka menolong dan peduli."
+        },
+        {
+          "id": "g1-bi-3-p5",
+          "type": "multiple-choice",
+          "prompt": "Apa yang diberikan Lala kepada Mimi saat hari mulai siang?",
+          "options": [
+            { "id": "a", "label": "Sepatu baru" },
+            { "id": "b", "label": "Semangkuk air minum" },
+            { "id": "c", "label": "Buku cerita" },
+            { "id": "d", "label": "Payung merah" }
+          ],
+          "correctAnswer": "b",
+          "explanation": "Lala menyayangi hewan dengan memberi Mimi semangkuk air minum."
+        }
+      ],
+      "challengeQuestions": [
+        {
+          "id": "g1-bi-3-c1",
+          "type": "multiple-choice",
+          "prompt": "Bacalah paragraf ini: 'Hujan turun deras. Edo segera membawa payung saat pergi ke warung agar bajunya tidak basah.' Mengapa Edo membawa payung?",
+          "options": [
+            { "id": "a", "label": "Karena cuaca sangat panas" },
+            { "id": "b", "label": "Agar bajunya tidak basah terkena hujan" },
+            { "id": "c", "label": "Untuk bermain bola di lapangan" },
+            { "id": "d", "label": "Karena payungnya baru dibeli" }
+          ],
+          "correctAnswer": "b",
+          "explanation": "Di cerita tertulis bahwa hujan turun deras dan Edo membawa payung agar bajunya tidak basah."
+        },
+        {
+          "id": "g1-bi-3-c2",
+          "type": "multiple-choice",
+          "prompt": "Pesan baik yang bisa kita tiru dari kisah Lala dan Mimi adalah...",
+          "options": [
+            { "id": "a", "label": "Menyayangi hewan dan merapikan mainan setelah bermain" },
+            { "id": "b", "label": "Bermain di taman sampai malam hari" },
+            { "id": "c", "label": "Tidak mau berbagi bola dengan siapa pun" },
+            { "id": "d", "label": "Pulang tanpa membereskan barang" }
+          ],
+          "correctAnswer": "a",
+          "explanation": "Lala memberi minum kepada kucing dan merapikan mainannya—dua kebiasaan baik yang patut ditiru!"
+        },
+        {
+          "id": "g1-bi-3-c3",
+          "type": "true-false",
+          "prompt": "Benar atau Salah: Dalam cerita Edo membawa payung, tempat kejadiannya adalah di warung dan di jalan saat hujan.",
+          "options": [
+            { "id": "true", "label": "Benar", "emoji": "✅" },
+            { "id": "false", "label": "Salah", "emoji": "❌" }
+          ],
+          "correctAnswer": "true",
+          "explanation": "Benar! Cerita menyebut Edo pergi ke warung saat hujan turun deras."
+        }
+      ],
+      "rewards": {
+        "xp": 65,
+        "badgeId": "bi-explorer-3",
+        "badgeName": "Pendongeng Cilik"
+      }
+    }
+  ]
+}
