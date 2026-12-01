@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>EduQuest — Belajar, Bermain &amp; Menjelajah</title>
+  <meta name="description" content="Aplikasi belajar interaktif untuk siswa SD Indonesia. Belajar sambil bermain dengan visual menarik dan latihan seru!">
+  <meta name="theme-color" content="#2864DC">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <meta name="apple-mobile-web-app-title" content="EduQuest">
+  <link rel="manifest" href="./manifest.webmanifest">
+  <link rel="icon" type="image/svg+xml" href="./assets/icons/favicon.svg">
+  <link rel="apple-touch-icon" href="./assets/icons/icon-192.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Nunito:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./css/style.css">
+  <link rel="stylesheet" href="./css/components.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Lewati ke konten utama</a>
+
+  <div class="app-shell">
+    <!-- Top Header Navigation -->
+    <header class="top-bar" role="banner">
+      <div class="container top-bar__inner">
+        <a href="#/" class="brand" aria-label="EduQuest Beranda">
+          <img src="./assets/icons/favicon.svg" alt="" class="brand__logo" width="40" height="40">
+          <span class="brand__text">
+            <span class="brand__name">EduQuest</span>
+            <span class="brand__tagline">Learn, Play &amp; Discover</span>
+          </span>
+        </a>
+
+        <nav class="top-nav" aria-label="Navigasi Utama">
+          <a href="#/" class="top-nav__link" data-nav="home">
+            <span class="nav-icon" aria-hidden="true">🏠</span>
+            <span>Beranda</span>
+          </a>
+          <a href="#/subjects" class="top-nav__link" data-nav="subjects">
+            <span class="nav-icon" aria-hidden="true">📚</span>
+            <span>Pelajaran</span>
+          </a>
+          <a href="#/progress" class="top-nav__link" data-nav="progress">
+            <span class="nav-icon" aria-hidden="true">🏆</span>
+            <span>Progres</span>
+          </a>
+        </nav>
+
+        <div class="header-stats" aria-label="Ringkasan Profil Siswa">
+          <button type="button" class="sound-toggle-btn" id="sound-toggle-btn" aria-label="Matikan efek suara" aria-pressed="true" title="Efek suara aktif">
+            <span id="sound-toggle-icon" aria-hidden="true">🔊</span>
+          </button>
+          <div class="stat-pill stat-pill--grade" id="header-grade-pill" title="Kelas aktif">
+            <span aria-hidden="true">🎒</span>
+            <span id="header-grade-label">Kelas 1</span>
+          </div>
+          <div class="stat-pill stat-pill--xp" title="Total XP">
+            <span aria-hidden="true">⭐</span>
+            <span id="header-xp-label">0 XP</span>
+          </div>
+          <button type="button" class="avatar-button" id="header-profile-btn" aria-label="Buka profil siswa">
+            <span class="avatar-button__emoji" id="header-avatar-emoji" aria-hidden="true">🦊</span>
+            <span class="avatar-button__name" id="header-student-name">Petualang</span>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <!-- Main View Outlet -->
+    <main id="main-content" class="main-content" tabindex="-1">
+      <div class="container" id="app-view">
+        <div class="loading-state" role="status" aria-live="polite">
+          <div class="loading-spinner" aria-hidden="true"></div>
+          <p>Menyiapkan petualangan belajarmu...</p>
+        </div>
+      </div>
+    </main>
+
+    <!-- Mobile Bottom Navigation -->
+    <nav class="bottom-nav" aria-label="Navigasi Seluler">
+      <a href="#/" class="bottom-nav__item" data-nav="home">
+        <span class="bottom-nav__icon" aria-hidden="true">🏠</span>
+        <span class="bottom-nav__label">Beranda</span>
+      </a>
+      <a href="#/subjects" class="bottom-nav__item" data-nav="subjects">
+        <span class="bottom-nav__icon" aria-hidden="true">📚</span>
+        <span class="bottom-nav__label">Pelajaran</span>
+      </a>
+      <a href="#/progress" class="bottom-nav__item" data-nav="progress">
+        <span class="bottom-nav__icon" aria-hidden="true">🏆</span>
+        <span class="bottom-nav__label">Progres</span>
+      </a>
+    </nav>
+
+    <footer class="app-footer">
+      <div class="container app-footer__inner">
+        <p class="app-footer__note">
+          <strong>EduQuest</strong> • Progres belajarmu disimpan secara lokal di browser/perangkat ini.
+        </p>
+      </div>
+    </footer>
+  </div>
+
+  <!-- Profile Quick Modal -->
+  <div class="modal-backdrop" id="profile-modal" hidden role="dialog" aria-modal="true" aria-labelledby="profile-modal-title">
+    <div class="modal-card">
+      <div class="modal-card__header">
+        <h2 id="profile-modal-title" class="modal-card__title">Profil Petualang</h2>
+        <button type="button" class="icon-close-btn" id="close-profile-modal" aria-label="Tutup jendela profil">✕</button>
+      </div>
+      <form id="profile-form" class="profile-form">
+        <div class="form-group">
+          <label for="nickname-input" class="form-label">Nama Panggilan (Opsional)</label>
+          <input
+            type="text"
+            id="nickname-input"
+            class="form-input"
+            maxlength="20"
+            placeholder="Contoh: Budi atau Sari"
+            autocomplete="off"
+          >
+          <p class="form-hint">Jangan gunakan nama lengkap atau data pribadi ya.</p>
+        </div>
+
+        <div class="form-group">
+          <span class="form-label">Pilih Avatar Favoritmu</span>
+          <div class="avatar-picker" id="avatar-picker" role="radiogroup" aria-label="Pilihan avatar">
+            <!-- Populated by JS -->
+          </div>
+        </div>
+
+        <div class="local-notice-box">
+          <span aria-hidden="true">💾</span>
+          <p>Nama panggilan, avatar, dan progres belajarmu hanya disimpan di browser ini (LocalStorage).</p>
+        </div>
+
+        <div class="modal-card__actions">
+          <button type="submit" class="btn btn--primary btn--full">Simpan Profil</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <script type="module" src="./js/app.js"></script>
+</body>
+</html>
