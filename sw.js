@@ -1,9 +1,9 @@
 /**
  * EduQuest Service Worker (GitHub Pages Subpath Compatible)
- * Caches core app shell & curriculum JSON files using relative paths.
+ * Caches core app shell & curriculum JSON files (Grades 1-6) using relative paths.
  */
 
-const CACHE_NAME = 'eduquest-cache-v6';
+const CACHE_NAME = 'eduquest-cache-v7';
 
 const CORE_ASSETS = [
   './',
@@ -24,6 +24,21 @@ const CORE_ASSETS = [
   './data/grade-1/mathematics.json',
   './data/grade-1/bahasa-indonesia.json',
   './data/grade-1/ipas.json',
+  './data/grade-2/mathematics.json',
+  './data/grade-2/bahasa-indonesia.json',
+  './data/grade-2/ipas.json',
+  './data/grade-3/mathematics.json',
+  './data/grade-3/bahasa-indonesia.json',
+  './data/grade-3/ipas.json',
+  './data/grade-4/mathematics.json',
+  './data/grade-4/bahasa-indonesia.json',
+  './data/grade-4/ipas.json',
+  './data/grade-5/mathematics.json',
+  './data/grade-5/bahasa-indonesia.json',
+  './data/grade-5/ipas.json',
+  './data/grade-6/mathematics.json',
+  './data/grade-6/bahasa-indonesia.json',
+  './data/grade-6/ipas.json',
   './assets/icons/favicon.svg',
   './assets/icons/icon-192.png',
   './assets/icons/icon-512.png',
